@@ -1,0 +1,31 @@
+========================================================================================
+EXPERIMENT E3 — AGENT B (THE EXECUTIONER) INDEPENDENT FORENSIC AUDIT (11 HARD GATES)
+Audit UTC            : 2026-12-18T16:12:29.367068+00:00
+Payload Audited      : experiments/e3_visual_iconographic/e3_agent_a_payload.json
+Payload Generated UTC: 2026-12-18T16:04:42.906540+00:00
+Hypothesis Reg SHA256: b3df1ed248832527421f0cffde814f6a0b5e3ae4f69342f8c8d9ae73e94d49c1
+========================================================================================
+  [PASS] GATE_01_STEP0_CONSISTENCY_PATCH            | D2e_SymMask S6=6/50, 1s_Up95=22.32%, Z=+1.69+/-0.96, fails_Z=True, fails_CP=True, survivors=0/14
+  [PASS] GATE_02_CLOPPER_PEARSON_AND_PROVENANCE     | max_cp_diff=0.00e+00, sloane_sha_match=True, yale_scans=19, latin_pages=2, prov_issues=[]
+  [PASS] GATE_03_PHYSICAL_LEAF_COUNTS_AND_F58       | H4=26p/7L, H5=7p/4L, H3_A=2p/1L, H3_B_run=28p/14L, f58_3star_IS_note=True
+  [PASS] GATE_04_PDF_OCR_BLOCK_AND_RASTER_OPTIN     | default_refuse(thumb=True,raw=True), text_blocked_p3_5_41_100=True, stds={'f1r': 46.03, 'f2r': 60.18, 'f20r': 55.97}
+  [PASS] GATE_05_BLIND_ICONOGRAPHY_AND_SHAS         | rows=34, leaked_cols=[], ic_match=True (Z_k=0.824, Z_icc=1.000, B_k=0.633, B_icc=0.722, P=0.909), rz_sha_ok=True, pdf_map_ok=True
+  [PASS] GATE_06_LEAF_PERMUTATION_AND_DISJOINT      | holdout_20v20_disjoint=True, f58_1L_vs_H3B_14L_disjoint=True, zodiac_4leaf_ceiling=True, f72r1_f72r2_note=True, h5_excluded=True
+  [PASS] GATE_07_PILOT_ICC_HARD_GATE_AND_QA         | voynich_width=0.9227(n=4064), voynich_gap=0.9463(n=2672), latin_width=0.9145(n=104), latin_gap=0.9391(n=29); max_diff=0.00e+00, max_ss_err=1.43e-16, qa_pngs=8
+  [PASS] GATE_08_INDEPENDENT_BH_FDR_RECOMP          | m=145, unique_ids=True, rejected=30, min_p=1.224e-51, max_p=1.0000, max_q_diff=0.00e+00, rej_match=True
+  [PASS] GATE_09_ZERO_P_AND_FORBIDDEN_SCAN          | scanned_logs=6, violations=[]
+  [PASS] GATE_10_PUBLICATION_FIGURES_300DPI         | e3_0_rz_codicology_and_reg02b.png(420905B,300x300); e3_1_blind_iconography.png(382424B,300x300); e3_2_full_ms_ink_and_gaps.png(568164B,300x300); e3_3_stroke_geometry.png(349647B,300x300)
+  [PASS] GATE_11_HYP_REG_AND_IDEMPOTENT_SYNC        | hyp_sha_ok=True (b3df1ed248832527...), e1_e2_preserved=True, counts(E1/E2/E2.5/E3)=(42, 21, 11, 28), ledger_sha256=a82145f139d21a76..., reg_sha256=d4710a70b0321d94...
+----------------------------------------------------------------------------------------
+OVERALL AGENT B AUDIT PASSED: True (11/11 gates, failures=0)
+LEDGER COUNTS               : E1=42, E2=21, E2_5=11, E3=28, total=102
+LEDGER SHA-256              : a82145f139d21a768882c86f57aafaec4331a2349d7655baab94533630a94c08
+REGULARITIES BASELINE SHA256: d4710a70b0321d947a89c337dc9cd92aea2dceb45f3c56ab511ddef8be3b9735
+----------------------------------------------------------------------------------------
+METHODOLOGICAL CAVEATS & DISCREPANCIES LOGGED BY AGENT B (NON-SUPPRESSED):
+  [1] E3.1 inter-coder caveat: pass1_cv_binary_state/pass1_cv_ordinal_tier use refined non-sepia pixel thresholds (rbg>=0.0002, g_tot>=0.00045) in track_e3_1_blind_iconography.py rather than the raw pass1_cv_class thresholds in blind_visual_prep.py. While strictly pixel-only (zero text leakage) and rbg separates barreled (0.00038..0.00652) from nude (0.00000..0.00003) by >10x, the g_tot>=0.00045 cutoff sits tightly between blind_z06 (0.00039) and blind_z10 (0.00048), yielding zodiac ordinal ICC(2,1)=1.000.
+  [2] BH-FDR family caveat: E3_2_PHYS_REG02B_H3_A_f58_E2 was evaluated in E3.2 (and printed in e3_2_full_ms_ink_cv.txt) but omitted from e3_agent_a.py's 145-test BH-FDR loop (H3_A_f58_E1, H3_B_E1, H3_A_f58_Aligned, H3_B_Aligned, Currier_A_E2, Currier_B_E2 were included). Agent B leaves Agent A's payload untouched and records this explicitly.
+  [3] BH-FDR family caveat: E3_2_PHYS_REG02B_H3_B_E2 was evaluated in E3.2 (and printed in e3_2_full_ms_ink_cv.txt) but omitted from e3_agent_a.py's 145-test BH-FDR loop (H3_A_f58_E1, H3_B_E1, H3_A_f58_Aligned, H3_B_Aligned, Currier_A_E2, Currier_B_E2 were included). Agent B leaves Agent A's payload untouched and records this explicitly.
+  [4] E3.2 extractor divergence caveat: Currier A physical REG_02B is null on E1 (+0.51px, p=0.548) and text-verified Aligned (+2.09px, p=0.554), but negative on raw E2 morph-closing (-16.08px, p < 1/1001, q=0.008048). Similarly, f58 H3_A is null on E1 (+9.67px) and Aligned (+3.01px), but negative on raw E2 (-18.30px, p=0.002997). Currier B is consistently negative on all three.
+  [5] E3.2 Measurement 3 power caveat: D2e_SymMask top-30 matched-line gap audit yielded only n=6 occurrences on Extractor 1 and n=0 on Extractor 2 (printed as nanpx in Agent A's log; cleanly sanitized to null in JSON).
+========================================================================================

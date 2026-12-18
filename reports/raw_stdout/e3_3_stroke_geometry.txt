@@ -1,0 +1,39 @@
+========================================================================================
+EXPERIMENT E3 — TRACK E3.3: DIRECT VISUAL STROKE GEOMETRY PILOT
+Exact 1:1 Aligned Tokens: N=685 across 16 physical leaves (['H1', 'H2', 'H3', 'H5']) | N_perms=1000
+========================================================================================
+
+--- 1. LINE-FINAL -m / -p CALLIGRAPHIC FLOURISH VS SPACE-SAVING CONTRACTION ---
+  Counts: FINAL -m (ZL)=9, FINAL non-m=68, BODY non-m=522, FINAL -p (v101)=10 (ZL -m == v101 -p agreement=96.1%)
+  Physical Feature         |  Fin -m | Fin non-m |    Delta | Perm p (Fin-m vs non-m)  | v101 -p Delta
+  ----------------------------------------------------------------------------------------------------------
+  tail_vert_extent         |   0.880 |     0.782 |   +0.098 | p = 0.184815 (k=184/1000) |  +0.072 (p = 0.334665 (k=334/1000))
+  tail_upper_ink           |   0.379 |     0.314 |   +0.064 | p = 0.446553 (k=446/1000) |  +0.043 (p = 0.582418 (k=582/1000))
+  tail_lower_ink           |   0.262 |     0.196 |   +0.066 | p = 0.371628 (k=371/1000) |  +0.014 (p = 0.842158 (k=842/1000))
+  tail_aspect_ratio        |   0.964 |     1.133 |   -0.170 | p = 0.344655 (k=344/1000) |  -0.155 (p = 0.391608 (k=391/1000))
+  tail_ink_density         |   0.201 |     0.210 |   -0.009 | p = 0.809191 (k=809/1000) |  -0.028 (p = 0.426573 (k=426/1000))
+  tail_loops               |   1.222 |     1.368 |   -0.145 | p = 0.819181 (k=819/1000) |  +0.057 (p = 1 (k=1000/1000))
+  tok_width_norm           |   2.380 |     2.460 |   -0.080 | p = 0.844156 (k=844/1000) |  -0.117 (p = 0.778222 (k=778/1000))
+  tok_width_per_eva_char   |  25.309 |    20.616 |   +4.693 | p = 0.112887 (k=112/1000) |  +2.247 (p = 0.401598 (k=401/1000))
+  tok_vert_extent          |   0.940 |     0.931 |   +0.010 | p = 0.856144 (k=856/1000) |  +0.002 (p = 0.978022 (k=978/1000))
+  Verdict: NEUTRAL_OR_MIXED_GEOMETRY
+
+--- 2. SUB-EVA VISUAL STROKE GEOMETRY: a vs e (ZL) & a vs c (v101) AT MATCHED TOKEN LENGTH ---
+  tok_width_per_eva_char  : ZL a=20.622 vs e=21.209 (d=-0.587, p = 0.403596 (k=403/1000)) | v101 a=20.816 vs c=21.670 (d=-0.854, p = 0.325674 (k=325/1000))
+  tok_width_per_v101_glyph: ZL a=28.637 vs e=26.456 (d=+2.181, p = 0.252747 (k=252/1000)) | v101 a=26.039 vs c=27.202 (d=-1.163, p = 0.388611 (k=388/1000))
+  tok_vert_extent         : ZL a=0.960 vs e=0.986 (d=-0.026, p = 0.040959 (k=40/1000)) | v101 a=0.964 vs c=0.981 (d=-0.017, p = 0.21978 (k=219/1000))
+  tok_ink_density         : ZL a=0.188 vs e=0.195 (d=-0.007, p = 0.22977 (k=229/1000)) | v101 a=0.190 vs c=0.196 (d=-0.007, p = 0.325674 (k=325/1000))
+  tok_loops               : ZL a=4.627 vs e=5.576 (d=-0.948, p = 0.043956 (k=43/1000)) | v101 a=4.721 vs c=5.008 (d=-0.287, p = 0.542458 (k=542/1000))
+
+--- 3. SUB-EVA VISUAL FEATURES ACROSS HANDS (H1/H2/H3) VS RZ/CURRIER (LEAF PERM, GLYPH-CONTROLLED) ---
+  [Note: Singleton H5 leaf (f66r) excluded from Wald/KW tests to prevent n=1 cluster bias (cf. E2.5B).]
+  Residualized Feature     | Glyph R2 | Hand R2 (leaf perm p)          | Cur/RZ R2 (leaf perm p)
+  ----------------------------------------------------------------------------------------------------
+  tok_vert_extent          |   0.1423 |  0.0003 (p = 0.291708 (k=291/1000)) |  0.0054 (p = 0.617383 (k=617/1000))
+  tok_aspect_ratio         |   0.4705 |  0.0018 (p = 0.462537 (k=462/1000)) |  0.0002 (p = 0.471528 (k=471/1000))
+  tok_ink_density          |   0.0925 |  0.1078 (p = 0.00899101 (k=8/1000)) |  0.0351 (p = 0.01998 (k=19/1000))
+  tok_loops                |   0.2042 |  0.0095 (p = 0.695305 (k=695/1000)) |  0.0461 (p = 0.407592 (k=407/1000))
+  tok_upper_ink            |   0.0801 |  0.0041 (p = 0.41958 (k=419/1000)) |  0.0048 (p = 0.999001 (k=999/1000))
+  tok_lower_ink            |   0.0220 |  0.0017 (p = 0.495504 (k=495/1000)) |  0.0042 (p = 0.715285 (k=715/1000))
+  tok_width_per_eva_char   |   0.0241 |  0.0296 (p = 0.290709 (k=290/1000)) |  0.0136 (p = 0.271728 (k=271/1000))
+  LOPLO Classification (Residualized Visual Features Only, Leaf-Level): Davis Hand (H1/H2/H3, n=15 leaves) BalAcc=0.456 (p = 0.154845 (k=154/1000)) | Currier/RZ (A vs B, n=15 leaves) BalAcc=0.472 (p = 0.561439 (k=561/1000))

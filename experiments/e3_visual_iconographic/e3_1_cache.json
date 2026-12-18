@@ -1,0 +1,1084 @@
+{
+  "track": "E3.1",
+  "ivtff_clarification": "In IVTFF 2.0 (ZL3b-n & v101), @Lt (42/42) encodes Balneological tub/pipe labels ($I=B), while Pharmaceutical jar/container and root/plant labels are @Lc (40/40) and @Lf (194/194) ($I=P), all with 0 missing loci in v101. All four label families are tested.",
+  "discovery_confirmation_note": "Cycle 7A/8C f72r1->f72r2 ot->ok transition is archived as prior discovery and excluded from confirmatory claims; all confirmatory metrics use global blind visual classes + LOPLO CV.",
+  "blind_coding_intercoder": {
+    "csv_path": "C:\\Users\\Rashed Qtifan\\Projects\\voynich-forensic-lab\\corpus\\blind_iconography.csv",
+    "n_rows": 34,
+    "zodiac_intercoder": {
+      "n_panels": 12,
+      "cohen_kappa_binary": 0.8235294117647058,
+      "icc_2_1_ordinal": 1.0,
+      "icc_95ci": [
+        1.0,
+        1.0
+      ],
+      "exact_binary_agreement": 0.9166666666666666
+    },
+    "bio_intercoder": {
+      "n_plates": 11,
+      "cohen_kappa_binary": 0.6333333333333333,
+      "icc_2_1_ordinal": 0.7222222222222221,
+      "icc_95ci": [
+        0.26371537679237583,
+        0.9162320098604775
+      ],
+      "exact_binary_agreement": 0.8181818181818182
+    },
+    "pharma_intercoder": {
+      "n_plates": 11,
+      "exact_jar_agreement": 0.9090909090909091
+    }
+  },
+  "zodiac_lz_vs_cc": {
+    "ZL_Lz": {
+      "alphabet": "eva",
+      "locus_type": "Lz",
+      "n_panels": 12,
+      "n_physical_leaves": 4,
+      "total_tokens": 345,
+      "metrics": {
+        "a_over_ae": {
+          "mean_barreled_or_tub": 0.8379003634176048,
+          "mean_nude_free": 0.41329979920930754,
+          "diff_free_minus_barreled": -0.4246005642082972,
+          "ring_perm_p": 0.01898101898101898,
+          "ring_perm_p_str": "p = 0.018981 (k=18/1000)",
+          "leaf_level_diff": -0.43761625684986794,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ed_ratio": {
+          "mean_barreled_or_tub": 0.0,
+          "mean_nude_free": 0.31501831501831506,
+          "diff_free_minus_barreled": 0.31501831501831506,
+          "ring_perm_p": 0.054945054945054944,
+          "ring_perm_p_str": "p = 0.0549451 (k=54/1000)",
+          "leaf_level_diff": 0.3568376068376068,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ot_over_otok": {
+          "mean_barreled_or_tub": 0.7540855762594892,
+          "mean_nude_free": 0.3625010610304728,
+          "diff_free_minus_barreled": -0.39158451522901644,
+          "ring_perm_p": 0.002997002997002997,
+          "ring_perm_p_str": "p = 0.002997 (k=2/1000)",
+          "leaf_level_diff": -0.33285132564224634,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        }
+      },
+      "loplo_logreg": {
+        "balanced_acc": 0.8571428571428572,
+        "macro_f1": 0.8333333333333334,
+        "accuracy": 0.8333333333333334
+      },
+      "loso_logreg": {
+        "balanced_acc": 0.8571428571428572,
+        "macro_f1": 0.8333333333333334,
+        "accuracy": 0.8333333333333334
+      },
+      "loplo_centroid_perm": {
+        "balanced_acc": 0.8571428571428572,
+        "perm_p": 0.017982017982017984,
+        "perm_p_str": "p = 0.017982 (k=17/1000)"
+      },
+      "loso_centroid_perm": {
+        "balanced_acc": 0.8571428571428572,
+        "perm_p": 0.014985014985014986,
+        "perm_p_str": "p = 0.014985 (k=14/1000)"
+      },
+      "panel_summary": [
+        {
+          "folio": "f70v1",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 25,
+          "a_over_ae": 0.7714285714285715,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.7333333333333333,
+          "mean_len": 5.68
+        },
+        {
+          "folio": "f70v2",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 34,
+          "a_over_ae": 0.8918918918918919,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.6521739130434783,
+          "mean_len": 5.0588235294117645
+        },
+        {
+          "folio": "f71r",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 17,
+          "a_over_ae": 0.6296296296296297,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.8571428571428571,
+          "mean_len": 6.588235294117647
+        },
+        {
+          "folio": "f71v",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 22,
+          "a_over_ae": 1.0,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.75,
+          "mean_len": 5.136363636363637
+        },
+        {
+          "folio": "f72r1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_tub",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 23,
+          "a_over_ae": 0.896551724137931,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.7777777777777778,
+          "mean_len": 5.739130434782608
+        },
+        {
+          "folio": "f72r2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 31,
+          "a_over_ae": 0.8571428571428571,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.3333333333333333,
+          "mean_len": 5.612903225806452
+        },
+        {
+          "folio": "f72r3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 40,
+          "a_over_ae": 0.6885245901639344,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.5,
+          "mean_len": 6.2
+        },
+        {
+          "folio": "f72v1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 28,
+          "a_over_ae": 0.18421052631578946,
+          "ed_ratio": 0.3333333333333333,
+          "ot_over_otok": 0.2727272727272727,
+          "mean_len": 5.428571428571429
+        },
+        {
+          "folio": "f72v2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 31,
+          "a_over_ae": 0.3125,
+          "ed_ratio": 0.6666666666666666,
+          "ot_over_otok": 0.2222222222222222,
+          "mean_len": 6.290322580645161
+        },
+        {
+          "folio": "f72v3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 34,
+          "a_over_ae": 0.4318181818181818,
+          "ed_ratio": 0.16666666666666666,
+          "ot_over_otok": 0.375,
+          "mean_len": 5.676470588235294
+        },
+        {
+          "folio": "f73r",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 30,
+          "a_over_ae": 0.24390243902439024,
+          "ed_ratio": 0.5384615384615384,
+          "ot_over_otok": 0.47058823529411764,
+          "mean_len": 5.466666666666667
+        },
+        {
+          "folio": "f73v",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 30,
+          "a_over_ae": 0.175,
+          "ed_ratio": 0.5,
+          "ot_over_otok": 0.36363636363636365,
+          "mean_len": 5.166666666666667
+        }
+      ]
+    },
+    "ZL_Cc_control": {
+      "alphabet": "eva",
+      "locus_type": "Cc",
+      "n_panels": 12,
+      "n_physical_leaves": 4,
+      "total_tokens": 951,
+      "metrics": {
+        "a_over_ae": {
+          "mean_barreled_or_tub": 0.3911037193851131,
+          "mean_nude_free": 0.3813467358677722,
+          "diff_free_minus_barreled": -0.009756983517340945,
+          "ring_perm_p": 0.8901098901098901,
+          "ring_perm_p_str": "p = 0.89011 (k=890/1000)",
+          "leaf_level_diff": 0.026362187240928314,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 4,
+          "exact_leaf_p": 0.6666666666666666,
+          "exact_leaf_p_str": "p = 0.6667 (exact 4/6 across 4 physical leaves)"
+        },
+        "ed_ratio": {
+          "mean_barreled_or_tub": 0.13385351490614647,
+          "mean_nude_free": 0.3550566159478145,
+          "diff_free_minus_barreled": 0.22120310104166804,
+          "ring_perm_p": 0.04395604395604396,
+          "ring_perm_p_str": "p = 0.043956 (k=43/1000)",
+          "leaf_level_diff": 0.23319963275458638,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ot_over_otok": {
+          "mean_barreled_or_tub": 0.6771260997067449,
+          "mean_nude_free": 0.6743986172557601,
+          "diff_free_minus_barreled": -0.002727482450984753,
+          "ring_perm_p": 0.967032967032967,
+          "ring_perm_p_str": "p = 0.967033 (k=967/1000)",
+          "leaf_level_diff": -0.004860283086089545,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 6,
+          "exact_leaf_p": 1.0,
+          "exact_leaf_p_str": "p = 1.0000 (exact 6/6 across 4 physical leaves)"
+        }
+      },
+      "loplo_logreg": {
+        "balanced_acc": 0.44285714285714284,
+        "macro_f1": 0.4125874125874126,
+        "accuracy": 0.4166666666666667
+      },
+      "loso_logreg": {
+        "balanced_acc": 0.6285714285714286,
+        "macro_f1": 0.625,
+        "accuracy": 0.6666666666666666
+      },
+      "loplo_centroid_perm": {
+        "balanced_acc": 0.44285714285714284,
+        "perm_p": 0.5054945054945055,
+        "perm_p_str": "p = 0.505495 (k=505/1000)"
+      },
+      "loso_centroid_perm": {
+        "balanced_acc": 0.6285714285714286,
+        "perm_p": 0.21978021978021978,
+        "perm_p_str": "p = 0.21978 (k=219/1000)"
+      },
+      "panel_summary": [
+        {
+          "folio": "f70v1",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 60,
+          "a_over_ae": 0.33783783783783783,
+          "ed_ratio": 0.07692307692307693,
+          "ot_over_otok": 0.6666666666666666,
+          "mean_len": 5.35
+        },
+        {
+          "folio": "f70v2",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 95,
+          "a_over_ae": 0.4393939393939394,
+          "ed_ratio": 0.2,
+          "ot_over_otok": 0.9333333333333333,
+          "mean_len": 5.178947368421053
+        },
+        {
+          "folio": "f71r",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 73,
+          "a_over_ae": 0.2608695652173913,
+          "ed_ratio": 0.18181818181818182,
+          "ot_over_otok": 0.6060606060606061,
+          "mean_len": 5.095890410958904
+        },
+        {
+          "folio": "f71v",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 77,
+          "a_over_ae": 0.422680412371134,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.6129032258064516,
+          "mean_len": 4.857142857142857
+        },
+        {
+          "folio": "f72r1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_tub",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 81,
+          "a_over_ae": 0.49473684210526314,
+          "ed_ratio": 0.21052631578947367,
+          "ot_over_otok": 0.5666666666666667,
+          "mean_len": 4.987654320987654
+        },
+        {
+          "folio": "f72r2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 82,
+          "a_over_ae": 0.5,
+          "ed_ratio": 0.045454545454545456,
+          "ot_over_otok": 0.6153846153846154,
+          "mean_len": 4.695121951219512
+        },
+        {
+          "folio": "f72r3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 122,
+          "a_over_ae": 0.27631578947368424,
+          "ed_ratio": 0.5294117647058824,
+          "ot_over_otok": 0.5428571428571428,
+          "mean_len": 5.122950819672131
+        },
+        {
+          "folio": "f72v1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 72,
+          "a_over_ae": 0.5977011494252874,
+          "ed_ratio": 0.20833333333333334,
+          "ot_over_otok": 0.8461538461538461,
+          "mean_len": 5.277777777777778
+        },
+        {
+          "folio": "f72v2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 75,
+          "a_over_ae": 0.3368421052631579,
+          "ed_ratio": 0.3157894736842105,
+          "ot_over_otok": 0.6153846153846154,
+          "mean_len": 5.28
+        },
+        {
+          "folio": "f72v3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 81,
+          "a_over_ae": 0.19130434782608696,
+          "ed_ratio": 0.6470588235294118,
+          "ot_over_otok": 0.5454545454545454,
+          "mean_len": 5.753086419753086
+        },
+        {
+          "folio": "f73r",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 65,
+          "a_over_ae": 0.3644859813084112,
+          "ed_ratio": 0.2631578947368421,
+          "ot_over_otok": 0.8333333333333334,
+          "mean_len": 5.584615384615384
+        },
+        {
+          "folio": "f73v",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 68,
+          "a_over_ae": 0.4027777777777778,
+          "ed_ratio": 0.47619047619047616,
+          "ot_over_otok": 0.7222222222222222,
+          "mean_len": 5.161764705882353
+        }
+      ]
+    },
+    "v101_Lz": {
+      "alphabet": "v101",
+      "locus_type": "Lz",
+      "n_panels": 12,
+      "n_physical_leaves": 4,
+      "total_tokens": 365,
+      "metrics": {
+        "a_over_ae": {
+          "mean_barreled_or_tub": 0.8510779045515887,
+          "mean_nude_free": 0.4910860186233908,
+          "diff_free_minus_barreled": -0.3599918859281979,
+          "ring_perm_p": 0.027972027972027972,
+          "ring_perm_p_str": "p = 0.027972 (k=27/1000)",
+          "leaf_level_diff": -0.36177732250219724,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ed_ratio": {
+          "mean_barreled_or_tub": 0.0,
+          "mean_nude_free": 0.2947802197802198,
+          "diff_free_minus_barreled": 0.2947802197802198,
+          "ring_perm_p": 0.04695304695304695,
+          "ring_perm_p_str": "p = 0.046953 (k=46/1000)",
+          "leaf_level_diff": 0.3172542735042735,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ot_over_otok": {
+          "mean_barreled_or_tub": 0.765897435897436,
+          "mean_nude_free": 0.38783392144736684,
+          "diff_free_minus_barreled": -0.37806351445006914,
+          "ring_perm_p": 0.002997002997002997,
+          "ring_perm_p_str": "p = 0.002997 (k=2/1000)",
+          "leaf_level_diff": -0.2679000465765172,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        }
+      },
+      "loplo_logreg": {
+        "balanced_acc": 0.8571428571428572,
+        "macro_f1": 0.8333333333333334,
+        "accuracy": 0.8333333333333334
+      },
+      "loso_logreg": {
+        "balanced_acc": 0.8571428571428572,
+        "macro_f1": 0.8333333333333334,
+        "accuracy": 0.8333333333333334
+      },
+      "loplo_centroid_perm": {
+        "balanced_acc": 0.8571428571428572,
+        "perm_p": 0.025974025974025976,
+        "perm_p_str": "p = 0.025974 (k=25/1000)"
+      },
+      "loso_centroid_perm": {
+        "balanced_acc": 0.8571428571428572,
+        "perm_p": 0.023976023976023976,
+        "perm_p_str": "p = 0.023976 (k=23/1000)"
+      },
+      "panel_summary": [
+        {
+          "folio": "f70v1",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 26,
+          "a_over_ae": 0.7575757575757576,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.7333333333333333,
+          "mean_len": 5.038461538461538
+        },
+        {
+          "folio": "f70v2",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 35,
+          "a_over_ae": 0.8947368421052632,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.625,
+          "mean_len": 4.857142857142857
+        },
+        {
+          "folio": "f71r",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 18,
+          "a_over_ae": 0.68,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.8461538461538461,
+          "mean_len": 6.0
+        },
+        {
+          "folio": "f71v",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 22,
+          "a_over_ae": 1.0,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.75,
+          "mean_len": 4.5
+        },
+        {
+          "folio": "f72r1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_tub",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 23,
+          "a_over_ae": 0.9230769230769231,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.875,
+          "mean_len": 4.869565217391305
+        },
+        {
+          "folio": "f72r2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 34,
+          "a_over_ae": 0.8780487804878049,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.3333333333333333,
+          "mean_len": 4.882352941176471
+        },
+        {
+          "folio": "f72r3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 47,
+          "a_over_ae": 0.8571428571428571,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.5,
+          "mean_len": 4.468085106382978
+        },
+        {
+          "folio": "f72v1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 30,
+          "a_over_ae": 0.2692307692307692,
+          "ed_ratio": 0.4,
+          "ot_over_otok": 0.2727272727272727,
+          "mean_len": 4.9
+        },
+        {
+          "folio": "f72v2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 32,
+          "a_over_ae": 0.2857142857142857,
+          "ed_ratio": 0.6666666666666666,
+          "ot_over_otok": 0.2222222222222222,
+          "mean_len": 5.34375
+        },
+        {
+          "folio": "f72v3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 36,
+          "a_over_ae": 0.5,
+          "ed_ratio": 0.125,
+          "ot_over_otok": 0.35714285714285715,
+          "mean_len": 4.638888888888889
+        },
+        {
+          "folio": "f73r",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 30,
+          "a_over_ae": 0.35714285714285715,
+          "ed_ratio": 0.5384615384615384,
+          "ot_over_otok": 0.5294117647058824,
+          "mean_len": 4.9
+        },
+        {
+          "folio": "f73v",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 32,
+          "a_over_ae": 0.2903225806451613,
+          "ed_ratio": 0.3333333333333333,
+          "ot_over_otok": 0.5,
+          "mean_len": 4.59375
+        }
+      ]
+    },
+    "v101_Cc_control": {
+      "alphabet": "v101",
+      "locus_type": "Cc",
+      "n_panels": 12,
+      "n_physical_leaves": 4,
+      "total_tokens": 988,
+      "metrics": {
+        "a_over_ae": {
+          "mean_barreled_or_tub": 0.4422902494331066,
+          "mean_nude_free": 0.4729422014318841,
+          "diff_free_minus_barreled": 0.030651951998777516,
+          "ring_perm_p": 0.6283716283716284,
+          "ring_perm_p_str": "p = 0.628372 (k=628/1000)",
+          "leaf_level_diff": 0.052520842278762914,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ed_ratio": {
+          "mean_barreled_or_tub": 0.11472431077694237,
+          "mean_nude_free": 0.3320574162679426,
+          "diff_free_minus_barreled": 0.21733310549100024,
+          "ring_perm_p": 0.04695304695304695,
+          "ring_perm_p_str": "p = 0.046953 (k=46/1000)",
+          "leaf_level_diff": 0.24547020961494648,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 2,
+          "exact_leaf_p": 0.3333333333333333,
+          "exact_leaf_p_str": "p = 0.3333 (exact 2/6 across 4 physical leaves)"
+        },
+        "ot_over_otok": {
+          "mean_barreled_or_tub": 0.6686289391189574,
+          "mean_nude_free": 0.6932114943879649,
+          "diff_free_minus_barreled": 0.024582555269007544,
+          "ring_perm_p": 0.7962037962037962,
+          "ring_perm_p_str": "p = 0.796204 (k=796/1000)",
+          "leaf_level_diff": 0.04013328752786416,
+          "exact_leaf_combos": 6,
+          "exact_leaf_ge": 4,
+          "exact_leaf_p": 0.6666666666666666,
+          "exact_leaf_p_str": "p = 0.6667 (exact 4/6 across 4 physical leaves)"
+        }
+      },
+      "loplo_logreg": {
+        "balanced_acc": 0.34285714285714286,
+        "macro_f1": 0.3333333333333333,
+        "accuracy": 0.3333333333333333
+      },
+      "loso_logreg": {
+        "balanced_acc": 0.7285714285714285,
+        "macro_f1": 0.7333333333333334,
+        "accuracy": 0.75
+      },
+      "loplo_centroid_perm": {
+        "balanced_acc": 0.34285714285714286,
+        "perm_p": 0.7262737262737263,
+        "perm_p_str": "p = 0.726274 (k=726/1000)"
+      },
+      "loso_centroid_perm": {
+        "balanced_acc": 0.7285714285714285,
+        "perm_p": 0.07992007992007992,
+        "perm_p_str": "p = 0.0799201 (k=79/1000)"
+      },
+      "panel_summary": [
+        {
+          "folio": "f70v1",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 64,
+          "a_over_ae": 0.3611111111111111,
+          "ed_ratio": 0.07142857142857142,
+          "ot_over_otok": 0.6842105263157895,
+          "mean_len": 4.328125
+        },
+        {
+          "folio": "f70v2",
+          "physical_leaf_id": "leaf_f70",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 102,
+          "a_over_ae": 0.5408163265306123,
+          "ed_ratio": 0.20833333333333334,
+          "ot_over_otok": 0.9,
+          "mean_len": 4.098039215686274
+        },
+        {
+          "folio": "f71r",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 74,
+          "a_over_ae": 0.3333333333333333,
+          "ed_ratio": 0.08333333333333333,
+          "ot_over_otok": 0.6060606060606061,
+          "mean_len": 4.405405405405405
+        },
+        {
+          "folio": "f71v",
+          "physical_leaf_id": "leaf_f71",
+          "nymph_state_3": "clothed_barreled",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 80,
+          "a_over_ae": 0.47619047619047616,
+          "ed_ratio": 0.0,
+          "ot_over_otok": 0.5666666666666667,
+          "mean_len": 4.05
+        },
+        {
+          "folio": "f72r1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_tub",
+          "nymph_state_2": "barreled_or_tub",
+          "n": 86,
+          "a_over_ae": 0.5,
+          "ed_ratio": 0.21052631578947367,
+          "ot_over_otok": 0.5862068965517241,
+          "mean_len": 4.034883720930233
+        },
+        {
+          "folio": "f72r2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 82,
+          "a_over_ae": 0.5641025641025641,
+          "ed_ratio": 0.045454545454545456,
+          "ot_over_otok": 0.6153846153846154,
+          "mean_len": 3.731707317073171
+        },
+        {
+          "folio": "f72r3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 125,
+          "a_over_ae": 0.36363636363636365,
+          "ed_ratio": 0.5,
+          "ot_over_otok": 0.6,
+          "mean_len": 4.152
+        },
+        {
+          "folio": "f72v1",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 75,
+          "a_over_ae": 0.65,
+          "ed_ratio": 0.2,
+          "ot_over_otok": 0.88,
+          "mean_len": 4.573333333333333
+        },
+        {
+          "folio": "f72v2",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 77,
+          "a_over_ae": 0.4520547945205479,
+          "ed_ratio": 0.25,
+          "ot_over_otok": 0.6153846153846154,
+          "mean_len": 4.311688311688312
+        },
+        {
+          "folio": "f72v3",
+          "physical_leaf_id": "leaf_f72",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 87,
+          "a_over_ae": 0.3037974683544304,
+          "ed_ratio": 0.5789473684210527,
+          "ot_over_otok": 0.48484848484848486,
+          "mean_len": 4.609195402298851
+        },
+        {
+          "folio": "f73r",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 67,
+          "a_over_ae": 0.4936708860759494,
+          "ed_ratio": 0.25,
+          "ot_over_otok": 0.8333333333333334,
+          "mean_len": 4.522388059701493
+        },
+        {
+          "folio": "f73v",
+          "physical_leaf_id": "leaf_f73",
+          "nymph_state_3": "nude_free",
+          "nymph_state_2": "nude_free",
+          "n": 69,
+          "a_over_ae": 0.48333333333333334,
+          "ed_ratio": 0.5,
+          "ot_over_otok": 0.8235294117647058,
+          "mean_len": 4.565217391304348
+        }
+      ]
+    }
+  },
+  "bio_and_pharma_labels": {
+    "ZL_Bio_Ln_vs_Lt": {
+      "alphabet": "eva",
+      "comparison": "@Ln (bath_nymphs) vs @Lt (tubs_pipes)",
+      "n_tokens_a": 60,
+      "n_tokens_b": 51,
+      "n_leaves_a": 6,
+      "n_leaves_b": 7,
+      "n_shared_leaves": 5,
+      "pooled_rates_a": {
+        "n": 60,
+        "a_over_ae": 0.6976744186046512,
+        "ed_ratio": 0.34782608695652173,
+        "ot_over_otok": 0.34782608695652173,
+        "mean_len": 5.133333333333334
+      },
+      "pooled_rates_b": {
+        "n": 51,
+        "a_over_ae": 0.6530612244897959,
+        "ed_ratio": 0.44,
+        "ot_over_otok": 0.6086956521739131,
+        "mean_len": 5.666666666666667
+      },
+      "paired_leaf_tests": {
+        "a_over_ae": {
+          "n_shared_leaves": 5,
+          "mean_diff_a_minus_b": -0.14591630591630592,
+          "perm_p": 0.6875,
+          "perm_p_str": "p = 0.6875 (exact 22/32 leaf sign-flips)"
+        },
+        "ed_ratio": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": -0.06704545454545452,
+          "perm_p": 1.0,
+          "perm_p_str": "p = 1.0000 (exact 16/16 leaf sign-flips)"
+        },
+        "mean_len": {
+          "n_shared_leaves": 5,
+          "mean_diff_a_minus_b": -0.041746031746031774,
+          "perm_p": 0.9375,
+          "perm_p_str": "p = 0.9375 (exact 30/32 leaf sign-flips)"
+        }
+      },
+      "loplo_balanced_acc": 0.4544117647058824,
+      "loplo_perm_p": 0.7902097902097902,
+      "loplo_perm_p_str": "p = 0.79021 (k=790/1000)"
+    },
+    "v101_Bio_Ln_vs_Lt": {
+      "alphabet": "v101",
+      "comparison": "@Ln (bath_nymphs) vs @Lt (tubs_pipes)",
+      "n_tokens_a": 63,
+      "n_tokens_b": 52,
+      "n_leaves_a": 6,
+      "n_leaves_b": 7,
+      "n_shared_leaves": 5,
+      "pooled_rates_a": {
+        "n": 63,
+        "a_over_ae": 0.6410256410256411,
+        "ed_ratio": 0.36363636363636365,
+        "ot_over_otok": 0.36363636363636365,
+        "mean_len": 4.650793650793651
+      },
+      "pooled_rates_b": {
+        "n": 52,
+        "a_over_ae": 0.6904761904761905,
+        "ed_ratio": 0.4583333333333333,
+        "ot_over_otok": 0.6521739130434783,
+        "mean_len": 5.115384615384615
+      },
+      "paired_leaf_tests": {
+        "a_over_ae": {
+          "n_shared_leaves": 5,
+          "mean_diff_a_minus_b": -0.2488095238095238,
+          "perm_p": 0.375,
+          "perm_p_str": "p = 0.3750 (exact 12/32 leaf sign-flips)"
+        },
+        "ed_ratio": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": 0.0650974025974026,
+          "perm_p": 1.0,
+          "perm_p_str": "p = 1.0000 (exact 16/16 leaf sign-flips)"
+        },
+        "mean_len": {
+          "n_shared_leaves": 5,
+          "mean_diff_a_minus_b": -0.11910034410034429,
+          "perm_p": 0.9375,
+          "perm_p_str": "p = 0.9375 (exact 30/32 leaf sign-flips)"
+        }
+      },
+      "loplo_balanced_acc": 0.592948717948718,
+      "loplo_perm_p": 0.03196803196803197,
+      "loplo_perm_p_str": "p = 0.031968 (k=31/1000)"
+    },
+    "ZL_Pharma_Lc_vs_Lf": {
+      "alphabet": "eva",
+      "comparison": "@Lc (pharma_jars) vs @Lf (pharma_roots)",
+      "n_tokens_a": 36,
+      "n_tokens_b": 205,
+      "n_leaves_a": 4,
+      "n_leaves_b": 6,
+      "n_shared_leaves": 4,
+      "pooled_rates_a": {
+        "n": 36,
+        "a_over_ae": 0.7857142857142857,
+        "ed_ratio": 0.0,
+        "ot_over_otok": 0.35714285714285715,
+        "mean_len": 6.944444444444445
+      },
+      "pooled_rates_b": {
+        "n": 205,
+        "a_over_ae": 0.702247191011236,
+        "ed_ratio": 0.03571428571428571,
+        "ot_over_otok": 0.5483870967741935,
+        "mean_len": 5.668292682926829
+      },
+      "paired_leaf_tests": {
+        "a_over_ae": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": 0.08607243429286607,
+          "perm_p": 0.375,
+          "perm_p_str": "p = 0.3750 (exact 6/16 leaf sign-flips)"
+        },
+        "ed_ratio": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": -0.041666666666666664,
+          "perm_p": 1.0,
+          "perm_p_str": "p = 1.0000 (exact 16/16 leaf sign-flips)"
+        },
+        "mean_len": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": 1.3812974314333009,
+          "perm_p": 0.125,
+          "perm_p_str": "p = 0.1250 (exact 2/16 leaf sign-flips)"
+        }
+      },
+      "loplo_balanced_acc": 0.5567073170731707,
+      "loplo_perm_p": 0.0999000999000999,
+      "loplo_perm_p_str": "p = 0.0999001 (k=99/1000)"
+    },
+    "v101_Pharma_Lc_vs_Lf": {
+      "alphabet": "v101",
+      "comparison": "@Lc (pharma_jars) vs @Lf (pharma_roots)",
+      "n_tokens_a": 40,
+      "n_tokens_b": 215,
+      "n_leaves_a": 4,
+      "n_leaves_b": 6,
+      "n_shared_leaves": 4,
+      "pooled_rates_a": {
+        "n": 40,
+        "a_over_ae": 0.8157894736842105,
+        "ed_ratio": 0.0,
+        "ot_over_otok": 0.4166666666666667,
+        "mean_len": 5.9
+      },
+      "pooled_rates_b": {
+        "n": 215,
+        "a_over_ae": 0.754601226993865,
+        "ed_ratio": 0.03571428571428571,
+        "ot_over_otok": 0.6,
+        "mean_len": 4.837209302325581
+      },
+      "paired_leaf_tests": {
+        "a_over_ae": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": 0.10711821549922235,
+          "perm_p": 0.25,
+          "perm_p_str": "p = 0.2500 (exact 4/16 leaf sign-flips)"
+        },
+        "ed_ratio": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": -0.03571428571428571,
+          "perm_p": 1.0,
+          "perm_p_str": "p = 1.0000 (exact 16/16 leaf sign-flips)"
+        },
+        "mean_len": {
+          "n_shared_leaves": 4,
+          "mean_diff_a_minus_b": 1.1327233558790937,
+          "perm_p": 0.5,
+          "perm_p_str": "p = 0.5000 (exact 8/16 leaf sign-flips)"
+        }
+      },
+      "loplo_balanced_acc": 0.5232558139534884,
+      "loplo_perm_p": 0.20679320679320679,
+      "loplo_perm_p_str": "p = 0.206793 (k=206/1000)"
+    }
+  },
+  "bio_ln_pool_color_leaf_test": {
+    "n_leaves_green": 2,
+    "n_leaves_blue_or_mixed": 3,
+    "ed_ratio_green": 0.7,
+    "ed_ratio_blue_or_mixed": 0.1717171717171717,
+    "diff": 0.5282828282828282,
+    "exact_leaf_p": 0.1,
+    "exact_leaf_p_str": "p = 0.1000 (exact 1/10 leaf combinations)"
+  },
+  "label_compression_and_5gkn": {
+    "ZL_Lz_vs_Cc": {
+      "n_match": 345,
+      "min_len_5gkn": 5,
+      "labels_zlib_ratio": 0.3828397212543554,
+      "running_zlib_ratio_mean": 0.38168070797724263,
+      "running_zlib_ratio_sd": 0.015273767567771773,
+      "labels_complete_link_comp": 0.536,
+      "running_complete_link_comp_mean": 0.5200068972540627,
+      "running_complete_link_comp_sd": 0.032637616763256716,
+      "labels_5gkn_or_mean": 3.6494227994228,
+      "labels_5gkn_or_sd": 0.8672629609920398,
+      "running_5gkn_or_mean": 2.3919301712779975,
+      "running_5gkn_or_sd": 0.9228265750454597
+    },
+    "v101_Lz_vs_Cc": {
+      "n_match": 365,
+      "min_len_5gkn": 4,
+      "labels_zlib_ratio": 0.4569967456996746,
+      "running_zlib_ratio_mean": 0.4574714778903094,
+      "running_zlib_ratio_sd": 0.015334076896676815,
+      "labels_complete_link_comp": 0.476,
+      "running_complete_link_comp_mean": 0.46200967741935484,
+      "running_complete_link_comp_sd": 0.02793978813264721,
+      "labels_5gkn_or_mean": 3.119209401709402,
+      "labels_5gkn_or_sd": 1.3857029074834382,
+      "running_5gkn_or_mean": 3.095975734791525,
+      "running_5gkn_or_sd": 1.9938288997767375
+    },
+    "ZL_AllTargetLabels_vs_RunningP0": {
+      "n_match": 697,
+      "min_len_5gkn": 5,
+      "labels_zlib_ratio": 0.3863001932574619,
+      "running_zlib_ratio_mean": 0.33992251278219976,
+      "running_zlib_ratio_sd": 0.021452301011699024,
+      "labels_complete_link_comp": 0.54,
+      "running_complete_link_comp_mean": 0.5612000000000001,
+      "running_complete_link_comp_sd": 0.02847533045364787,
+      "labels_5gkn_or_mean": 4.112995076818606,
+      "labels_5gkn_or_sd": 1.110800921457605,
+      "running_5gkn_or_mean": 4.241714573566477,
+      "running_5gkn_or_sd": 2.501326723317267
+    },
+    "v101_AllTargetLabels_vs_RunningP0": {
+      "n_match": 735,
+      "min_len_5gkn": 4,
+      "labels_zlib_ratio": 0.453382084095064,
+      "running_zlib_ratio_mean": 0.41707761868137816,
+      "running_zlib_ratio_sd": 0.02568369834009094,
+      "labels_complete_link_comp": 0.48,
+      "running_complete_link_comp_mean": 0.5336000000000001,
+      "running_complete_link_comp_sd": 0.031676138934184826,
+      "labels_5gkn_or_mean": 5.085508807712756,
+      "labels_5gkn_or_sd": 1.1592639611769413,
+      "running_5gkn_or_mean": 3.119239511135524,
+      "running_5gkn_or_sd": 0.9096142503233304
+    }
+  }
+}

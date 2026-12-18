@@ -1,0 +1,51 @@
+========================================================================================
+EXPERIMENT E3 — TRACK E3.0: EXTERNAL RZ CODICOLOGY WITHIN H1 & CONFIRMATORY REG_02B
+Joined RZ Table: 224 pages / 102 physical leaves / 52 bifolios | N_perms=1000
+========================================================================================
+
+--- 1. WITHIN-H1 EXTERNAL RZ REGISTER SHIFT (PHYSICAL-LEAF & LEAF-CLUSTERED PAGE LEVEL, n >> 1) ---
+  H1 Leaves=54 (113 pages) | Leaf RZ={'A': 39, 'A+': 1, 'Ae': 9, 'A-': 4} | Page RZ={'A': 69, 'A+': 9, 'Ae': 24, 'A-': 10, 'Other': 1}
+  Metric                   |   A(lf) |  Ae(lf) |  A+(pg) | Leaf KW H | Leaf Perm p              | PgClus F p
+  ------------------------------------------------------------------------------------------------------------
+  ed_ratio                 |  0.0151 |  0.0831 |  0.0545 |    17.103 | p < 1/1001 (0.000999001) | p = 0.0453
+  ed_ratio_v101            |  0.0092 |  0.0681 |  0.0694 |    15.763 | p = 0.002997 (k=2/1000)  | p = 0.1358
+  fsa_ve_to_dy_pct         |  1.4411 |  3.3810 |  1.8842 |    19.929 | p < 1/1001 (0.000999001) | p = 5.208e-06
+  fsa_voa_to_bridge_pct    |  5.4134 |  6.8563 |  5.0618 |     8.181 | p = 0.00599401 (k=5/1000) | p = 0.1213
+  orth_in_suffix_rate      |  0.1815 |  0.1608 |  0.1595 |     1.732 | p = 0.44955 (k=449/1000) | p = 0.1206
+  orth_chsh_prefix_rate    |  0.3026 |  0.2632 |  0.2801 |     4.974 | p = 0.104895 (k=104/1000) | p = 0.4683
+  eo_rate                  |  0.0471 |  0.2748 |  0.0681 |    21.911 | p < 1/1001 (0.000999001) | p = 6.307e-28
+  q_init_rate              |  0.0963 |  0.1187 |  0.1950 |    13.120 | p < 1/1001 (0.000999001) | p = 1.163e-35
+
+--- 2A. NON-CIRCULAR KEY-BLOCK DISCOVERY: PURE CODICOLOGICAL LOPO & MIXEDLM VARIANCE ---
+  Feature (Full MS)      | SameLeaf r2 | ConjBif r2 | OthQuire r2 | Leaf>Bif p             | ICC Bif/Leaf/Pg
+  ------------------------------------------------------------------------------------------------------------
+  ed_ratio               |     +0.7245 |    +0.7435 |     +0.1401 | p = 0.872128 (k=872/1000) | 0.81/0.00/0.18
+  fsa_ve_to_dy_pct       |     +0.6219 |    +0.7455 |     +0.4740 | p = 0.015984 (k=15/1000) | 0.78/0.00/0.22
+  fsa_voa_to_bridge_pct  |     -0.4820 |    -0.1541 |     +0.0963 | p = 0.214785 (k=214/1000) | 0.60/0.00/0.40
+  orth_in_suffix_rate    |     -0.2327 |    +0.1675 |     -0.2034 | p = 0.00899101 (k=8/1000) | 0.43/0.00/0.57
+  orth_chsh_prefix_rate  |     +0.1816 |    +0.2602 |     -0.2721 | p = 0.539461 (k=539/1000) | 0.49/0.07/0.44
+  eo_rate                |     +0.5146 |    +0.5248 |     +0.2640 | p = 0.805195 (k=805/1000) | 0.70/0.01/0.29
+  q_init_rate            |     +0.2778 |    +0.3078 |     +0.3875 | p = 0.663337 (k=663/1000) | 0.65/0.03/0.32
+
+--- 2B. RZ PAGE VS PHYSICAL-LEAF VS BIFOLIO LABELS ON ORTHOGONAL FEATURES (GROUPED 5-FOLD CV) ---
+  Target Feature             | Orth? | Page OOS R2 (AIC)     | Leaf OOS R2 (AIC)     | Bif OOS R2 (AIC)      | Best OOS
+  --------------------------------------------------------------------------------------------------------------------
+  fsa_voa_to_bridge_pct      | True  | +0.1765 (962.8)       | +0.0250 (920.9)       | +0.0378 (892.9)       | Page_Level_RZ
+  orth_in_suffix_rate        | True  | -0.0886 (-512.5)      | -0.0741 (-520.2)      | -0.1550 (-513.3)      | Physical_Leaf_Level_RZ
+  orth_chsh_prefix_rate      | True  | -0.0557 (-372.9)      | +0.0771 (-404.4)      | +0.0551 (-403.1)      | Physical_Leaf_Level_RZ
+  orth_ol_al_balance         | True  | +0.3867 (-174.6)      | +0.3737 (-227.9)      | +0.3422 (-230.2)      | Page_Level_RZ
+  orth_mean_len              | True  | -0.0125 (171.0)       | -0.0118 (147.2)       | +0.0118 (158.3)       | Bifolio_Level_RZ
+  ed_ratio_ref_definitional  | False | +0.8448 (-300.9)      | +0.7770 (-205.3)      | +0.7592 (-187.4)      | Page_Level_RZ
+
+--- 3. CONFIRMATORY REG_02B 50/50 PHYSICAL-LEAF HOLDOUT (CURRIER B EXACT 1:1 MATCHED) ---
+  Discovery (20 leaves)     : ZL=-0.4947ch [-0.7036,-0.2883] (p < 1/1001 (0.000999001)) | v101=-0.1884g [-0.3298,-0.0603] (p < 1/1001 (0.000999001))
+  Confirmatory (20 leaves)  : ZL=-0.4599ch [-0.6026,-0.3159] (p < 1/1001 (0.000999001)) | v101=-0.1501g [-0.2745,-0.0148] (p = 0.00899101 (k=8/1000))
+  Dual-Transcription Confirmatory Replicated? True
+
+--- 4. WITHIN-SCRIBE REG_02B TEST: f58 (H3_A, 3-STAR RECIPE $I=S) VS H3_B (14 LEAVES) ---
+  Genre Note: f58r/f58v (leaf_f58, Quire 8 $Q=H, $I=S): 3-star recipe-format text leaf matching Quire 20 genre.
+  [Matched Lines] f58 H3_A (n=55 lines): ZL=+0.1399ch (p = 0.705295 (k=705/1000)) | v101=+0.3851g (p = 0.961039 (k=961/1000))
+  [Matched Lines] H3_B     (n=474 lines, 14 leaves): ZL=-0.4984ch (p < 1/1001 (0.000999001)) | v101=-0.1216g (p = 0.033966 (k=33/1000))
+  [All Lines]     f58 H3_A (n=80 lines): ZL=-0.0893ch (p = 0.373626 (k=373/1000)) | v101=+0.2246g (p = 0.9001 (k=900/1000))
+  [All Lines]     H3_B     (n=1096 lines, 14 leaves): ZL=-0.3348ch (p < 1/1001 (0.000999001)) | v101=-0.0129g (p = 0.3996 (k=399/1000))
+  Verdict: REGISTER_PROPERTY (absent in f58 H3_A, present in H3_B on both ZL and v101)

@@ -66,6 +66,21 @@
         },
         "q_bh_fdr": 0.001794,
         "invariant_across_all_5_hands_H1_H5": true
+      },
+      "e3_verification": {
+        "verdict": "TRANSCRIPTION_INVARIANT_NO_BHFDR_SUBEVA_STROKE_DIFF",
+        "n_aligned_tokens": 685,
+        "n_physical_leaves": 16,
+        "zl_a_vs_e_tok_vert_extent_diff": -0.0258,
+        "zl_a_vs_e_tok_vert_extent_q_bh_fdr": 0.132,
+        "zl_a_vs_e_tok_loops_diff": -0.9485,
+        "zl_a_vs_e_tok_loops_q_bh_fdr": 0.1356,
+        "v101_a_vs_c_tok_vert_extent_q_bh_fdr": 0.4686,
+        "summary_note": "Matched-length sub-EVA stroke geometry shows no BH-FDR-significant difference between a and e (ZL) or a and c (v101) (all q >= 0.132); v101-only disputed word splits are 0.318x consensus space width (6.60px vs 20.75px, 38.4% <=2px continuous ink).",
+        "ledger_ids": [
+          "E3_3_02_AE_AC_STROKE_GEOM",
+          "E3_2_06_V101_DISPUTED_SPACES"
+        ]
       }
     },
     {
@@ -126,6 +141,34 @@
         "matched_v101_delta": -0.0587,
         "disputed_v101_delta": 0.0833,
         "ledger_id": "E2_5C_01_REG02B_DECOMP"
+      },
+      "e3_status": "PHYSICAL_CURRIER_B_CONFIRMED_CURRIER_A_NULL",
+      "e3_verification": {
+        "e3_status": "PHYSICAL_CURRIER_B_CONFIRMED_CURRIER_A_NULL",
+        "pilot_icc_2_1_voynich_width": 0.9227,
+        "pilot_icc_2_1_voynich_gap": 0.9463,
+        "confirmatory_holdout_20v20_zl_delta": -0.4599,
+        "confirmatory_holdout_20v20_v101_delta": -0.1501,
+        "confirmatory_holdout_dual_replicated": true,
+        "currier_b_e1_delta_px": -13.68,
+        "currier_b_e2_delta_px": -19.54,
+        "currier_b_aligned_delta_px": -22.01,
+        "currier_a_e1_delta_px": 0.51,
+        "currier_a_aligned_delta_px": 2.09,
+        "currier_a_e2_delta_px_caveat": -16.08,
+        "h3_a_f58_aligned_delta_px": 3.01,
+        "h3_b_aligned_delta_px": -21.41,
+        "final_m_flourish_verdict": "NEUTRAL_OR_MIXED_GEOMETRY",
+        "summary_note": "Disjoint 20-vs-20 physical-leaf holdout confirms Currier B shortening on both ZL (-0.4599ch) and v101 (-0.1501g, q=0.04346). Direct Yale IIIF ink-width CV confirms Currier B shortening across E1 (-13.68px), E2 (-19.54px), and text-aligned lines (-22.01px, all q=0.008048), whereas Currier A is null on E1 (+0.51px) and Aligned (+2.09px) (caveat: raw E2 morph-closing shows -16.08px, q=0.008048). Line-final -m/-p geometry is NEUTRAL_OR_MIXED_GEOMETRY (N=9).",
+        "ledger_ids": [
+          "E3_0_05_REG02B_HOLDOUT_50_50",
+          "E3_0_06_REG02B_F58_VS_H3B",
+          "E3_2_02_PILOT_ICC_GATE",
+          "E3_2_03_PHYS_REG02B_CURB",
+          "E3_2_04_PHYS_REG02B_CURA",
+          "E3_2_05_PHYS_REG02B_H3_LATIN",
+          "E3_3_01_FINAL_M_P_FLOURISH"
+        ]
       }
     },
     {
@@ -332,6 +375,37 @@
           "E2_5B_01_H3_RANDOMIZATION",
           "E2_5B_02_QUIRE_SECTION_CONTROL"
         ]
+      },
+      "e3_verification": {
+        "verdict": "WITHIN_H1_RZ_SHIFT_AND_BIFOLIO_KEYBLOCK_SUPPORTED",
+        "rz_joined_pages_leaves_bifolios": [
+          224,
+          102,
+          52
+        ],
+        "h1_physical_leaves": 54,
+        "h1_ed_ratio_leaf_kw_q_bh_fdr": 0.008048,
+        "h1_ed_ratio_v101_leaf_kw_q_bh_fdr": 0.01889,
+        "h1_fsa_ve_dy_leaf_kw_q_bh_fdr": 0.008048,
+        "h1_fsa_voa_bridge_leaf_kw_q_bh_fdr": 0.03219,
+        "ed_ratio_icc_bifolio_leaf_page": [
+          0.8123,
+          0.0045,
+          0.1833
+        ],
+        "f58_genre_note": "f58r/f58v (leaf_f58, H3_A, Quire 8 $Q=H) is coded $I=S (3-star recipe-format text page matching Quire 20 genre).",
+        "subeva_ink_density_hand_r2": 0.1078,
+        "subeva_ink_density_hand_q_bh_fdr": 0.04346,
+        "summary_note": "External Zandbergen RZ dialects reveal a significant within-H1 shift across 54 physical leaves (n >> 1, avoiding f58 n=1 limitation) on ZL/v101 ed_ratio, V_E->CODA_DY, and V_OA->BRIDGE, while orthogonal orth_chsh/orth_in remain null. Pure codicological LOPO & MixedLM show bifolio-level variance dominance (ed_ratio ICC 0.81/0.00/0.18). Residualized tok_ink_density varies by hand (R2=0.1078, q=0.04346; singleton H5 excluded), though multi-feature LOPLO hand classification is null.",
+        "ledger_ids": [
+          "E3_S0_04_PHYSICAL_LEAF_INV",
+          "E3_0_01_H1_RZ_ED_RATIO",
+          "E3_0_02_H1_RZ_FSA_ARCS",
+          "E3_0_03_H1_RZ_ORTH_AND_DEF",
+          "E3_0_04_LOPO_KEYBLOCK_VAR",
+          "E3_3_03_SUBEVA_INK_DENSITY",
+          "E3_3_04_SUBEVA_LOPLO_HAND_VS_RZ"
+        ]
       }
     }
   ],
@@ -369,32 +443,71 @@
       "gate": "E3",
       "name": "@Lz/@Ln/@Lt Visual-Label Signals & Direct PyMuPDF Stroke CV",
       "description": "Re-open @Lz zodiac label transitions (ot->ok, a->e) with exact folio-level permutations and held-out pages, plus direct PyMuPDF raster CV on scan pages 101-209.",
-      "status": "READY_FOR_E3"
+      "status": "COMPLETED_E3_RZ_BIFOLIO_AND_CURB_CV_CONFIRMED_ZODIAC_4LEAF_CEILING",
+      "e3_summary": {
+        "within_h1_rz_shift": "54 H1 physical leaves (113 pages): ZL/v101 ed_ratio, V_E->CODA_DY, and V_OA->BRIDGE shift significantly between RZ A and Ae; orth_chsh and orth_in null.",
+        "bifolio_keyblock": "Non-circular LOPO & MixedLM nested variance place dominant variance at the conjugate bifolio level (ed_ratio ICC=0.81/0.00/0.18; V_E->CODA_DY 0.78/0.00/0.22).",
+        "blind_iconography": "34 blind plates (0 text cols; Zodiac kappa=0.824). Zodiac @Lz ot/(ot+ok) separates bar/tub vs nude_free at ring level (ZL/v101 q=0.01889; @Cc control null), but exact 4-leaf permutation hits ceiling p=0.3333 (2/6, q=0.5578). Bio-B @Ln/@Lt and Pharma @Lc/@Lf null.",
+        "physical_ink_cv": "Pilot ICC(2,1) >= 0.91 on Voynich & Latin widths/gaps. Physical REG_02B confirmed on Currier B, null on Currier A (E1/Aligned; E2 caveat). v101-disputed splits average 6.60px (0.318x consensus). D2e_SymMask top-30 matched gaps underpowered (E1 n=6, E2 n=0).",
+        "bh_fdr_rejected": "30/145"
+      },
+      "ledger_ids": [
+        "E3_0_01_H1_RZ_ED_RATIO",
+        "E3_0_02_H1_RZ_FSA_ARCS",
+        "E3_0_04_LOPO_KEYBLOCK_VAR",
+        "E3_0_05_REG02B_HOLDOUT_50_50",
+        "E3_1_01_BLIND_INTERCODER",
+        "E3_1_02_ZODIAC_OT_OVER_OTOK",
+        "E3_1_04_ZODIAC_LOPLO_LOSO",
+        "E3_2_02_PILOT_ICC_GATE",
+        "E3_2_03_PHYS_REG02B_CURB",
+        "E3_2_06_V101_DISPUTED_SPACES",
+        "E3_2_07_D2E_TOP30_MATCHED_GAPS",
+        "E3_3_01_FINAL_M_P_FLOURISH"
+      ]
     },
     {
       "id": "FRONTIER_06_E2_4_NAIBBE_DISCRIMINATOR",
       "gate": "E2",
       "name": "Hard-Gated Naibbe-vs-Cardan Local Stream Discriminator Search",
       "description": "Closed E1 ZERO_POWER gap via D2e_TokenBigram_Spectral_CA3 (1.00 power on Pliny & 14c Italian Naibbe, 0.00 FP on Cardan) and D2a_SlotNorm_Bigram_MI (0.80/1.00 power, 0.00 FP). Voynich survives unbiased symmetric-mask -y|q- ablation on D2e (Z=+11.17 ZL, +12.64 v101); E3 required to separate linguistic cipher from Markov/affix/split-token template mechanisms.",
-      "status": "GATE_BLOCKED_BY_S6_MARKOV_AFFIX_DRIFT (S4_IID_REJECTED_ONLY)",
+      "status": "GATE_BLOCKED_BY_GUARD_0_OF_14_STRICT_SURVIVORS (S4_IID_REJECTED_ONLY; UNVERIFIED_POWER)",
       "ledger_ids": [
         "E2_4_01_HARD_GATE_SUMMARY",
         "E2_4_02_D2a",
         "E2_4_03_D2e",
-        "E2_4_99_GATE_BLOCKED"
+        "E2_4_99_GATE_BLOCKED",
+        "E2_5A_01_DUAL_NEG_GATE_S6",
+        "E2_5A_04_QUALIFIED_D2E_SYMMASK",
+        "E3_S0_01_D2E_SYMMASK_50SEED",
+        "E3_S0_02_D2E_RAW_D2A_50SEED",
+        "E3_S0_03_SLOANE_MS3188_CTRL"
       ],
-      "e2_5_s6_qualified": [
-        "D2e_TokenBigram_Spectral_CA3_SymMask"
-      ],
+      "e2_5_s6_qualified": [],
       "e2_5_s6_blocked": [
         "D2a_SlotNorm_Bigram_MI",
         "D2a_SlotNorm_Bigram_MI_SymMask",
         "D2e_TokenBigram_Spectral_CA3",
+        "D2e_TokenBigram_Spectral_CA3_SymMask",
         "D2f_Lag2_Spectral_CA3",
         "D2g_SingularValue_Decay"
-      ]
+      ],
+      "e3_step0_strict_survivors": "0/14",
+      "e3_step0_patch": {
+        "downgraded_claim": "E2_5A_04_QUALIFIED_D2E_SYMMASK",
+        "new_status": "GATE_BLOCKED_BY_GUARD (UNVERIFIED_POWER)",
+        "strict_survivors": "0/14",
+        "d2e_symmask_s6_50seed_fp": "6/50",
+        "d2e_symmask_s6_cp_upper95_onesided": 0.2232,
+        "d2e_symmask_s6_mean_z": 1.6876,
+        "d2e_symmask_s6_sd_z": 0.9586,
+        "sloane_ms3188_d2e_raw_z": 3.0586,
+        "sloane_ms3188_d2e_raw_q_bh_fdr": 0.02897,
+        "note": "E3 Step 0 50-seed calibration rejects D2e_TokenBigram_Spectral_CA3_SymMask under both |S6_mean_Z| < 1.0 (Z=+1.69+/-0.96) and Clopper-Pearson 1-sided 95% upper bound <= 0.10 (6/50 FPs, upper95=22.32%). Historical glossolalia control Sloane MS 3188 also triggers D2e_raw (Z=+3.06, q=0.02897). 0/14 tested discriminators survive strict Dual-Negative Guard."
+      }
     }
   ],
   "e2_audit_utc": "2026-12-18T13:43:05.367502+00:00",
-  "e2_5_audit_utc": "2026-12-18T14:59:52.859546+00:00"
+  "e2_5_audit_utc": "2026-12-18T14:59:52.859546+00:00",
+  "e3_audit_utc": "2026-12-18T16:04:42.906540+00:00"
 }

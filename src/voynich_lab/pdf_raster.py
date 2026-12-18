@@ -144,13 +144,20 @@ def render_page_thumbnail(
     dpi: int = 120,
     max_width: int | None = 800,
     allow_ocr_zone_raster: bool = False,
+    allow_raster_only_in_ocr_zone: bool = False,
 ) -> RenderResult:
-    """Render a PDF page strictly to RGB raster PNG via PyMuPDF without reading text."""
-    if is_blocked_ocr_page(page_num_1based) and not allow_ocr_zone_raster:
+    """Render a PDF page strictly to RGB raster PNG via PyMuPDF without reading text.
+
+    Default behavior refuses pages 3-100 unless explicit opt-in
+    `allow_raster_only_in_ocr_zone=True` (or legacy `allow_ocr_zone_raster=True`)
+    is supplied. Embedded OCR text extraction remains 100% hard-blocked.
+    """
+    allow_raster = bool(allow_ocr_zone_raster or allow_raster_only_in_ocr_zone)
+    if is_blocked_ocr_page(page_num_1based) and not allow_raster:
         raise RuntimeError(
             f"Refusing to rasterize OCR-corrupted zone page {page_num_1based} by default "
-            "(scan pages are 101-209 and cover pages are 1-2). Pass allow_ocr_zone_raster=True "
-            "only for explicit visual inspection of raw scans."
+            "(scan pages are 101-209 and cover pages are 1-2). Pass allow_raster_only_in_ocr_zone=True "
+            "only for explicit raster-only inspection of raw scans."
         )
     out = Path(output_path)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -180,6 +187,115 @@ def render_page_thumbnail(
         file_size_bytes=out.stat().st_size,
         pixel_std=pixel_std,
     )
+
+
+def extract_raw_scan_image(
+    pdf_path: str | Path,
+    page_num_1based: int,
+    output_path: str | Path,
+    *,
+    folio_label: str = "",
+    allow_raster_only_in_ocr_zone: bool = False,
+) -> RenderResult:
+    """Extract the largest native embedded raster scan XObject via doc.extract_image(xref).
+
+    Never calls get_text(), get_textpage(), search_for(), or text-layer rendering.
+    Pages 3-100 require explicit opt-in `allow_raster_only_in_ocr_zone=True`.
+    """
+    if is_blocked_ocr_page(page_num_1based) and not allow_raster_only_in_ocr_zone:
+        raise RuntimeError(
+            f"Refusing to extract raster from OCR-corrupted zone page {page_num_1based} by default. "
+            "Pass allow_raster_only_in_ocr_zone=True for explicit raster-only inspection."
+        )
+    from PIL import Image
+    import io
+
+    out = Path(output_path)
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    with SafeVoynichPDF(pdf_path) as pdf:
+        guarded_page = pdf.page(page_num_1based)
+        imgs = guarded_page._page.get_images(full=True)
+        if not imgs:
+            raise RuntimeError(f"No embedded scan image found on page {page_num_1based}")
+        # Pick largest embedded raster image by pixel area (width * height)
+        best = max(imgs, key=lambda item: int(item[2]) * int(item[3]))
+        xref = int(best[0])
+        extracted = pdf._doc.extract_image(xref)  # type: ignore[union-attr]
+        raw_bytes = extracted["image"]
+        with Image.open(io.BytesIO(raw_bytes)) as im:
+            rgb = im.convert("RGB")
+            rgb.save(str(out))
+            arr = np.asarray(rgb, dtype=np.uint8)
+            width_px, height_px = rgb.size
+            channels = int(arr.shape[2]) if arr.ndim == 3 else 1
+            pixel_std = float(np.std(arr))
+
+    return RenderResult(
+        page_num_1based=page_num_1based,
+        folio_label=folio_label,
+        output_path=out,
+        width_px=int(width_px),
+        height_px=int(height_px),
+        channels=channels,
+        file_size_bytes=out.stat().st_size,
+        pixel_std=pixel_std,
+    )
+
+
+def audit_ocr_zone_scan_images(
+    pdf_path: str | Path = DEFAULT_PDF_PATH,
+    sample_pages: tuple[tuple[int, str], ...] = ((3, "f1r"), (5, "f2r"), (41, "f20r")),
+) -> list[dict[str, Any]]:
+    """Verify pages 3-100 hold full-resolution non-blank scan images while OCR text stays blocked."""
+    from PIL import Image
+    import io
+
+    rows: list[dict[str, Any]] = []
+    with SafeVoynichPDF(pdf_path) as pdf:
+        for pno, folio in sample_pages:
+            pg = pdf.page(pno)
+            # Actively verify OCR text extraction hard-blocks on this page
+            text_blocked = False
+            try:
+                pg.get_text()
+            except RuntimeError:
+                text_blocked = True
+            imgs = pg._page.get_images(full=True)
+            best = max(imgs, key=lambda item: int(item[2]) * int(item[3])) if imgs else None
+            if best is None:
+                rows.append(
+                    {
+                        "page_num_1based": pno,
+                        "folio": folio,
+                        "text_hard_blocked": text_blocked,
+                        "has_embedded_scan": False,
+                        "width_px": 0,
+                        "height_px": 0,
+                        "pixel_std": 0.0,
+                        "non_blank_verified": False,
+                    }
+                )
+                continue
+            extracted = pdf._doc.extract_image(int(best[0]))  # type: ignore[union-attr]
+            with Image.open(io.BytesIO(extracted["image"])) as im:
+                arr = np.asarray(im.convert("RGB"), dtype=np.uint8)
+                pstd = float(np.std(arr))
+                w_px, h_px = im.size
+            rows.append(
+                {
+                    "page_num_1based": pno,
+                    "folio": folio,
+                    "text_hard_blocked": text_blocked,
+                    "has_embedded_scan": True,
+                    "n_embedded_images": len(imgs),
+                    "width_px": int(w_px),
+                    "height_px": int(h_px),
+                    "pixel_std": round(pstd, 3),
+                    "non_blank_verified": bool(pstd > 20.0 and w_px >= 800 and h_px >= 1000),
+                }
+            )
+    return rows
 
 
 def render_verification_thumbnails(

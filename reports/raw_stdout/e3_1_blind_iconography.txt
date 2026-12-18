@@ -1,0 +1,47 @@
+========================================================================================
+EXPERIMENT E3 — TRACK E3.1: BLIND ICONOGRAPHIC LABEL GROUNDING (@Lz, @Ln, @Lt, @Lc, @Lf)
+Blind CSV: corpus/blind_iconography.csv (n=34 plates, ZERO text columns) | N_perms=1000
+========================================================================================
+
+--- 1. BLIND VISUAL CODING INTER-CODER AGREEMENT (PASS 1 CV VS PASS 2 ANONYMIZED RUBRIC) ---
+  Zodiac (n=12 panels) : Cohen's kappa=0.824 | exact_agree=91.7% | ordinal ICC(2,1)=1.000
+  Bio-B  (n=11 plates) : Cohen's kappa=0.633 | exact_agree=81.8% | ordinal ICC(2,1)=0.722
+  Pharma (n=11 plates) : exact jar-presence agreement=90.9%
+
+--- 2. ZODIAC GLOBAL VISUAL-CLASS TESTS & LOPLO/LOSO CLASSIFICATION (@Lz VS @Cc CONTROL) ---
+  [Note: 12 zodiac signs span 4 physical leaves (leaf_f70..leaf_f73; leaf_f72 holds 6 panels across r/v).]
+  Slice            | Metric        | Bar/Tub | NudeFree | Ring Perm p              | Exact 4-Leaf p
+  ------------------------------------------------------------------------------------------------------
+  ZL_Lz            | a_over_ae     |   0.838 |    0.413 | p = 0.018981 (k=18/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  ZL_Lz            | ed_ratio      |   0.000 |    0.315 | p = 0.0549451 (k=54/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  ZL_Lz            | ot_over_otok  |   0.754 |    0.363 | p = 0.002997 (k=2/1000)  | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  ZL_Cc_control    | a_over_ae     |   0.391 |    0.381 | p = 0.89011 (k=890/1000) | p = 0.6667 (exact 4/6 across 4 physical leaves)
+  ZL_Cc_control    | ed_ratio      |   0.134 |    0.355 | p = 0.043956 (k=43/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  ZL_Cc_control    | ot_over_otok  |   0.677 |    0.674 | p = 0.967033 (k=967/1000) | p = 1.0000 (exact 6/6 across 4 physical leaves)
+  v101_Lz          | a_over_ae     |   0.851 |    0.491 | p = 0.027972 (k=27/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  v101_Lz          | ed_ratio      |   0.000 |    0.295 | p = 0.046953 (k=46/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  v101_Lz          | ot_over_otok  |   0.766 |    0.388 | p = 0.002997 (k=2/1000)  | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  v101_Cc_control  | a_over_ae     |   0.442 |    0.473 | p = 0.628372 (k=628/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  v101_Cc_control  | ed_ratio      |   0.115 |    0.332 | p = 0.046953 (k=46/1000) | p = 0.3333 (exact 2/6 across 4 physical leaves)
+  v101_Cc_control  | ot_over_otok  |   0.669 |    0.693 | p = 0.796204 (k=796/1000) | p = 0.6667 (exact 4/6 across 4 physical leaves)
+
+  [Out-of-Sample Morphological Classification of Blind nymph_state (Zero Folio Features)]:
+    ZL_Lz           : LOPLO LogReg BalAcc=0.857 | LOPLO Centroid BalAcc=0.857 (p = 0.017982 (k=17/1000)) | LOSO Centroid BalAcc=0.857 (p = 0.014985 (k=14/1000))
+    ZL_Cc_control   : LOPLO LogReg BalAcc=0.443 | LOPLO Centroid BalAcc=0.443 (p = 0.505495 (k=505/1000)) | LOSO Centroid BalAcc=0.629 (p = 0.21978 (k=219/1000))
+    v101_Lz         : LOPLO LogReg BalAcc=0.857 | LOPLO Centroid BalAcc=0.857 (p = 0.025974 (k=25/1000)) | LOSO Centroid BalAcc=0.857 (p = 0.023976 (k=23/1000))
+    v101_Cc_control : LOPLO LogReg BalAcc=0.343 | LOPLO Centroid BalAcc=0.343 (p = 0.726274 (k=726/1000)) | LOSO Centroid BalAcc=0.729 (p = 0.0799201 (k=79/1000))
+
+--- 3. BALNEOLOGICAL (@Ln vs @Lt) & PHARMACEUTICAL (@Lc vs @Lf) PAIRED LEAF & LOPLO AUDIT ---
+  ZL_Bio_Ln_vs_Lt      (60 vs 51 toks, 5 shared leaves): LOPLO BalAcc=0.454 (p = 0.79021 (k=790/1000)) | paired d_a/(a+e)=-0.146 (p = 0.6875 (exact 22/32 leaf sign-flips)) | d_len=-0.042 (p = 0.9375 (exact 30/32 leaf sign-flips))
+  v101_Bio_Ln_vs_Lt    (63 vs 52 toks, 5 shared leaves): LOPLO BalAcc=0.593 (p = 0.031968 (k=31/1000)) | paired d_a/(a+e)=-0.249 (p = 0.3750 (exact 12/32 leaf sign-flips)) | d_len=-0.119 (p = 0.9375 (exact 30/32 leaf sign-flips))
+  ZL_Pharma_Lc_vs_Lf   (36 vs 205 toks, 4 shared leaves): LOPLO BalAcc=0.557 (p = 0.0999001 (k=99/1000)) | paired d_a/(a+e)=+0.086 (p = 0.3750 (exact 6/16 leaf sign-flips)) | d_len=+1.381 (p = 0.1250 (exact 2/16 leaf sign-flips))
+  v101_Pharma_Lc_vs_Lf (40 vs 215 toks, 4 shared leaves): LOPLO BalAcc=0.523 (p = 0.206793 (k=206/1000)) | paired d_a/(a+e)=+0.107 (p = 0.2500 (exact 4/16 leaf sign-flips)) | d_len=+1.133 (p = 0.5000 (exact 8/16 leaf sign-flips))
+  Bio-B @Ln vs Blind Pool Color (green n=2 vs blue/mix n=3 leaves): ed=0.700 vs 0.172 | p = 0.1000 (exact 1/10 leaf combinations)
+
+--- 4. ISOLATED-LABEL VS RUNNING-TEXT COMPRESSION & 5g KN PERSISTENCE (MATCHED N, 10 SEEDS) ---
+  Comparison                       |    N | Lab/Run Zlib    | Lab/Run CompLink  | Lab/Run 5gKN OR
+  ------------------------------------------------------------------------------------------------
+  ZL_Lz_vs_Cc                      |  345 | 0.383 / 0.382   | 0.536 / 0.520     | 3.65 / 2.39
+  v101_Lz_vs_Cc                    |  365 | 0.457 / 0.457   | 0.476 / 0.462     | 3.12 / 3.10
+  ZL_AllTargetLabels_vs_RunningP0  |  697 | 0.386 / 0.340   | 0.540 / 0.561     | 4.11 / 4.24
+  v101_AllTargetLabels_vs_RunningP0 |  735 | 0.453 / 0.417   | 0.480 / 0.534     | 5.09 / 3.12

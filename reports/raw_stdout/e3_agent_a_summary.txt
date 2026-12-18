@@ -1,0 +1,49 @@
+========================================================================================
+EXPERIMENT E3 — AGENT A (THE BREAKER) UNIFIED SUMMARY & BH-FDR FAMILY
+Generated UTC: 2026-12-18T16:04:42.906540+00:00
+Unified BH-FDR Family: m = 145 tests | Rejected (q <= 0.05): 30/145
+========================================================================================
+  Step 0 Strict Survivors : 0/14
+  E3.0 H1 RZ Leaves       : 54 leaves (113 pages)
+  E3.0 REG_02B Holdout    : dual_replicated=True
+  E3.1 Blind CSV Rows     : 34 (Zodiac kappa=0.824)
+  E3.2 Pilot ICC Gate     : Voynich=True (W=0.9227, G=0.9463) | Latin=True
+  E3.3 Aligned Tokens     : N=685 across 16 leaves | -m verdict=NEUTRAL_OR_MIXED_GEOMETRY
+
+  [Figures Generated (300 DPI)]:
+    e3_0: reports/figures/e3/e3_0_rz_codicology_and_reg02b.png (420,905 bytes)
+    e3_1: reports/figures/e3/e3_1_blind_iconography.png (382,424 bytes)
+    e3_2: reports/figures/e3/e3_2_full_ms_ink_and_gaps.png (568,164 bytes)
+    e3_3: reports/figures/e3/e3_3_stroke_geometry.png (349,647 bytes)
+
+  [Significant BH-FDR Hypotheses (q <= 0.05)]:
+    E3_2_V101_DISP_VS_CONSENSUS                      | p = 1.224e-51 | q = 1.775e-49
+    E3_0_H1_PGCLUS_OLS_fsa_ve_to_dy_pct              | p = 5.208e-06 | q = 0.0003698
+    E3_2_V101_DISP_VS_INTRAWORD                      | p = 7.652e-06 | q = 0.0003698
+    STEP0_D2E_RAW_Voynich_ZL_CurrierB                | p = 0.000999 | q = 0.008048
+    E3_0_H1_LEAF_KW_ed_ratio                         | p = 0.000999 | q = 0.008048
+    E3_0_H1_LEAF_KW_fsa_ve_to_dy_pct                 | p = 0.000999 | q = 0.008048
+    E3_0_H1_LEAF_AE_VS_A_fsa_ve_to_dy_pct            | p = 0.000999 | q = 0.008048
+    E3_0_LOPO_BIF_VS_QUIRE_ed_ratio                  | p = 0.000999 | q = 0.008048
+    E3_0_LOPO_BIF_VS_QUIRE_fsa_ve_to_dy_pct          | p = 0.000999 | q = 0.008048
+    E3_0_REG02B_CURB_discovery_zl                    | p = 0.000999 | q = 0.008048
+    E3_0_REG02B_CURB_confirmatory_zl                 | p = 0.000999 | q = 0.008048
+    E3_0_REG02B_CURB_discovery_v101                  | p = 0.000999 | q = 0.008048
+    E3_0_REG02B_H3_MATCHED_H3_B_zl                   | p = 0.000999 | q = 0.008048
+    E3_2_PHYS_REG02B_Currier_B_E1                    | p = 0.000999 | q = 0.008048
+    E3_2_PHYS_REG02B_Currier_B_E2                    | p = 0.000999 | q = 0.008048
+    E3_2_PHYS_REG02B_Currier_A_E2                    | p = 0.000999 | q = 0.008048
+    E3_2_PHYS_REG02B_H3_B_E1                         | p = 0.000999 | q = 0.008048
+    E3_2_PHYS_REG02B_Currier_B_Aligned               | p = 0.000999 | q = 0.008048
+    E3_0_LOPO_BIF_VS_QUIRE_orth_chsh_prefix_rate     | p = 0.001998 | q = 0.01525
+    E3_0_H1_LEAF_KW_ed_ratio_v101                    | p = 0.002997 | q = 0.01889
+    E3_0_H1_LEAF_AE_VS_A_ed_ratio_v101               | p = 0.002997 | q = 0.01889
+    E3_1_ZODIAC_RING_ZL_Lz_ot_over_otok              | p = 0.002997 | q = 0.01889
+    E3_1_ZODIAC_RING_v101_Lz_ot_over_otok            | p = 0.002997 | q = 0.01889
+    E3_0_H1_LEAF_AE_VS_A_fsa_voa_to_bridge_pct       | p = 0.003996 | q = 0.02414
+    STEP0_D2E_RAW_Sloane_MS3188_Enochian             | p = 0.004995 | q = 0.02897
+    E3_0_H1_LEAF_AE_VS_A_ed_ratio                    | p = 0.005994 | q = 0.03219
+    E3_0_H1_LEAF_KW_fsa_voa_to_bridge_pct            | p = 0.005994 | q = 0.03219
+    E3_0_LOPO_LEAF_VS_BIF_orth_in_suffix_rate        | p = 0.008991 | q = 0.04346
+    E3_0_REG02B_CURB_confirmatory_v101               | p = 0.008991 | q = 0.04346
+    E3_3_RESID_HAND_OLS_tok_ink_density              | p = 0.008991 | q = 0.04346

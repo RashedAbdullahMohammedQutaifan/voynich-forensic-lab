@@ -1,0 +1,44 @@
+========================================================================================
+EXPERIMENT E3 — STEP 0 CONSISTENCY PATCH, PHYSICAL-LEAF AUDIT & 50-SEED CALIBRATION
+50-Seed Calibration: seeds 42..91 (n=50) | N_match=6000 | N_perms=1000
+========================================================================================
+
+--- 1. MANDATORY E2.5 S6 GUARD CONSISTENCY PATCH ---
+  Target Claim : E2_5A_04_QUALIFIED_D2E_SYMMASK
+  Prior Status : PROMOTED (CAVEAT_NON_YQ_MARKOV_DRIFT)
+  New Status   : GATE_BLOCKED_BY_GUARD (UNVERIFIED_POWER)
+  Strict Guard : 0/14 tested general statistical discriminators pass strict Dual-Negative Guard.
+  Rationale    : Violates |S6_mean_Z| < 1.0 guard (E2.5 10-seed S6_mean_Z=+1.51+/-0.59; E3 50-seed S6_mean_Z=+1.69+/-0.96, S6_FP=6/50, CP_upper95_onesided=0.2232).
+
+--- 2. VERIFIED PHYSICAL-LEAF (physical_leaf_id) VS PAGE INVENTORY (ZL3b-n) ---
+  H1   : all=113 pages / 54 physical leaves (11037 toks) | clean_run=113 pages / 54 leaves (10719 toks)
+  H2   : all= 46 pages / 22 physical leaves (11165 toks) | clean_run= 46 pages / 22 leaves (11012 toks)
+  H3   : all= 33 pages / 16 physical leaves (11766 toks) | clean_run= 31 pages / 16 leaves (11720 toks)
+  H3_A : all=  2 pages /  1 physical leaves (  753 toks) | clean_run=  2 pages /  1 leaves (  752 toks)
+  H3_B : all= 28 pages / 14 physical leaves (10963 toks) | clean_run= 28 pages / 14 leaves (10923 toks)
+  H4   : all= 26 pages /  7 physical leaves ( 3083 toks) | clean_run= 26 pages /  7 leaves ( 2502 toks)
+  H5   : all=  7 pages /  4 physical leaves (  926 toks) | clean_run=  7 pages /  4 leaves (  874 toks)
+  H_@  : all=  1 pages /  1 physical leaves (  461 toks) | clean_run=  1 pages /  1 leaves (  461 toks)
+  Genre Note: f58r/f58v (leaf_f58, H3_A, Quire 8 $Q=H) is coded $I=S (3-star recipe-format text page matching Quire 20 genre).
+
+--- 3. 50-SEED CLOPPER-PEARSON FP CALIBRATION (S4 CARDAN & S6 MARKOV-AFFIX-DRIFT) ---
+  Clopper-Pearson Reference (1-sided 95% upper / 2-sided 95% CI): 0/10=25.9% (2s 30.8%), 0/50=5.8% (2s 7.1%), 1/50=9.1% (2s 10.6%)
+  Discriminator                          | Scheme       | FP     | 1s_Up95 | 2s_CI95         | Mean_Z +/- SD   | Verdict
+  ------------------------------------------------------------------------------------------------------------------
+  D2e_TokenBigram_Spectral_CA3_SymMask   | S4_Cardan    |  0/50  |   5.82% | [ 0.0, 7.1]%    |  -0.16 +/- 0.92 | 
+  D2e_TokenBigram_Spectral_CA3_SymMask   | S6_Markov    |  6/50  |  22.32% | [ 4.5,24.3]%    |  +1.69 +/- 0.96 | GATE_BLOCKED_BY_S6_FP (UNVERIFIED_POWER)
+  D2e_TokenBigram_Spectral_CA3           | S4_Cardan    |  0/50  |   5.82% | [ 0.0, 7.1]%    |  -0.23 +/- 0.86 | 
+  D2e_TokenBigram_Spectral_CA3           | S6_Markov    | 34/50  |  78.79% | [53.3,80.5]%    |  +3.73 +/- 1.30 | GATE_BLOCKED_BY_S6_FP (UNVERIFIED_POWER)
+  D2a_SlotNorm_Bigram_MI_SymMask         | S4_Cardan    |  0/50  |   5.82% | [ 0.0, 7.1]%    |  -0.15 +/- 1.05 | 
+  D2a_SlotNorm_Bigram_MI_SymMask         | S6_Markov    | 13/50  |  38.13% | [14.6,40.3]%    |  +2.08 +/- 1.50 | GATE_BLOCKED_BY_S6_FP (UNVERIFIED_POWER)
+
+--- 4. ALPHABET-AGNOSTIC HISTORICAL NEGATIVE CONTROL: SLOANE MS 3188 (JOHN DEE ENOCHIAN) ---
+  Matched N = 4058 tokens (Sloane raw clean lines=527, tokens=4058; EVA -y/q- mask NOT applied to Enochian)
+  Corpus                     |  D2e_raw Z | blindMin Cos (pair)   | 1-Edit GCC |   5g KN OR
+  ----------------------------------------------------------------------------------------
+  Sloane_MS3188_Enochian     |      +3.06 | 0.0743 (e<->g)        |      0.794 |      10.56
+  Voynich_ZL_CurrierB        |     +10.46 | 0.0000 (c<->q)        |      0.903 |       1.19
+  Voynich_ZL_CurrierA        |      +2.48 | 0.0007 (c<->n)        |      0.894 |       2.55
+  S3_naibbe_pliny            | +4.34+/-1.82 | 0.0000 +/- 0.0000   |      0.676 |       1.97
+  S4_cardan_slot_table       | -0.41+/-0.66 | 0.0000 +/- 0.0000   |      0.593 |       1.08
+  S6_markov_affix_drift      | +1.70+/-1.30 | 0.0000 +/- 0.0000   |      0.943 |       1.75

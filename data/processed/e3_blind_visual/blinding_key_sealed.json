@@ -1,0 +1,274 @@
+{
+  "blind_z01": {
+    "blind_id": "blind_z01",
+    "domain": "zodiac",
+    "folio": "f71v",
+    "physical_leaf_id": "leaf_f71",
+    "pdf_page_1based": 130,
+    "foldout_panel": "foldout_panel_1of4"
+  },
+  "blind_z02": {
+    "blind_id": "blind_z02",
+    "domain": "zodiac",
+    "folio": "f71r",
+    "physical_leaf_id": "leaf_f71",
+    "pdf_page_1based": 129,
+    "foldout_panel": "single_recto"
+  },
+  "blind_z03": {
+    "blind_id": "blind_z03",
+    "domain": "zodiac",
+    "folio": "f72v3",
+    "physical_leaf_id": "leaf_f72",
+    "pdf_page_1based": 131,
+    "foldout_panel": "foldout_panel_1of2"
+  },
+  "blind_z04": {
+    "blind_id": "blind_z04",
+    "domain": "zodiac",
+    "folio": "f70v1",
+    "physical_leaf_id": "leaf_f70",
+    "pdf_page_1based": 128,
+    "foldout_panel": "single_verso"
+  },
+  "blind_z05": {
+    "blind_id": "blind_z05",
+    "domain": "zodiac",
+    "folio": "f72v2",
+    "physical_leaf_id": "leaf_f72",
+    "pdf_page_1based": 131,
+    "foldout_panel": "foldout_panel_2of2"
+  },
+  "blind_z06": {
+    "blind_id": "blind_z06",
+    "domain": "zodiac",
+    "folio": "f72r2",
+    "physical_leaf_id": "leaf_f72",
+    "pdf_page_1based": 130,
+    "foldout_panel": "foldout_panel_3of4"
+  },
+  "blind_z07": {
+    "blind_id": "blind_z07",
+    "domain": "zodiac",
+    "folio": "f72v1",
+    "physical_leaf_id": "leaf_f72",
+    "pdf_page_1based": 132,
+    "foldout_panel": "foldout_panel_3of3"
+  },
+  "blind_z08": {
+    "blind_id": "blind_z08",
+    "domain": "zodiac",
+    "folio": "f72r3",
+    "physical_leaf_id": "leaf_f72",
+    "pdf_page_1based": 130,
+    "foldout_panel": "foldout_panel_4of4_partial_fold"
+  },
+  "blind_z09": {
+    "blind_id": "blind_z09",
+    "domain": "zodiac",
+    "folio": "f70v2",
+    "physical_leaf_id": "leaf_f70",
+    "pdf_page_1based": 127,
+    "foldout_panel": "foldout_outer"
+  },
+  "blind_z10": {
+    "blind_id": "blind_z10",
+    "domain": "zodiac",
+    "folio": "f72r1",
+    "physical_leaf_id": "leaf_f72",
+    "pdf_page_1based": 130,
+    "foldout_panel": "foldout_panel_2of4"
+  },
+  "blind_z11": {
+    "blind_id": "blind_z11",
+    "domain": "zodiac",
+    "folio": "f73v",
+    "physical_leaf_id": "leaf_f73",
+    "pdf_page_1based": 134,
+    "foldout_panel": "single_verso"
+  },
+  "blind_z12": {
+    "blind_id": "blind_z12",
+    "domain": "zodiac",
+    "folio": "f73r",
+    "physical_leaf_id": "leaf_f73",
+    "pdf_page_1based": 133,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b01": {
+    "blind_id": "blind_b01",
+    "domain": "bio",
+    "folio": "f78r",
+    "physical_leaf_id": "leaf_f78",
+    "pdf_page_1based": 141,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b02": {
+    "blind_id": "blind_b02",
+    "domain": "bio",
+    "folio": "f82r",
+    "physical_leaf_id": "leaf_f82",
+    "pdf_page_1based": 149,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b03": {
+    "blind_id": "blind_b03",
+    "domain": "bio",
+    "folio": "f82v",
+    "physical_leaf_id": "leaf_f82",
+    "pdf_page_1based": 150,
+    "foldout_panel": "single_verso"
+  },
+  "blind_b04": {
+    "blind_id": "blind_b04",
+    "domain": "bio",
+    "folio": "f81v",
+    "physical_leaf_id": "leaf_f81",
+    "pdf_page_1based": 148,
+    "foldout_panel": "single_verso"
+  },
+  "blind_b05": {
+    "blind_id": "blind_b05",
+    "domain": "bio",
+    "folio": "f84r",
+    "physical_leaf_id": "leaf_f84",
+    "pdf_page_1based": 153,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b06": {
+    "blind_id": "blind_b06",
+    "domain": "bio",
+    "folio": "f77r",
+    "physical_leaf_id": "leaf_f77",
+    "pdf_page_1based": 139,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b07": {
+    "blind_id": "blind_b07",
+    "domain": "bio",
+    "folio": "f80r",
+    "physical_leaf_id": "leaf_f80",
+    "pdf_page_1based": 145,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b08": {
+    "blind_id": "blind_b08",
+    "domain": "bio",
+    "folio": "f83v",
+    "physical_leaf_id": "leaf_f83",
+    "pdf_page_1based": 152,
+    "foldout_panel": "single_verso"
+  },
+  "blind_b09": {
+    "blind_id": "blind_b09",
+    "domain": "bio",
+    "folio": "f83r",
+    "physical_leaf_id": "leaf_f83",
+    "pdf_page_1based": 151,
+    "foldout_panel": "single_recto"
+  },
+  "blind_b10": {
+    "blind_id": "blind_b10",
+    "domain": "bio",
+    "folio": "f75v",
+    "physical_leaf_id": "leaf_f75",
+    "pdf_page_1based": 136,
+    "foldout_panel": "single_verso"
+  },
+  "blind_b11": {
+    "blind_id": "blind_b11",
+    "domain": "bio",
+    "folio": "f77v",
+    "physical_leaf_id": "leaf_f77",
+    "pdf_page_1based": 140,
+    "foldout_panel": "single_verso"
+  },
+  "blind_p01": {
+    "blind_id": "blind_p01",
+    "domain": "pharma",
+    "folio": "f100v",
+    "physical_leaf_id": "leaf_f100",
+    "pdf_page_1based": 178,
+    "foldout_panel": "foldout_panel_1of2"
+  },
+  "blind_p02": {
+    "blind_id": "blind_p02",
+    "domain": "pharma",
+    "folio": "f88v",
+    "physical_leaf_id": "leaf_f88",
+    "pdf_page_1based": 162,
+    "foldout_panel": "foldout_panel_1of3"
+  },
+  "blind_p03": {
+    "blind_id": "blind_p03",
+    "domain": "pharma",
+    "folio": "f102v2",
+    "physical_leaf_id": "leaf_f102",
+    "pdf_page_1based": 181,
+    "foldout_panel": "foldout_panel_1of2"
+  },
+  "blind_p04": {
+    "blind_id": "blind_p04",
+    "domain": "pharma",
+    "folio": "f102v1",
+    "physical_leaf_id": "leaf_f102",
+    "pdf_page_1based": 182,
+    "foldout_panel": "foldout_panel_2of2"
+  },
+  "blind_p05": {
+    "blind_id": "blind_p05",
+    "domain": "pharma",
+    "folio": "f89r2",
+    "physical_leaf_id": "leaf_f89",
+    "pdf_page_1based": 162,
+    "foldout_panel": "foldout_panel_3of3"
+  },
+  "blind_p06": {
+    "blind_id": "blind_p06",
+    "domain": "pharma",
+    "folio": "f89r1",
+    "physical_leaf_id": "leaf_f89",
+    "pdf_page_1based": 162,
+    "foldout_panel": "foldout_panel_2of3"
+  },
+  "blind_p07": {
+    "blind_id": "blind_p07",
+    "domain": "pharma",
+    "folio": "f99r",
+    "physical_leaf_id": "leaf_f99",
+    "pdf_page_1based": 175,
+    "foldout_panel": "single_recto"
+  },
+  "blind_p08": {
+    "blind_id": "blind_p08",
+    "domain": "pharma",
+    "folio": "f88r",
+    "physical_leaf_id": "leaf_f88",
+    "pdf_page_1based": 161,
+    "foldout_panel": "single_recto"
+  },
+  "blind_p09": {
+    "blind_id": "blind_p09",
+    "domain": "pharma",
+    "folio": "f100r",
+    "physical_leaf_id": "leaf_f100",
+    "pdf_page_1based": 177,
+    "foldout_panel": "single_recto"
+  },
+  "blind_p10": {
+    "blind_id": "blind_p10",
+    "domain": "pharma",
+    "folio": "f101v",
+    "physical_leaf_id": "leaf_f101",
+    "pdf_page_1based": 179,
+    "foldout_panel": "single_verso"
+  },
+  "blind_p11": {
+    "blind_id": "blind_p11",
+    "domain": "pharma",
+    "folio": "f99v",
+    "physical_leaf_id": "leaf_f99",
+    "pdf_page_1based": 176,
+    "foldout_panel": "single_verso"
+  }
+}
