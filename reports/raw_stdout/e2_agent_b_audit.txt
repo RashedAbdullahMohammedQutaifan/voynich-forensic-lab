@@ -1,0 +1,39 @@
+============================================================================================================================
+EXPERIMENT E2 — PHASE B: AGENT B (THE EXECUTIONER) INDEPENDENT ADVERSARIAL AUDIT
+============================================================================================================================
+Audited Payload: e2_agent_a_payload.json | Seeds=42..51 (n=10) | N_match=6000 | Perms=1000 | Overall Audit Pass=True
+----------------------------------------------------------------------------------------------------------------------------
+1. ADVERSARIAL AUDIT GATES (6/6 INDEPENDENT CHECKS):
+  [PASS] GATE_1_ZERO_FOLIO_LEAKAGE              | max_overlap=0, indep_fold_check=True (82 Currier B folios)
+  [PASS] GATE_2_SAMPLE_SIZE_PARITY              | H3_rand_exact=True, H3_contig_max_delta=(ZL:1, v101:0), E2.2_N=True, E2.3_N=True, E2.4_N=True (N_match=6000)
+  [PASS] GATE_3_NULL_MODEL_AND_P_HYGIENE        | missing=[], zero_p=[], forbidden=[], n_perms=1000, all_p_in_(0,1]=True
+  [PASS] GATE_4_BH_FDR_VERIFICATION             | m=79, max_abs_diff=0.00e+00
+  [PASS] GATE_5_INDEPENDENT_SPOT_RECOMPUTE      | H3_A_ed_err=0.00e+00, v101_edge_cons=+1.1e-15, v101_edge_match=True, v101_rc_match=True, MDL_id_err=0.00e+00, raw_H3_clean_counts=(ZL:752/10923, v101:781/11888)
+  [PASS] GATE_6_E2_4_HARD_GATE_AND_SEPARATION   | qualified_local=['D2a_SlotNorm_Bigram_MI', 'D2e_TokenBigram_Spectral_CA3'], qualified_macro=[], blocked=12, leaked_blocked=[]
+----------------------------------------------------------------------------------------------------------------------------
+2. TRACK E2.4 LOCAL_STREAM vs MACRO_TOPICAL SEPARATION & VOYNICH -y -> q- ABLATION:
+  LOCAL_STREAM Qualified (2):  ['D2a_SlotNorm_Bigram_MI', 'D2e_TokenBigram_Spectral_CA3'] (Valid tests of cross-space sequential / stream dependence distinguishing Naibbe from i.i.d. Cardan)
+  MACRO_TOPICAL Qualified (0): [] (Distinguishes non-stationary/topical prose from stationary Cardan S4 ONLY — NOT proof of cipher over session-drifting template)
+  GATE-BLOCKED (12, UNVERIFIED_POWER — zero evaluation on Voynich): ['D1a_CrossSpace_Char1_MI', 'D1b_CrossSpace_Boundary2_MI', 'D2b_SlotNorm_Trigram_Gain', 'D2c_CrossBoundary_SlotAffix_MI', 'D2d_CrossSpace_Spectral_CA3', 'D3a_Burstiness_Fano', 'D3b_RareStem_Recurrence', 'D3c_Topic_Autocorr_Lag1_5', 'D4a_WordLen_Autocorr_Lag1', 'D4b_Zlib_Compress_Delta', 'D4c_NoSpace_Zlib_Delta', 'D4d_CrossSpace_CharLM_Gain']
+  Voynich Currier B Symmetric-Mask Ablation (method=symmetric_pair_mask_on_intact_lines; -y | q- in ZL3b-n, -9 | 4- in v101):
+    [Voynich_ZL3b_Currier_B_no_yq] pairs_masked=749:
+      D2a_SlotNorm_Bigram_MI           Original Z=+13.02 (det=1.00) -> SymMask Ablated Z= +2.06 (det=0.00, med_p=0.0255)
+      D2e_TokenBigram_Spectral_CA3     Original Z=+25.17 (det=1.00) -> SymMask Ablated Z=+11.17 (det=1.00, med_p=0.0010)
+    [Voynich_v101_Currier_B_no_94] pairs_masked=707:
+      D2a_SlotNorm_Bigram_MI           Original Z=+14.69 (det=1.00) -> SymMask Ablated Z= +5.59 (det=1.00, med_p=0.0010)
+      D2e_TokenBigram_Spectral_CA3     Original Z=+25.42 (det=1.00) -> SymMask Ablated Z=+12.64 (det=1.00, med_p=0.0010)
+    [S4_cardan_slot_table Symmetric-Mask Null Calibration] D2a: FP=0.00 Z=-0.58+/-1.04, D2e: FP=0.00 Z=-0.07+/-0.65
+----------------------------------------------------------------------------------------------------------------------------
+3. FINAL AUDITED VERDICTS:
+  [E2.1 Dialect Decoupled from Scribe (H3_A vs H3_B)] => PROMOTED
+  [E2.1 a<->e Invariant Across All 5 Hands H1..H5]    => PROMOTED
+  [E2.2 REG_01 Right-Context Positional Allography]   => PROMOTED (TRANSCRIPTION_INVARIANT)
+  [E2.2 REG_02A Line-Final Glyph Conservation Jump]   => PROMOTED (TRANSCRIPTION_INVARIANT)
+  [E2.2 REG_02B Right-Margin Token Shortening]        => NOT_SUPPORTED (EVA_ARTIFACT)
+  [E2.2 REG_03 U-Shape Line-Edge Entropy]             => PROMOTED (TRANSCRIPTION_INVARIANT)
+  [E2.2 REG_04 1-Edit Star Graph Topology]            => PROMOTED (TRANSCRIPTION_INVARIANT)
+  [E2.2 5g KN 3-Way Persistence]                      => PROMOTED (TRANSCRIPTION_INVARIANT)
+  [E2.3 10-State FSA Beats Shuffled-Word Baseline]    => PROMOTED
+  [E2.3 10-State Slot-FSA Wins Total MDL vs 5g KN]    => PROMOTED
+  [E2.4 Local Stream Discriminators Closing E1 Gap]   => PROMOTED
+============================================================================================================================

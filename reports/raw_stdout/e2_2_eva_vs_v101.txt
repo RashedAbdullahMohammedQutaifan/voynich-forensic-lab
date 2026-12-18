@@ -1,0 +1,38 @@
+============================================================================================================================
+EXPERIMENT E2 — TRACK E2.2: NON-EVA DUAL-TRANSCRIPTION REPLICATION (v101 GC2a-n vs ZL3b-n EVA)
+============================================================================================================================
+Seeds: 42..51 (n=10) | Matched N=6000 | 1-Edit K=500 | Perms=1000
+ZL3b-n SHA256=bf5b6d4ac1e3a51b... (N_full=37015) | v101 SHA256=b09570cb6c993bc2... (N_full=38787)
+Empirical Line Alignment (2572 1:1 lines, 19977 toks): mean_len ZL=4.99ch vs v101=4.06g | frac(len>=5) ZL=63.4% vs v101=37.7% (v101 len>=4=63.1%)
+  Empirical Final-Glyph Map (EVA -> top v101): {'m': [('p', 458), ('*', 18), ('P', 18)], 'r': [('y', 2641), ('z', 164), ('Z', 55)], 'l': [('e', 3105), ('9', 13), ('y', 6)], 'n': [('m', 2061), ('n', 856), ('M', 83)], 'y': [('9', 8001), ('(', 149), ('e', 21)], 'd': [('8', 273), ('7', 26), ('s', 2)], 's': [('s', 600), ('y', 33), ('S', 14)]}
+  v101 Glyphs Enriched in EVA 'a'-only words:  [('m', 195.41, 1865, 12), ('n', 162.61, 776, 6), ('a', 112.68, 5915, 66), ('p', 20.87, 332, 20), ('y', 6.3, 1533, 306)]
+  v101 Glyphs Enriched in EVA 'e'-only words:  [('C', 97.11, 1221, 10), ('c', 73.29, 5068, 55), ('H', 7.79, 196, 20), ('9', 6.15, 5007, 648), ('2', 4.99, 953, 152)]
+----------------------------------------------------------------------------------------------------------------------------
+1. SIDE-BY-SIDE METRIC COMPARISON (ZL3b-n vs v101)
+----------------------------------------------------------------------------------------------------------------------------
+Diagnostic / Slice                 ZL3b-n (EVA)                               v101 (GC2a-n)                               
+----------------------------------------------------------------------------------------------------------------------------
+Top-15 blindMin Right-Cos (Full)   0.0008 (c<->n, null=0.447, q=0.001794):  
+  -> v101 Full Top-15 blindMin                                                0.0008 (a<->4, Left=0.489, null=0.637, q=0.001794)
+  v101 Complementary Pairs (RightCos<0.05 & LeftCos>0.25): [('a<->4', 0.0008, 0.489), ('9<->4', 0.0029, 0.287), ('a<->2', 0.0039, 0.566), ('a<->7', 0.0059, 0.264), ('a<->C', 0.0072, 0.622), ('o<->4', 0.0077, 0.765)]
+Line-Final Max Jump (Full)         '-m' +14.46pp (sum=-3.6e-15)          '-p' +13.60pp (p < 1/1001 (0.000999001), q=0.001794)
+Line-Final Max Jump (B N=6000)     '-m' +13.39pp                               '-p' +12.57pp (p < 1/1001 (0.000999001), q=0.001794)
+  v101 Top-3 Rising Final Glyphs:  [('p', 13.5978), ('*', 2.2851), ('8', 0.8223)] | Top-3 Falling: [('y', -5.7898), ('e', -5.5938), ('o', -3.1039)]
+Right-Margin Shortening (Full)     -0.204ch (4.943->4.740)               +0.033g (3.822->3.855, q=0.9294)
+U-Shape Line Entropy (Full)        Ex=+0.491b (9.76/9.24/9.70)        Ex=+0.456b (10.00/9.47/9.85, q=0.001794)
+U-Shape Line Entropy (B N=6000)    Ex=+0.256b (8.15/7.87/8.09)        Ex=+0.264b (8.38/8.08/8.32, q=0.001794)
+1-Edit Star (B N=6000, K=500)      GCC=0.906 Deg=5.77 Max=22 Cl=0.279 As=+0.27   GCC=0.976 Deg=8.07 Max=37 Cl=0.357 As=+0.25
+1-Edit Star (A N=6000, K=500)      GCC=0.918 Deg=5.90 Max=26 Cl=0.297 As=+0.30   GCC=0.986 Deg=10.12 Max=39 Cl=0.415 As=+0.39
+5g KN 3-Way (B N=6k, minlen=5)     OR=2.27+/-0.20 Z=+5.65 (q=5.24e-08)      OR=3.25+/-0.51 Z=+6.32 (q=1.21e-09)
+5g KN 3-Way (B N=6k, minlen=4)     OR=2.47+/-0.22 Z=+6.78                  OR=3.15+/-0.44 Z=+7.91 (q=4.96e-14)
+5g KN 3-Way (A N=6k, minlen=5)     OR=1.35+/-0.14 Z=+2.00                  OR=2.44+/-0.39 Z=+3.52 (q=0.00179)
+----------------------------------------------------------------------------------------------------------------------------
+2. PRE-REGISTERED TRANSCRIPTION CLASSIFICATION (TRANSCRIPTION_INVARIANT vs EVA_ARTIFACT)
+----------------------------------------------------------------------------------------------------------------------------
+  [REG_01_AE_RIGHT_CONTEXT       ] => TRANSCRIPTION_INVARIANT  | blindMin=0.0008 (a<->4, LeftCos=0.489, p < 1/1001 (0.000999001)); a<->c RightCos=0.0098 (LeftCos=0.396); n_comp_pairs=10
+  [REG_02A_LINE_FINAL_GLYPH_JUMP ] => TRANSCRIPTION_INVARIANT  | -p jump Full=+13.60pp (B_6k=+12.57pp, p < 1/1001 (0.000999001))
+  [REG_02B_RIGHT_MARGIN_SHORTENING] => EVA_ARTIFACT             | LenDelta Full=+0.033g (B_6k=-0.121g, MWU p = 0.7224, perm p = 0.894106 (k=894/1000))
+  [REG_03_U_SHAPE_LINE_ENTROPY   ] => TRANSCRIPTION_INVARIANT  | U-Ex Full=+0.456b (B_6k=+0.264b, p < 1/1001 (0.000999001))
+  [REG_04_ONE_EDIT_STAR_TOPOLOGY ] => TRANSCRIPTION_INVARIANT  | B_6k K=500 GCC=0.976, MeanDeg=8.07, MaxDeg=37, Clust=0.357, Assort=+0.251
+  [REG_5GKN_3WAY_PERSISTENCE     ] => TRANSCRIPTION_INVARIANT  | B_6k minlen5 OR=3.25+/-0.51 (Z=+6.32) | minlen4(quantile-matched) OR=3.15+/-0.44 (Z=+7.91)
+============================================================================================================================

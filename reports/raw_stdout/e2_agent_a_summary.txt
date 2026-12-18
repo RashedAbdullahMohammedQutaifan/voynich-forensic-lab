@@ -1,0 +1,98 @@
+============================================================================================================================
+EXPERIMENT E2 — AGENT A (THE BREAKER): MASTER EXECUTION SUMMARY & PRE-REGISTERED GATES
+============================================================================================================================
+Config: seeds=42..51 (n=10) | N_match=6000 | Folds=5 | Perms=1000 | BH-FDR family m=79 | Runtime={'e2_1_s': 13.22, 'e2_2_s': 58.19, 'e2_3_s': 216.51, 'e2_4_s': 214.47, 'total_s': 502.4}
+----------------------------------------------------------------------------------------------------------------------------
+PRE-REGISTERED PASS/FAIL GATES:
+  [E2.1_WITHIN_SCRIBE] Dialect decoupled from scribe iff H3_B > H3_A on ed_ratio (delta>0.30, p<0.01, >=90% matched rand & contiguous seeds), V_E->CODA_DY rises (>+2pp, p<0.01), v101 ed proxy replicates (>0.25, p<0.01), and a<->e Right-Cos < 0.05 across all 5 hands H1..H5.
+  [E2.2_V101_REPLICATION] Classify each regularity TRANSCRIPTION_INVARIANT iff v101 replicates with BH-FDR q<0.05 and threshold (RightCos<0.05 & LeftCos>0.25; final jump>=+5pp; len_delta<=-0.10g; U-Ex>=+0.10b; 1-Edit GCC>=0.65 & MeanDeg>=3.0; 5gKN OR>=1.5); else EVA_ARTIFACT.
+  [E2.3_MDL_CAPACITY] Zero train/test folio overlap on every fold/seed; 10-State Slot-FSA and Learned 10-State FSA must beat within-word char-shuffled baseline by >=0.25 bpc (BH-FDR q<0.05) to rule out raw coverage inflation.
+  [E2.4_HARD_GATE] STRICT AND GATE: Evaluate a discriminator on Voynich (ZL3b-n & v101) ONLY IF power(S3_naibbe_pliny)>=0.80 AND power(S3_naibbe_it14)>=0.80 AND false_positive(S4_cardan)==0.00 (0/10 seeds). All others GATE_BLOCKED.
+----------------------------------------------------------------------------------------------------------------------------
+TRACK OUTPUT ARTIFACTS:
+  Track E2.1 -> e2_1_hands_h1_h5.txt | checks={'dialect_decoupled_from_scribe': True, 'ae_allography_invariant_across_H1_H5': True}
+  Track E2.2 -> e2_2_eva_vs_v101.txt | verdicts={'REG_01_AE_RIGHT_CONTEXT': 'TRANSCRIPTION_INVARIANT', 'REG_02A_LINE_FINAL_GLYPH_JUMP': 'TRANSCRIPTION_INVARIANT', 'REG_02B_RIGHT_MARGIN_SHORTENING': 'EVA_ARTIFACT', 'REG_03_U_SHAPE_LINE_ENTROPY': 'TRANSCRIPTION_INVARIANT', 'REG_04_ONE_EDIT_STAR_TOPOLOGY': 'TRANSCRIPTION_INVARIANT', 'REG_5GKN_3WAY_PERSISTENCE': 'TRANSCRIPTION_INVARIANT'}
+  Track E2.3 -> e2_3_bits_per_page_mdl.txt | checks={'zero_folio_leakage_verified': True, 'fsa_beats_shuffled_baseline_ge_025_bpc': True, 'slot_fsa_wins_total_mdl_over_5gkn_b': True}
+  Track E2.4 -> e2_4_naibbe_discriminator.txt | qualified_local=['D2a_SlotNorm_Bigram_MI', 'D2e_TokenBigram_Spectral_CA3'] | qualified_macro=[] | blocked=12
+----------------------------------------------------------------------------------------------------------------------------
+COMPLETE BH-FDR FAMILY TABLE (m = 79, alpha = 0.05):
+  E2_1_H3_ZL_ED_FULL                               p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_ED_MATCHED_RAND                       p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_ED_MATCHED_CONTIG                     p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_FSA_VE_DY                             p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_FSA_VOA_BR                            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_V101_ED_FULL                             p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_H3A_M_JUMP                            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_H3B_M_JUMP                            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_H3_ZL_H3A_USHAPE                            p=0.034965 | q_BH_FDR=0.0541615 | reject=False
+  E2_1_H3_ZL_H3B_USHAPE                            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_1_OLS_CURRIER_ED                              p=1.37563e-83 | q_BH_FDR=1.08675e-81 | reject=True
+  E2_1_OLS_CURRIER_VE_DY                           p=0.000706305 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_V101_BLINDMIN_RC                            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_ZL_BLINDMIN_RC                              p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_V101_EDGE_JUMP                              p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_V101_EDGE_JUMP_B6K                          p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_V101_LEN_SHORT                              p=0.894106 | q_BH_FDR=0.9294 | reject=False
+  E2_2_V101_LEN_SHORT_MWU                          p=0.722376 | q_BH_FDR=0.792607 | reject=False
+  E2_2_V101_USHAPE_FULL                            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_V101_USHAPE_B6K                             p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_V101_5GKN_B_ML5                             p=4.61259e-11 | q_BH_FDR=1.21465e-09 | reject=True
+  E2_2_V101_5GKN_B_ML4                             p=1.25453e-15 | q_BH_FDR=4.9554e-14 | reject=True
+  E2_2_V101_5GKN_A_ML5                             p=0.000122306 | q_BH_FDR=0.00179366 | reject=True
+  E2_2_ZL_5GKN_B_ML5                               p=2.65286e-09 | q_BH_FDR=5.23939e-08 | reject=True
+  E2_3_SLOT_REAL_VS_SHUF_B                         p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_3_LEARNED_REAL_VS_SHUF_B                      p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_3_SLOT_REAL_VS_SHUF_A                         p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_3_MDL_SLOT_VS_5GKN_B                          p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_3_BENCH_LEARNED_VS_SHUF_6K                    p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_PLINY_D1a_CrossSpace_Char1_MI           p=0.0444555 | q_BH_FDR=0.0675382 | reject=False
+  E2_4_CAL_IT14_D1a_CrossSpace_Char1_MI            p=0.00849151 | q_BH_FDR=0.0136904 | reject=True
+  E2_4_CAL_CARDAN_D1a_CrossSpace_Char1_MI          p=0.819181 | q_BH_FDR=0.86287 | reject=False
+  E2_4_CAL_PLINY_D1b_CrossSpace_Boundary2_MI       p=0.0104895 | q_BH_FDR=0.0165734 | reject=True
+  E2_4_CAL_IT14_D1b_CrossSpace_Boundary2_MI        p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D1b_CrossSpace_Boundary2_MI      p=0.772727 | q_BH_FDR=0.824939 | reject=False
+  E2_4_CAL_PLINY_D2a_SlotNorm_Bigram_MI            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_IT14_D2a_SlotNorm_Bigram_MI             p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D2a_SlotNorm_Bigram_MI           p=0.687313 | q_BH_FDR=0.764756 | reject=False
+  E2_4_CAL_PLINY_D2b_SlotNorm_Trigram_Gain         p=0.612887 | q_BH_FDR=0.701711 | reject=False
+  E2_4_CAL_IT14_D2b_SlotNorm_Trigram_Gain          p=0.394605 | q_BH_FDR=0.52837 | reject=False
+  E2_4_CAL_CARDAN_D2b_SlotNorm_Trigram_Gain        p=0.478022 | q_BH_FDR=0.595608 | reject=False
+  E2_4_CAL_PLINY_D2c_CrossBoundary_SlotAffix_MI    p=0.0014985 | q_BH_FDR=0.0026307 | reject=True
+  E2_4_CAL_IT14_D2c_CrossBoundary_SlotAffix_MI     p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D2c_CrossBoundary_SlotAffix_MI   p=0.532967 | q_BH_FDR=0.628424 | reject=False
+  E2_4_CAL_PLINY_D2d_CrossSpace_Spectral_CA3       p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_IT14_D2d_CrossSpace_Spectral_CA3        p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D2d_CrossSpace_Spectral_CA3      p=0.40959 | q_BH_FDR=0.539294 | reject=False
+  E2_4_CAL_PLINY_D2e_TokenBigram_Spectral_CA3      p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_IT14_D2e_TokenBigram_Spectral_CA3       p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D2e_TokenBigram_Spectral_CA3     p=0.565435 | q_BH_FDR=0.656902 | reject=False
+  E2_4_CAL_PLINY_D3a_Burstiness_Fano               p=0.915085 | q_BH_FDR=0.938853 | reject=False
+  E2_4_CAL_IT14_D3a_Burstiness_Fano                p=0.621878 | q_BH_FDR=0.701834 | reject=False
+  E2_4_CAL_CARDAN_D3a_Burstiness_Fano              p=0.46004 | q_BH_FDR=0.58618 | reject=False
+  E2_4_CAL_PLINY_D3b_RareStem_Recurrence           p=0.287213 | q_BH_FDR=0.391204 | reject=False
+  E2_4_CAL_IT14_D3b_RareStem_Recurrence            p=0.167333 | q_BH_FDR=0.240351 | reject=False
+  E2_4_CAL_CARDAN_D3b_RareStem_Recurrence          p=0.768731 | q_BH_FDR=0.824939 | reject=False
+  E2_4_CAL_PLINY_D3c_Topic_Autocorr_Lag1_5         p=0.255245 | q_BH_FDR=0.360077 | reject=False
+  E2_4_CAL_IT14_D3c_Topic_Autocorr_Lag1_5          p=0.125874 | q_BH_FDR=0.184149 | reject=False
+  E2_4_CAL_CARDAN_D3c_Topic_Autocorr_Lag1_5        p=0.511489 | q_BH_FDR=0.612236 | reject=False
+  E2_4_CAL_PLINY_D4a_WordLen_Autocorr_Lag1         p=0.971528 | q_BH_FDR=0.983984 | reject=False
+  E2_4_CAL_IT14_D4a_WordLen_Autocorr_Lag1          p=0.992008 | q_BH_FDR=0.992008 | reject=False
+  E2_4_CAL_CARDAN_D4a_WordLen_Autocorr_Lag1        p=0.424076 | q_BH_FDR=0.549213 | reject=False
+  E2_4_CAL_PLINY_D4b_Zlib_Compress_Delta           p=0.002997 | q_BH_FDR=0.00514703 | reject=True
+  E2_4_CAL_IT14_D4b_Zlib_Compress_Delta            p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D4b_Zlib_Compress_Delta          p=0.508991 | q_BH_FDR=0.612236 | reject=False
+  E2_4_CAL_PLINY_D4c_NoSpace_Zlib_Delta            p=0.0034965 | q_BH_FDR=0.0058771 | reject=True
+  E2_4_CAL_IT14_D4c_NoSpace_Zlib_Delta             p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_CAL_CARDAN_D4c_NoSpace_Zlib_Delta           p=0.482517 | q_BH_FDR=0.595608 | reject=False
+  E2_4_CAL_PLINY_D4d_CrossSpace_CharLM_Gain        p=0.113886 | q_BH_FDR=0.169755 | reject=False
+  E2_4_CAL_IT14_D4d_CrossSpace_CharLM_Gain         p=0.00649351 | q_BH_FDR=0.0106872 | reject=True
+  E2_4_CAL_CARDAN_D4d_CrossSpace_CharLM_Gain       p=0.273726 | q_BH_FDR=0.379375 | reject=False
+  E2_4_VOY_Voynich_ZL3b_Currier_B_D2a_SlotNorm_Bigram_MI p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_ZL3b_Currier_B_D2e_TokenBigram_Spectral_CA3 p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_ZL3b_Currier_A_D2a_SlotNorm_Bigram_MI p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_ZL3b_Currier_A_D2e_TokenBigram_Spectral_CA3 p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_v101_Currier_B_D2a_SlotNorm_Bigram_MI p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_v101_Currier_B_D2e_TokenBigram_Spectral_CA3 p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_v101_Currier_A_D2a_SlotNorm_Bigram_MI p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+  E2_4_VOY_Voynich_v101_Currier_A_D2e_TokenBigram_Spectral_CA3 p=0.000999001 | q_BH_FDR=0.00179366 | reject=True
+============================================================================================================================

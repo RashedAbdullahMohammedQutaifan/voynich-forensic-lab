@@ -1,0 +1,64 @@
+========================================================================================
+EXPERIMENT E2.5 — TRACK E2.5B: E2.1 CODICOLOGICAL FIX & QUIRE 8/7/17/20/13 CONTROL
+Seeds: 42..51 (n=10) | N_perms: 1000
+========================================================================================
+
+--- 1. f58 PHYSICAL FOLIO METADATA FIX & HC3 OLS DEPRECATION ---
+  f58 Codicology : 1 physical folio (f58), 2 pages (f58r, f58v), Quire 8 ($Q=H), 80 clean lines, 752 clean tokens (753 raw).
+  OLS Deprecation: E2_1_07 HC3 OLS p = 1.376e-83 is formally deprecated: H3_A consists of a single physical folio (n=1 treated cluster, f58r/v), invalidating asymptotic folio-level HC3 standard errors. Replaced by assumption-free contiguous-block and physical-folio randomization inference.
+
+--- 2. ASSUMPTION-FREE RANDOMIZATION INFERENCE (PRIMARY STATISTICAL EVIDENCE) ---
+  10-seed Contiguous ~752-tok H3_B blocks : ed_ratio=0.6644 +/- 0.1098 vs f58=0.0280 | separation=10/10 (p < 1/11 (0.0909091))
+  Exact Disjoint ~752-tok H3_B blocks     : 14 disjoint blocks (0 <= f58=0) | p = 0.0667 (exact rank 1/15 disjoint 752-tok H3 blocks)
+  Exact Physical-Folio Randomization (H3) : f58=0.0280 vs 14 H3_B physical folios (range 0.4128..0.8182, median=0.6770) | p = 0.0667 (exact rank 1/15 H3 physical folios)
+
+  [All H3 Physical Folios (ZL3b-n)]:
+    f58   ($Q=H, Cur=A, pages=f58r,f58v             ) | N= 752 | ed_ratio=0.0280 (ed=  7, al=243) | qo=13.16%
+    f94   ($Q=Q, Cur=B, pages=f94r,f94v             ) | N= 176 | ed_ratio=0.6429 (ed= 27, al= 15) | qo=13.07%
+    f95   ($Q=Q, Cur=B, pages=f95r1,f95r2,f95v1,f95v2) | N= 358 | ed_ratio=0.5714 (ed= 40, al= 30) | qo=13.13%
+    f103  ($Q=T, Cur=B, pages=f103r,f103v           ) | N= 976 | ed_ratio=0.6692 (ed=174, al= 86) | qo=19.26%
+    f104  ($Q=T, Cur=B, pages=f104r,f104v           ) | N= 922 | ed_ratio=0.7612 (ed=153, al= 48) | qo=21.15%
+    f105  ($Q=T, Cur=B, pages=f105r,f105v           ) | N= 777 | ed_ratio=0.6944 (ed=125, al= 55) | qo=10.04%
+    f106  ($Q=T, Cur=B, pages=f106r,f106v           ) | N= 875 | ed_ratio=0.6455 (ed=142, al= 78) | qo=15.43%
+    f107  ($Q=T, Cur=B, pages=f107r,f107v           ) | N= 949 | ed_ratio=0.4128 (ed= 90, al=128) | qo=15.91%
+    f108  ($Q=T, Cur=B, pages=f108r,f108v           ) | N=1073 | ed_ratio=0.7589 (ed=362, al=115) | qo=20.04%
+    f111  ($Q=T, Cur=B, pages=f111r,f111v           ) | N=1187 | ed_ratio=0.6848 (ed=252, al=116) | qo=16.26%
+    f112  ($Q=T, Cur=B, pages=f112r,f112v           ) | N= 817 | ed_ratio=0.7126 (ed=186, al= 75) | qo=15.67%
+    f113  ($Q=T, Cur=B, pages=f113r,f113v           ) | N=1030 | ed_ratio=0.5897 (ed=115, al= 80) | qo=12.14%
+    f114  ($Q=T, Cur=B, pages=f114r,f114v           ) | N= 830 | ed_ratio=0.7828 (ed=209, al= 58) | qo=18.55%
+    f115  ($Q=T, Cur=B, pages=f115v                 ) | N= 408 | ed_ratio=0.8182 (ed= 90, al= 20) | qo=18.14%
+    f116  ($Q=T, Cur=B, pages=f116r                 ) | N= 545 | ed_ratio=0.6522 (ed= 75, al= 40) | qo=15.23%
+
+--- 3. CODICOLOGICAL GROUND-TRUTH CHECK (QUIRE 8, QUIRE 13, QUIRE 17, QUIRE 20) ---
+  Quire 8 ($Q=H) H1_A running tokens : 0 (f57v is H1/Cur=None; nearest H1_A is Quire 7 $Q=G)
+  Quire 8 f65r running vs labels     : 0 running, 3 labels (['otaim', 'dam', 'alam'])
+  Quire 13 ($Q=M, Bio-B) hands       : ['H2'] (100% H2_B, NOT H3_B)
+  H3_B actual quires                 : ['Q', 'T'] (Quire 17 $Q=Q Herbal-B & Quire 20 $Q=T Starred-B)
+
+--- 4. QUIRE & SECTION CONTROL TABLE (ZL3b-n EVA & v101 PROXY) ---
+Codicological Slice    | Q   | Hand | Cur  |   N_ZL | ed_ZL (95% CI)        | VE->DY |   N_v1 | ed_v101
+------------------------------------------------------------------------------------------------------------
+Q8_f58_H3_A            | H   | H3   | A    |    752 | 0.0280 [0.014,0.057]  |  1.83% |    781 |  0.0278
+Q8_f57v_H1_None        | H   | H1   | None |    177 | 0.2500 [0.102,0.495]  |  1.27% |    189 |  0.2353
+Q8_f65v_H3_None        | H   | H3   | None |     45 | 0.7143 [0.359,0.918]  |  4.97% |     44 |  0.7143
+Q8_f57r_f66_H5_B       | H   | H5   | B    |    495 | 0.5672 [0.483,0.648]  |  4.97% |    501 |  0.5781
+Q7_H1_A_adjacent       | G   | H1   | A    |   1105 | 0.0500 [0.017,0.137]  |  2.40% |   1117 |  0.0526
+All_H1_A               | A,B | H1   | A    |  10542 | 0.0557 [0.038,0.082]  |  2.17% |  10759 |  0.0525
+Q17_H3_B_HerbalB       | Q   | H3   | B    |    534 | 0.5982 [0.506,0.684]  |  3.14% |    573 |  0.6036
+Q20_H3_B_StarredB      | T   | H3   | B    |  10389 | 0.6870 [0.670,0.704]  |  6.46% |  11315 |  0.6760
+Q13_H2_B_BioB_ref      | M   | H2   | B    |   6811 | 0.7719 [0.755,0.788]  |  8.75% |   7178 |  0.7787
+
+--- 5. PAIRWISE SECTION / QUIRE PERMUTATION TESTS (ZL3b-n & v101) ---
+  [ZL3b-n] Q8_f58_H3A_vs_Q7_H1A          : 0.0280 -> 0.0500 (delta=+0.0220) | p = 0.433566 (k=433/1000)
+  [ZL3b-n] Q8_f58_H3A_vs_All_H1A         : 0.0280 -> 0.0557 (delta=+0.0277) | p = 0.100899 (k=100/1000)
+  [ZL3b-n] Q8_f58_H3A_vs_Q8_f57v_H1None  : 0.0280 -> 0.2500 (delta=+0.2220) | p = 0.003996 (k=3/1000)
+  [ZL3b-n] Q8_f58_H3A_vs_Q8_H5B          : 0.0280 -> 0.5672 (delta=+0.5392) | p < 1/1001 (0.000999001)
+  [ZL3b-n] Q17_H3B_vs_Q20_H3B            : 0.5982 -> 0.6870 (delta=+0.0888) | p = 0.0569431 (k=56/1000)
+  [ZL3b-n] Q8_f58_H3A_vs_Q17_H3B         : 0.0280 -> 0.5982 (delta=+0.5702) | p < 1/1001 (0.000999001)
+  [ZL3b-n] Q8_f58_H3A_vs_Q20_H3B         : 0.0280 -> 0.6870 (delta=+0.6590) | p < 1/1001 (0.000999001)
+  [ZL3b-n] Q20_H3B_vs_Q13_H2B            : 0.6870 -> 0.7719 (delta=+0.0849) | p < 1/1001 (0.000999001)
+  [v101  ] Q8_f58_H3A_vs_Q7_H1A          : 0.0278 -> 0.0526 (delta=+0.0249) | p = 0.410589 (k=410/1000)
+  [v101  ] Q8_f58_H3A_vs_Q8_H5B          : 0.0278 -> 0.5781 (delta=+0.5503) | p < 1/1001 (0.000999001)
+  [v101  ] Q17_H3B_vs_Q20_H3B            : 0.6036 -> 0.6760 (delta=+0.0724) | p = 0.117882 (k=117/1000)
+  [v101  ] Q8_f58_H3A_vs_Q17_H3B         : 0.0278 -> 0.6036 (delta=+0.5758) | p < 1/1001 (0.000999001)
+  [v101  ] Q8_f58_H3A_vs_Q20_H3B         : 0.0278 -> 0.6760 (delta=+0.6482) | p < 1/1001 (0.000999001)

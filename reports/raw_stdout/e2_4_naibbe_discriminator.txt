@@ -1,0 +1,35 @@
+============================================================================================================================
+EXPERIMENT E2 — TRACK E2.4: NAIBBE-vs-CARDAN DISCRIMINATOR SEARCH (HARD-GATED CALIBRATION)
+============================================================================================================================
+Seeds: 42..51 (n=10) | Matched N=6000 | Perms=1000
+STRICT HARD GATE: power(S3_pliny)>=0.80 AND power(S3_it14)>=0.80 AND fp(S4_cardan)==0.00 (Seed detect: Z>=3.0 & perm_p<0.01)
+----------------------------------------------------------------------------------------------------------------------------
+1. PHASE 1 BLIND CALIBRATION TABLE (S3 Naibbe Pliny Latin, S3 Naibbe 14c Italian, S4 Cardan Slot-Table)
+----------------------------------------------------------------------------------------------------------------------------
+Discriminator                    Category       Pwr_Pliny  Z_Pliny  Pwr_It14   Z_It14  FP_Card   Z_Card HardGate_Status             
+D1a_CrossSpace_Char1_MI          LOCAL_STREAM        0.10    +1.18      0.20    +2.80     0.00    -0.54 GATE_BLOCKED_UNVERIFIED_POWER
+D1b_CrossSpace_Boundary2_MI      LOCAL_STREAM        0.40    +2.35      1.00    +6.77     0.00    -0.88 GATE_BLOCKED_UNVERIFIED_POWER
+D2a_SlotNorm_Bigram_MI           LOCAL_STREAM        0.80    +4.29      1.00    +4.32     0.00    -0.44 QUALIFIED_HIGH_POWER        
+D2b_SlotNorm_Trigram_Gain        LOCAL_STREAM        0.00    -0.11      0.00    +0.24     0.00    -0.17 GATE_BLOCKED_UNVERIFIED_POWER
+D2c_CrossBoundary_SlotAffix_MI   LOCAL_STREAM        0.70    +3.59      1.00    +4.94     0.00    -0.22 GATE_BLOCKED_UNVERIFIED_POWER
+D2d_CrossSpace_Spectral_CA3      LOCAL_STREAM        0.70    +4.08      1.00    +4.93     0.00    +0.16 GATE_BLOCKED_UNVERIFIED_POWER
+D2e_TokenBigram_Spectral_CA3     LOCAL_STREAM        1.00    +6.48      1.00    +7.82     0.00    -0.12 QUALIFIED_HIGH_POWER        
+D3a_Burstiness_Fano              MACRO_TOPICAL       0.00    -1.28      0.00    -0.38     0.00    -0.09 GATE_BLOCKED_UNVERIFIED_POWER
+D3b_RareStem_Recurrence          MACRO_TOPICAL       0.00    +0.49      0.00    +0.60     0.00    -0.52 GATE_BLOCKED_UNVERIFIED_POWER
+D3c_Topic_Autocorr_Lag1_5        MACRO_TOPICAL       0.00    +0.48      0.00    +1.39     0.00    -0.09 GATE_BLOCKED_UNVERIFIED_POWER
+D4a_WordLen_Autocorr_Lag1        LOCAL_STREAM        0.00    -1.76      0.00    -2.12     0.00    +0.20 GATE_BLOCKED_UNVERIFIED_POWER
+D4b_Zlib_Compress_Delta          LOCAL_STREAM        0.40    +2.94      1.00    +4.39     0.00    +0.07 GATE_BLOCKED_UNVERIFIED_POWER
+D4c_NoSpace_Zlib_Delta           LOCAL_STREAM        0.40    +2.95      0.90    +4.30     0.00    +0.16 GATE_BLOCKED_UNVERIFIED_POWER
+D4d_CrossSpace_CharLM_Gain       LOCAL_STREAM        0.00    +1.35      0.40    +2.36     0.00    +0.22 GATE_BLOCKED_UNVERIFIED_POWER
+----------------------------------------------------------------------------------------------------------------------------
+QUALIFIED LOCAL_STREAM (2):  ['D2a_SlotNorm_Bigram_MI', 'D2e_TokenBigram_Spectral_CA3']
+QUALIFIED MACRO_TOPICAL (0): []
+GATE-BLOCKED (12, NEVER EVALUATED ON VOYNICH): ['D1a_CrossSpace_Char1_MI', 'D1b_CrossSpace_Boundary2_MI', 'D2b_SlotNorm_Trigram_Gain', 'D2c_CrossBoundary_SlotAffix_MI', 'D2d_CrossSpace_Spectral_CA3', 'D3a_Burstiness_Fano', 'D3b_RareStem_Recurrence', 'D3c_Topic_Autocorr_Lag1_5', 'D4a_WordLen_Autocorr_Lag1', 'D4b_Zlib_Compress_Delta', 'D4c_NoSpace_Zlib_Delta', 'D4d_CrossSpace_CharLM_Gain']
+----------------------------------------------------------------------------------------------------------------------------
+2. PHASE 2 HARD-GATED VOYNICH EVALUATION (QUALIFIED DISCRIMINATORS ONLY — ZL3b-n & v101, N=6,000)
+----------------------------------------------------------------------------------------------------------------------------
+  === LOCAL_STREAM (Cross-boundary / stream sequential dependence) ===
+  Discriminator                    ZL3b B (Z / det / q)      ZL3b A (Z / det / q)      v101 B (Z / det / q)      v101 A (Z / det / q)     
+  D2a_SlotNorm_Bigram_MI           +13.02 / 1.00 / 0.00179    +4.33 / 1.00 / 0.00179   +14.69 / 1.00 / 0.00179    +5.75 / 1.00 / 0.00179  
+  D2e_TokenBigram_Spectral_CA3     +25.17 / 1.00 / 0.00179    +9.18 / 1.00 / 0.00179   +25.42 / 1.00 / 0.00179   +27.36 / 1.00 / 0.00179  
+============================================================================================================================

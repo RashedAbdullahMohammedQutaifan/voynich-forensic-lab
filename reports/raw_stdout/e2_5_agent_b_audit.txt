@@ -1,0 +1,17 @@
+========================================================================================
+EXPERIMENT E2.5 — AGENT B (THE EXECUTIONER) INDEPENDENT FORENSIC AUDIT
+Audit UTC: 2026-12-18T14:59:52.854513+00:00
+Payload Audited: experiments/e2_5_hardening/e2_5_agent_a_payload.json
+========================================================================================
+  [PASS] S6_ZERO_LANGUAGE_CALIBRATION               | has_lang=False, N=6000, -y->qo- lift=1.774x
+  [PASS] DUAL_NEGATIVE_HARD_GATE_BARRIER            | qualified=['D2e_TokenBigram_Spectral_CA3_SymMask'], blocked_by_S6=['D2a_SlotNorm_Bigram_MI', 'D2a_SlotNorm_Bigram_MI_SymMask', 'D2e_TokenBigram_Spectral_CA3', 'D2f_Lag2_Spectral_CA3', 'D2g_SingularValue_Decay'], runtime_barrier=True
+  [PASS] E2_4_S6_DOWNGRADE_RULE                     | downgrade_e2_4=True (D2e_raw S6_FP=0.80, D2e_SymMask S6_FP=0.00, D2a_raw S6_FP=1.00)
+  [PASS] E2_5B_CODICOLOGY_AND_RANDOMIZATION         | f58=1_folio/2_pages/80_lines/752_toks, Q8_H1A=0, Q13=['H2'], H3_B_quires=['Q', 'T']
+  [PASS] E2_5C_REG02B_V101_HYGIENE_AND_BLINDMIN     | matched_lines=2572/2416, E3.1_zero_missing=True, true_min_null_verified=True
+  [PASS] E2_5D_FOLIO_BOOTSTRAP_AND_MDL_STATUS       | all_ci_bracket_point=True, new_status=PROVISIONAL (model-cost-sensitive; UNVERIFIED_POWER vs pruned KN)
+  [PASS] BH_FDR_EXACT_RECOMPUTATION                 | m=41, max_err=0.00e+00
+  [PASS] ZERO_P_VALUE_AND_ARTIFACTS                 | zero_p_hits=[], figure_bytes=768797
+----------------------------------------------------------------------------------------
+OVERALL AGENT B AUDIT PASSED: True (failures=0)
+AUTOMATIC E2.4 DOWNGRADE TRIGGERED BY S6? True
+========================================================================================

@@ -1,0 +1,58 @@
+========================================================================================
+EXPERIMENT E2.5 — AGENT A (THE BREAKER) UNIFIED SUMMARY & BH-FDR FAMILY
+Generated UTC: 2026-12-18T14:51:03.636032+00:00 | Runtime: 335.69s
+Seeds: 42..51 (n=10) | N_match=6000 | N_perms=1000 | N_boot=1000
+========================================================================================
+  Track E2.5A Qualified Dual-Negative Discriminators: ['D2e_TokenBigram_Spectral_CA3_SymMask']
+  Track E2.5A Blocked by S6 (FP > 0)                : ['D2a_SlotNorm_Bigram_MI', 'D2a_SlotNorm_Bigram_MI_SymMask', 'D2e_TokenBigram_Spectral_CA3', 'D2f_Lag2_Spectral_CA3', 'D2g_SingularValue_Decay']
+  Track E2.5A Downgrade E2.4 Required?              : True
+  Track E2.5B f58 Physical Folio Rank p             : p = 0.0667 (exact rank 1/15 H3 physical folios)
+  Track E2.5C REG_02B Reclassification              : SEGMENTATION_DEPENDENT (physical test pending)
+  Track E2.5C E3.1 (@Lz/@Ln/@Lt) Zero Missing v101? : True
+  Track E2.5D E2_3_02 MDL New Status                : PROVISIONAL (model-cost-sensitive; UNVERIFIED_POWER vs pruned KN)
+  Summary Figure                                    : C:\Users\Rashed Qtifan\Projects\voynich-forensic-lab\reports\figures\e2_5\e2_5_s6_and_matched_lines.png
+
+--- UNIFIED E2.5 BH-FDR FAMILY (m = 41, statsmodels Benjamini-Hochberg alpha = 0.05) ---
+Test ID                                    | Track |       raw p |    q_bh_fdr | Rej@0.05
+----------------------------------------------------------------------------------------
+E2_5A_DUAL_voynich_zl_currier_b_D2e_TokenBigram_Spectral_CA3_SymMask | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_DUAL_voynich_zl_currier_a_D2e_TokenBigram_Spectral_CA3_SymMask | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_DUAL_voynich_v101_currier_b_D2e_TokenBigram_Spectral_CA3_SymMask | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_DUAL_voynich_v101_currier_a_D2e_TokenBigram_Spectral_CA3_SymMask | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURA_exact_matched_6k_zl         | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURA_exact_matched_6k_v101       | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURA_space_disputed_matched_n_zl | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURA_space_disputed_matched_n_v101 | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURB_exact_matched_6k_zl         | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURB_exact_matched_6k_v101       | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURB_space_disputed_matched_n_zl | E2.5A |    0.000999 |    0.001463 | True
+E2_5A_D2E_CURB_space_disputed_matched_n_v101 | E2.5A |    0.000999 |    0.001463 | True
+E2_5B_H3_PHYS_FOLIO_RANK                   | E2.5B |     0.06667 |     0.08039 | False
+E2_5B_H3_NONOVERLAP_RANK                   | E2.5B |     0.06667 |     0.08039 | False
+E2_5B_ZL_Q8_f58_H3A_vs_Q7_H1A              | E2.5B |      0.4336 |      0.4678 | False
+E2_5B_ZL_Q8_f58_H3A_vs_All_H1A             | E2.5B |      0.1009 |      0.1182 | False
+E2_5B_ZL_Q8_f58_H3A_vs_Q8_f57v_H1None      | E2.5B |    0.003996 |    0.005461 | True
+E2_5B_ZL_Q8_f58_H3A_vs_Q8_H5B              | E2.5B |    0.000999 |    0.001463 | True
+E2_5B_ZL_Q17_H3B_vs_Q20_H3B                | E2.5B |     0.05694 |     0.07296 | False
+E2_5B_ZL_Q8_f58_H3A_vs_Q17_H3B             | E2.5B |    0.000999 |    0.001463 | True
+E2_5B_ZL_Q8_f58_H3A_vs_Q20_H3B             | E2.5B |    0.000999 |    0.001463 | True
+E2_5B_ZL_Q20_H3B_vs_Q13_H2B                | E2.5B |    0.000999 |    0.001463 | True
+E2_5B_V101_Q8_f58_H3A_vs_Q7_H1A            | E2.5B |      0.4106 |       0.455 | False
+E2_5B_V101_Q8_f58_H3A_vs_Q8_H5B            | E2.5B |    0.000999 |    0.001463 | True
+E2_5B_V101_Q17_H3B_vs_Q20_H3B              | E2.5B |      0.1179 |      0.1343 | False
+E2_5B_V101_Q8_f58_H3A_vs_Q17_H3B           | E2.5B |    0.000999 |    0.001463 | True
+E2_5B_V101_Q8_f58_H3A_vs_Q20_H3B           | E2.5B |    0.000999 |    0.001463 | True
+E2_5C_REG02B_ZL_exact_matched_all          | E2.5C |    0.000999 |    0.001463 | True
+E2_5C_REG02B_V101_exact_matched_all        | E2.5C |     0.04096 |     0.05417 | False
+E2_5C_REG02B_ZL_space_disputed_all         | E2.5C |    0.003996 |    0.005461 | True
+E2_5C_REG02B_V101_space_disputed_all       | E2.5C |       0.981 |       0.997 | False
+E2_5C_REG02B_ZL_exact_matched_currier_a    | E2.5C |      0.8102 |      0.8517 | False
+E2_5C_REG02B_V101_exact_matched_currier_a  | E2.5C |       0.997 |       0.997 | False
+E2_5C_REG02B_ZL_exact_matched_currier_b    | E2.5C |    0.000999 |    0.001463 | True
+E2_5C_REG02B_V101_exact_matched_currier_b  | E2.5C |    0.000999 |    0.001463 | True
+E2_5C_ZL_BLINDMIN_MINNULL                  | E2.5C |    0.000999 |    0.001463 | True
+E2_5C_ZL_PRIMARY_AE                        | E2.5C |    0.000999 |    0.001463 | True
+E2_5C_V101_BLINDMIN_MINNULL                | E2.5C |    0.000999 |    0.001463 | True
+E2_5C_V101_PRIMARY_AC                      | E2.5C |    0.000999 |    0.001463 | True
+E2_5D_PAIRED_SHUF_VS_SLOTFSA_B             | E2.5D |    0.000999 |    0.001463 | True
+E2_5D_PAIRED_SLOTFSA_VS_5GKN_DATA_B        | E2.5D |    0.000999 |    0.001463 | True

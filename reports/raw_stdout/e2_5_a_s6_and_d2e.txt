@@ -1,0 +1,58 @@
+========================================================================================
+EXPERIMENT E2.5 — TRACK E2.5A: S6 NEGATIVE CONTROL, DUAL-NEGATIVE GATE & D2e SPACE AUDIT
+Seeds: 42..51 (n=10) | N_match: 6000 | N_perms: 1000
+Dual-Negative Hard Gate: power(S3_pliny)>=0.80 AND power(S3_it14)>=0.80 AND fp(S4_cardan)==0.00 AND fp(S6_markov_affix_drift)==0.00
+========================================================================================
+
+--- 1. S6_MARKOV_AFFIX_DRIFT CALIBRATION VS VOYNICH CURRIER B (ZERO LANGUAGE) ---
+  -y -> qo- lift        : Voynich_B=1.718x (P(qo|-y)=31.21%) | S6=1.723+/-0.063x (P(qo|-y)=30.81%)
+  d=1 exact repeat rate : Voynich_B=0.914% | S6=0.071+/-0.044%
+  d=2 exact repeat rate : Voynich_B=1.211% | S6=2.665+/-0.197%
+  d=2 suffix echo rate  : Voynich_B=31.25% | S6=39.59+/-1.01%
+  Folio -y lag-1 drift r: S6_mean=+0.485
+
+--- 2. DUAL-NEGATIVE HARD GATE TABLE (S3_PLINY & S3_IT14 >= 0.80 | S4_FP == 0 & S6_FP == 0) ---
+Discriminator                          |       S3_Pliny |        S3_It14 |    S4_CardFP |    S6_MarkFP | Status
+----------------------------------------------------------------------------------------------------------------------------------
+D2a_SlotNorm_Bigram_MI                 | 0.90 (Z= +4.3) | 1.00 (Z= +4.3) | 0.00 (Z=-0.4) | 1.00 (Z=+8.2) | GATE_BLOCKED_BY_S6 (UNVERIFIED_POWER)
+D2a_SlotNorm_Bigram_MI_SymMask         | 0.90 (Z= +4.1) | 1.00 (Z= +4.1) | 0.00 (Z=-0.6) | 0.30 (Z=+2.4) | GATE_BLOCKED_BY_S6 (UNVERIFIED_POWER)
+D2e_TokenBigram_Spectral_CA3           | 1.00 (Z= +6.4) | 1.00 (Z= +7.8) | 0.00 (Z=-0.1) | 0.80 (Z=+4.0) | GATE_BLOCKED_BY_S6 (UNVERIFIED_POWER)
+D2e_TokenBigram_Spectral_CA3_SymMask   | 1.00 (Z= +6.0) | 1.00 (Z= +6.9) | 0.00 (Z=-0.0) | 0.00 (Z=+1.5) | QUALIFIED_DUAL_NEGATIVE_GATE
+D2f_Lag2_Spectral_CA3                  | 0.10 (Z= +0.3) | 0.00 (Z= +0.5) | 0.00 (Z=-0.2) | 0.20 (Z=+2.0) | GATE_BLOCKED_BY_S6 (UNVERIFIED_POWER)
+D2g_SingularValue_Decay                | 0.10 (Z= +2.0) | 0.50 (Z= +3.1) | 0.00 (Z=-0.3) | 0.10 (Z=+1.6) | GATE_BLOCKED_BY_S6 (UNVERIFIED_POWER)
+
+  [D2f Unmasked Full Lag-2 Diagnostic (includes w_t == w_{t+2})]:
+    S3_Pliny=0.00 (Z=+0.36) | S3_It14=0.00 (Z=+0.41) | S4_FP=0.00 | S6_FP=0.70 (Z=+3.94)
+  [D2g Spectral Decay & Effective Rank Diagnostics (top-12 CA modes)]:
+    S3_naibbe_2025_official       : rank1_share=0.211+/-0.020 | tail4_12_share=0.572 | eff_rank=10.68 | s1..s6=[15.2158, 12.1576, 11.7149, 11.1231, 10.6352, 9.6207]
+    S3_naibbe_2025_official_it14  : rank1_share=0.197+/-0.016 | tail4_12_share=0.567 | eff_rank=10.69 | s1..s6=[16.2987, 13.8438, 13.0707, 11.965, 11.4609, 10.5256]
+    S4_cardan_slot_table          : rank1_share=0.135+/-0.009 | tail4_12_share=0.634 | eff_rank=11.40 | s1..s6=[11.9634, 11.649, 11.2743, 10.5479, 9.5504, 9.4422]
+    S6_markov_affix_drift         : rank1_share=0.163+/-0.017 | tail4_12_share=0.598 | eff_rank=11.07 | s1..s6=[13.4165, 12.5575, 12.1099, 11.4908, 10.3692, 9.9345]
+
+  QUALIFIED (Dual-Negative Gate): ['D2e_TokenBigram_Spectral_CA3_SymMask']
+  BLOCKED BY S6 (FP > 0)        : ['D2a_SlotNorm_Bigram_MI', 'D2a_SlotNorm_Bigram_MI_SymMask', 'D2e_TokenBigram_Spectral_CA3', 'D2f_Lag2_Spectral_CA3', 'D2g_SingularValue_Decay']
+  DOWNGRADE E2.4 REQUIRED?      : True (D2e_raw S6_FP=0.80, D2e_SymMask S6_FP=0.00, D2a_raw S6_FP=1.00)
+
+--- 3. DUAL-NEGATIVE-QUALIFIED VOYNICH EVALUATION ---
+  voynich_zl_currier_b     | D2e_TokenBigram_Spectral_CA3_SymMask   | det=1.00 | Z=+11.23+/-0.30 | p_seed42=p < 1/1001 (0.000999001)
+  voynich_zl_currier_a     | D2e_TokenBigram_Spectral_CA3_SymMask   | det=1.00 | Z= +8.58+/-0.13 | p_seed42=p < 1/1001 (0.000999001)
+  voynich_v101_currier_b   | D2e_TokenBigram_Spectral_CA3_SymMask   | det=1.00 | Z=+12.74+/-0.28 | p_seed42=p < 1/1001 (0.000999001)
+  voynich_v101_currier_a   | D2e_TokenBigram_Spectral_CA3_SymMask   | det=1.00 | Z=+27.67+/-0.93 | p_seed42=p < 1/1001 (0.000999001)
+
+--- 4. v101 vs ZL3b-n D2e SPACE-DIVERGENCE AUDIT (EXACT 1:1 MATCHED vs SPACE-DISPUTED LINES) ---
+  [Currier A] Shared lines (len>=3)=1508 | Exact 1:1 Matched=991 (6841 toks, eval N=6000) | Space-Disputed=517 (ZL=4354, v101=4599, eval N=4354)
+    All lines (N=6000)       | RAW Z: ZL= +9.11 (p < 1/1001 (0.000999001)) vs v101=+27.50 (p < 1/1001 (0.000999001)) | SymMask Z: ZL= +8.52 vs v101=+27.92
+    Exact 1:1 (N=6000)       | RAW Z: ZL= +9.32 (p < 1/1001 (0.000999001)) vs v101= +6.54 (p < 1/1001 (0.000999001)) | SymMask Z: ZL= +9.97 vs v101= +6.89
+    Exact 1:1 (Full=6841)    | RAW Z: ZL= +9.62 (p < 1/1001 (0.000999001)) vs v101= +7.57 (p < 1/1001 (0.000999001)) | SymMask Z: ZL=+12.31 vs v101= +9.79
+    Disputed  (N=4354)       | RAW Z: ZL=+10.04 (p < 1/1001 (0.000999001)) vs v101=+25.79 (p < 1/1001 (0.000999001)) | SymMask Z: ZL= +9.02 vs v101=+24.22
+    Top-20 CA Residual Pairs (v101 Currier A): 93/193 (48.2%) on disputed lines (baseline=41.1%) | 33/193 (17.1%) directly on transcription-disputed word spaces (baseline=10.0%)
+    Top-20 CA Residual Pairs (ZL3b Currier A): 48/148 (32.4%) on disputed lines (baseline=39.6%) | 11/148 (7.4%) directly on transcription-disputed word spaces (baseline=8.3%)
+    v101 Currier A top-8 pairs: 8|am(O=21/E=0.5,dispSp=52%), s|am(O=32/E=2.8,dispSp=19%), 1o|y(O=11/E=0.5,dispSp=9%), 4ok19|4oh19(O=4/E=0.1,dispSp=0%), oy|am(O=14/E=1.5,dispSp=14%), y|1c9(O=8/E=0.7,dispSp=12%), o|am(O=6/E=0.6,dispSp=33%), 8am|Koy(O=8/E=1.4,dispSp=25%)
+  [Currier B] Shared lines (len>=3)=2444 | Exact 1:1 Matched=1305 (12024 toks, eval N=6000) | Space-Disputed=1139 (ZL=11202, v101=12660, eval N=6000)
+    All lines (N=6000)       | RAW Z: ZL=+24.93 (p < 1/1001 (0.000999001)) vs v101=+25.49 (p < 1/1001 (0.000999001)) | SymMask Z: ZL=+10.76 vs v101=+12.94
+    Exact 1:1 (N=6000)       | RAW Z: ZL=+14.43 (p < 1/1001 (0.000999001)) vs v101=+10.08 (p < 1/1001 (0.000999001)) | SymMask Z: ZL= +6.81 vs v101= +5.95
+    Exact 1:1 (Full=12024)    | RAW Z: ZL=+30.24 (p < 1/1001 (0.000999001)) vs v101=+30.65 (p < 1/1001 (0.000999001)) | SymMask Z: ZL=+13.37 vs v101=+14.88
+    Disputed  (N=6000)       | RAW Z: ZL=+13.35 (p < 1/1001 (0.000999001)) vs v101=+23.14 (p < 1/1001 (0.000999001)) | SymMask Z: ZL= +7.44 vs v101=+18.50
+    Top-20 CA Residual Pairs (v101 Currier B): 226/369 (61.2%) on disputed lines (baseline=51.8%) | 68/369 (18.4%) directly on transcription-disputed word spaces (baseline=9.4%)
+    Top-20 CA Residual Pairs (ZL3b Currier B): 125/319 (39.2%) on disputed lines (baseline=48.4%) | 6/319 (1.9%) directly on transcription-disputed word spaces (baseline=4.9%)
+    v101 Currier B top-8 pairs: s|am(O=52/E=3.7,dispSp=17%), y|am(O=46/E=4.0,dispSp=33%), oy|am(O=52/E=7.0,dispSp=19%), y|an(O=19/E=1.2,dispSp=21%), ay|ae(O=28/E=4.1,dispSp=7%), s|an(O=12/E=1.1,dispSp=33%), s|ay(O=18/E=2.4,dispSp=28%), oy|an(O=15/E=2.1,dispSp=33%)

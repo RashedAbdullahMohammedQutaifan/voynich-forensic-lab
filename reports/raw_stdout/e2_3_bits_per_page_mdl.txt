@@ -1,0 +1,46 @@
+============================================================================================================================
+EXPERIMENT E2 — TRACK E2.3: RESIDUAL INFORMATION CAPACITY CEILING (BITS/PAGE & TWO-PART MDL vs 5g KN)
+============================================================================================================================
+Seeds: 42..51 (n=10) | Folio K-Folds=5 | Matched Benchmark N=6000 | Std Page=165 tok | Latin Ref (Pliny NH XX 5gKN OOS)=2.2394 bpc
+Zero Folio Leakage Proof: max_train_test_folio_overlap = 0 across ALL folds, hands & benchmarks (verified=True)
+----------------------------------------------------------------------------------------------------------------------------
+1. FULL-CORPUS FOLIO-DISJOINT 5-FOLD CV: 10-STATE SLOT-FSA vs LEARNED 10-STATE FSA vs 5g KN vs SHUFFLED BASELINE
+----------------------------------------------------------------------------------------------------------------------------
+Corpus / Model                              OOS bpc     PPL   b/tok    Cov%    k_eff   ModelKb  MDL bpc
+Currier B (Real) — TenStateSlotFSA           2.2752   4.841  13.856   95.07      138      1.45   2.2854
+Currier B (Real) — LearnedTenStateFSA        2.5504   5.859  15.532 100.00*      261      2.43   2.5675
+Currier B (Real) — 5g KN Char LM             1.8449   3.592  11.236 100.00*    11830    120.68   2.6965
+Currier B (ShufWord) — TenStateSlotFSA       3.8265  14.187  23.303   42.47      138      1.45   3.8367
+Currier B (ShufWord) — LearnedTenStateFSA    3.5789  11.951  21.796 100.00*      261      2.43   3.5961
+Currier A (Real) — TenStateSlotFSA           2.4027   5.288  13.912   93.54      138      1.37   2.4237
+Currier A (Real) — LearnedTenStateFSA        2.6266   6.177  15.209 100.00*      261      2.29   2.6616
+Currier A (Real) — 5g KN Char LM             2.0502   4.142  11.871 100.00*     9585     93.03   3.4727
+Currier A (ShufWord) — TenStateSlotFSA       3.7755  13.694  21.861   55.03      138      1.37   3.7964
+  Paired Shuffled - Real Delta (Currier B): SlotFSA=+1.5263 bpc (p < 1/1001 (0.000999001), q=0.001794) | LearnedFSA=+1.0017 bpc (p < 1/1001 (0.000999001), q=0.001794)
+  Paired Total MDL (5gKN - SlotFSA, Currier B): delta=+0.4111 bpc (p < 1/1001 (0.000999001), q=0.001794)
+----------------------------------------------------------------------------------------------------------------------------
+2. RESIDUAL FREE-CHOICE CAPACITY H(Text | 10-State FSA) ACROSS SCRIBE HANDS H1..H5 (BITS/TOKEN & BITS/PAGE)
+----------------------------------------------------------------------------------------------------------------------------
+Hand        Fol  Tok/Fol  FSA bpc  FSA b/tk  5gKN b/tk   Emp b/Pg   Med b/Pg  Std165 b/Pg  EqLatCh/Pg
+H1_A        112     94.1   2.3844    13.781     11.721     1297.1     1155.1       2273.9       579.2
+H2_B         46    239.4   2.1869    12.990     10.872     3109.2     2905.1       2143.3      1388.4
+H3_A          2    376.0   2.5473    15.125     14.776     5687.0     5687.0       2495.6      2539.5
+H3_B         28    390.1   2.3350    14.526     11.790     5665.7     6616.0       2396.8      2530.1
+H4_None      26     96.2   2.6333    15.847     13.493     1524.1     1333.7       2614.8       680.6
+H5_B          7    124.9   2.4105    15.028     14.159     1875.4     1497.8       2479.7       837.4
+  H3_A (f58r/v) Zero-Shot OOD Transfer: trained on H1_A -> bpc=2.6571 (b/tok=15.777, cov=92.82%) | trained on H3_B -> bpc=2.6226 (b/tok=15.572, cov=92.82%)
+----------------------------------------------------------------------------------------------------------------------------
+3. APPLES-TO-APPLES MATCHED-N (N=6,000, 10 SEEDS) BENCHMARK: LEARNED 10-STATE FSA & 5g KN (+ SLOT FSA ON EVA)
+----------------------------------------------------------------------------------------------------------------------------
+Corpus (N=6,000)               Alph   L-FSA bpc  L-FSA b/tk  L-MDL bpc  Std165 b/Pg  5gKN bpc  SlotFSA bpc
+Voynich_ZL3b_Currier_B         eva       2.5317      14.991     2.5879       2473.6    1.9088       2.2268
+Voynich_ZL3b_Currier_A         eva       2.5520      14.380     2.6156       2372.6    2.0271       2.3380
+Voynich_v101_Currier_B         v101      2.7789      13.983     2.9668       2307.1    2.5545 NA (non-EVA)
+Voynich_ZL3b_ShuffledWords     eva       3.5396      20.959     3.5958       3458.3    3.5547       3.7966
+S3_naibbe_2025_official        eva       2.6270      16.836     2.6776       2777.9    1.9055       2.5175
+S3_naibbe_2025_official_it14   eva       2.6360      16.778     2.6858       2768.3    1.8985       2.5091
+S4_cardan_slot_table           eva       2.1906      12.883     2.2407       2125.7    1.5489       1.9018
+S5_diplomatic_latin            latin     3.6429      24.031     3.7047       3965.1    2.3403 NA (non-EVA)
+----------------------------------------------------------------------------------------------------------------------------
+PRE-REGISTERED GATE STATUS: zero_folio_leakage=True | fsa_beats_shuffled_ge_025=True | slot_fsa_wins_total_mdl_over_5gkn_b=True
+============================================================================================================================

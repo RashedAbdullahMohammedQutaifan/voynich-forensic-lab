@@ -1,0 +1,63 @@
+========================================================================================
+EXPERIMENT E2.5 — TRACK E2.5C: REG_02B MATCHED-LINE DECOMPOSITION & v101 HYGIENE AUDIT
+Seeds: 42..51 (n=10) | N_match: 6000 | N_perms: 1000
+========================================================================================
+
+--- 1. REG_02B MATCHED-LINE DECOMPOSITION (GLYPH-SPLITTING vs WORD-SPACE DIVERGENCE) ---
+  Exact 1:1 token-count-matched lines: 2572 (all lengths) / 2416 (len>=3) | Space-disputed (len>=3): 1734 (v101 extra tokens/disputed line = +1.021)
+Line Partition             | N_Lines | ZL3b FINAL-BODY (perm p)         | v101 FINAL-BODY (perm p)         | v101-ZL Shift
+--------------------------------------------------------------------------------------------------------------------------
+all_lines                  |    4162 | -0.2035 ch (p < 1/1001 (0.000999001)) | +0.0328 g  (p = 0.899101 (k=899/1000)) |       +0.2363
+exact_matched_all          |    2416 | -0.2522 ch (p < 1/1001 (0.000999001)) | -0.0587 g  (p = 0.040959 (k=40/1000)) |       +0.1935
+space_disputed_all         |    1734 | -0.1375 ch (p = 0.003996 (k=3/1000)) | +0.0833 g  (p = 0.981019 (k=981/1000)) |       +0.2208
+exact_matched_currier_a    |     991 | +0.0556 ch (p = 0.81019 (k=810/1000)) | +0.1403 g  (p = 0.997003 (k=997/1000)) |       +0.0847
+space_disputed_currier_a   |     517 | +0.0293 ch (p = 0.637363 (k=637/1000)) | +0.2701 g  (p = 1 (k=1000/1000)) |       +0.2408
+exact_matched_currier_b    |    1305 | -0.4106 ch (p < 1/1001 (0.000999001)) | -0.1247 g  (p < 1/1001 (0.000999001)) |       +0.2858
+space_disputed_currier_b   |    1139 | -0.2170 ch (p < 1/1001 (0.000999001)) | +0.0206 g  (p = 0.664336 (k=664/1000)) |       +0.2376
+
+  [Paired Token-Level Length Compression on 2,416 Exact 1:1 Matched Lines (Pure Intra-Word Glyph Splitting)]:
+    INIT  (N= 2416): ZL=5.431 ch -> v101=4.406 g (ratio=0.8314, diff=-1.024)
+    BODY  (N=14899): ZL=4.950 ch -> v101=4.005 g (ratio=0.8356, diff=-0.945)
+    FINAL (N= 2416): ZL=4.698 ch -> v101=3.946 g (ratio=0.8750, diff=-0.752)
+    MWU test of v101/ZL compression ratio (FINAL vs BODY): p = 1.631e-35
+    Decomposition: pure glyph-split shift on matched=+0.1935 | additional space-divergence shift on v101 disputed=+0.1420
+    RE-CLASSIFICATION: REG_02B = SEGMENTATION_DEPENDENT (physical test pending)
+
+--- 2. v101 MULTI-CHARACTER COMPOUND CODE AUDIT (iN, in, iy, Iy, iz) ---
+  Running counts : {'iN': 2, 'in': 5, 'iy': 90, 'Iy': 13, 'iz': 0} (total=110, 0.0732% of all v101 running glyphs)
+  Label counts   : {'iN': 1, 'in': 0, 'iy': 6, 'Iy': 0, 'iz': 0}
+  REG_01 a<->c   : std=0.0098 | compound=0.0098 | blindMin std=0.0008 vs compound=0.0008
+  REG_02A -p jump: std=+13.60 pp | compound=+13.60 pp
+  REG_02B len del: std=+0.0328 g | compound=+0.0338 g
+  REG_03 U-Shape : +0.456 bits (word-token metric, 100% invariant)
+  REG_04 1-Edit  : std GCC=0.976 (MeanDeg=8.07) | compound GCC=0.976 (MeanDeg=8.15)
+  REG_04 5g KN   : std OR=3.75+/-0.70 | compound OR=3.81+/-0.81 (delta=+0.053)
+  Any REG_01..REG_04 verdict changed? False
+
+--- 3. MISSING v101 LABEL LOCI (TYPE L) AUDIT AHEAD OF E3.1 ---
+  Total type-L loci: ZL3b-n=873 | v101=875 | missing_in_v101=7 | extra_in_v101=9
+  E3.1 targets (@Lz, @Ln, @Lt) zero missing in v101? True
+    @Lz : ZL=299 loci ( 350 toks) | v101=299 loci ( 365 toks) | missing=0, extra=0
+    @Ln : ZL= 59 loci (  61 toks) | v101= 59 loci (  63 toks) | missing=0, extra=0
+    @Lt : ZL= 42 loci (  51 toks) | v101= 42 loci (  52 toks) | missing=0, extra=0
+    @Lf : ZL=194 loci ( 210 toks) | v101=194 loci ( 222 toks) | missing=0, extra=0
+    @Lp : ZL=  3 loci (   5 toks) | v101=  2 loci (   4 toks) | missing=1, extra=0
+    @Lx : ZL=  3 loci (   9 toks) | v101=  1 loci (   4 toks) | missing=2, extra=0
+    @La : ZL=  7 loci (  10 toks) | v101=  6 loci (   9 toks) | missing=1, extra=0
+    @Ls : ZL= 76 loci (  86 toks) | v101= 76 loci (  79 toks) | missing=0, extra=0
+  Exact list of ZL3b-n label loci missing in v101:
+    f116v:1 (@Lx, hand=H3, cur=None) -> ['oror', 'sheey']
+    f11v:5 (@L0, hand=H1, cur=A) -> ['dd']
+    f17r:13 (@Lx, hand=H1, cur=A) -> ['oteeeon', 'oiil']
+    f2r:14 (@Lp, hand=H1, cur=A) -> ['ytoail']
+    f2r:15 (@L0, hand=H1, cur=A) -> ['ios', 'an', 'on']
+    f67r2:6 (@L0, hand=H4, cur=None) -> ['dchetay']
+    f67v2:21 (@La, hand=H4, cur=None) -> ['oko']
+
+--- 4. blindMin EMPIRICAL NULL OF THE MINIMUM AUDIT + PRIMARY a<->c TEST ---
+  [ZL3b-n (EVA)] E2.2 uses true min-of-105-pairs null verified? True
+    blindMin (c<->n )  : obs=0.0008 vs Null(min of 105)=0.4472+/-0.0084 (q05=0.4341, lowest=0.4130, Z=-53.35, p < 1/1001 (0.000999001))
+    PRIMARY  (a<->e )  : obs=0.0071 vs Null(fixed pair)=0.6999+/-0.0052 (q05=0.6914, lowest=0.6830, Z=-134.15, p < 1/1001 (0.000999001)) [contrast naive mean-of-pairs=0.7991]
+  [v101  (GC)  ] E2.2 uses true min-of-105-pairs null verified? True
+    blindMin (a<->4 )  : obs=0.0008 vs Null(min of 105)=0.6372+/-0.0138 (q05=0.6145, lowest=0.5858, Z=-46.04, p < 1/1001 (0.000999001))
+    PRIMARY  (a<->c )  : obs=0.0098 vs Null(fixed pair)=0.8127+/-0.0053 (q05=0.8038, lowest=0.7932, Z=-151.26, p < 1/1001 (0.000999001)) [contrast naive mean-of-pairs=0.8664]

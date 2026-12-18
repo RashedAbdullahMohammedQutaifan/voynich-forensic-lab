@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-18T12:15:59.743919+00:00",
+  "generated_utc": "2026-12-18T13:43:05.367502+00:00",
   "source_baseline_doc": "docs/CYCLES_0_24_FORENSIC_BASELINE.md",
   "source_baseline_sha256": "389c2c1651874667980da2c016367c59b80340a97ad27af51ee37c16d9b2abbb",
   "status_policy": "All prior regularities are subject to dual-transcription verification (ZL3b-n + v101) and diplomatic medieval manuscript controls before promotion.",
@@ -45,11 +45,28 @@
           0.029
         ]
       },
-      "calibration_status": "REPLICATED_IN_EVA_PENDING_V101_AND_VISUAL_CV",
+      "calibration_status": "PROMOTED_TRANSCRIPTION_INVARIANT_PENDING_VISUAL_CV",
       "required_controls": [
         "v101_cross_check",
         "direct_pymupdf_glyph_cv"
-      ]
+      ],
+      "e2_verification": {
+        "verdict": "PROMOTED (TRANSCRIPTION_INVARIANT)",
+        "ledger_ids": [
+          "E2_2_01_V101_AE_RIGHT_COS",
+          "E2_1_05_H4_ZODIAC_AUDIT",
+          "E2_1_06_H5_AUDIT"
+        ],
+        "v101_blind_min_right_cos": 0.0008,
+        "v101_blind_min_pair": "a<->4",
+        "v101_ae_equiv_pair": {
+          "pair": "a<->c",
+          "right_cos": 0.0098,
+          "left_cos": 0.396
+        },
+        "q_bh_fdr": 0.001794,
+        "invariant_across_all_5_hands_H1_H5": true
+      }
     },
     {
       "id": "REG_02_LINE_FINAL_M_CONSERVATION",
@@ -83,11 +100,33 @@
           4.904
         ]
       },
-      "calibration_status": "REPLICATED_IN_EVA_PENDING_V101_AND_DIPLOMATIC_CONTROL",
+      "calibration_status": "SPLIT_VERDICT_EDGE_JUMP_INVARIANT_SHORTENING_SEGMENTATION_DEPENDENT",
       "required_controls": [
         "v101_cross_check",
         "diplomatic_abbreviated_latin"
-      ]
+      ],
+      "e2_verification": {
+        "verdict_edge_jump": "PROMOTED (TRANSCRIPTION_INVARIANT)",
+        "verdict_margin_shortening": "NOT_SUPPORTED (SEGMENTATION_DEPENDENT; physical test pending)",
+        "ledger_ids": [
+          "E2_2_02_V101_EDGE_JUMP",
+          "E2_2_03_V101_MARGIN_SHORT"
+        ],
+        "v101_max_jump_glyph": "p",
+        "v101_max_jump_pp_full": 13.6,
+        "v101_edge_jump_q_bh_fdr": 0.001794,
+        "v101_len_delta_glyphs_full": 0.033,
+        "v101_len_delta_q_bh_fdr": 0.9294,
+        "scribe_vs_currier_note": "Folio HC3 OLS shows -m jump is driven by scribe hand (H3 +23.8pp/+22.7pp in A&B vs H1 +8.5pp, H2 +13.3pp; Currier B-A=-1.44pp, p=0.4270)."
+      },
+      "e2_5_hardening": {
+        "reclassification": "SEGMENTATION_DEPENDENT (physical test pending)",
+        "exact_matched_lines_len_ge3": 2416,
+        "matched_zl_delta": -0.2522,
+        "matched_v101_delta": -0.0587,
+        "disputed_v101_delta": 0.0833,
+        "ledger_id": "E2_5C_01_REG02B_DECOMP"
+      }
     },
     {
       "id": "REG_03_U_SHAPE_EDGE_ENTROPY",
@@ -105,11 +144,25 @@
         "init_topic_exmi_bits": 0.1288,
         "body_topic_exmi_bits": 0.0707
       },
-      "calibration_status": "REPLICATED_IN_EVA_PENDING_V101_AND_DIPLOMATIC_CONTROL",
+      "calibration_status": "PROMOTED_TRANSCRIPTION_INVARIANT",
       "required_controls": [
         "v101_cross_check",
         "diplomatic_abbreviated_latin"
-      ]
+      ],
+      "e2_verification": {
+        "verdict": "PROMOTED (TRANSCRIPTION_INVARIANT)",
+        "ledger_ids": [
+          "E2_2_04_V101_USHAPE",
+          "E2_1_04_H3_CONTIG_USHAPE"
+        ],
+        "v101_u_excess_bits_full": 0.456,
+        "v101_u_excess_bits_b6k": 0.264,
+        "q_bh_fdr": 0.001794,
+        "h3_contiguous_parity_bits": {
+          "H3_A": 0.147,
+          "H3_B_contig10s": 0.137
+        }
+      }
     },
     {
       "id": "REG_04_ONE_EDIT_STAR_TOPOLOGY",
@@ -150,11 +203,27 @@
           67.1
         ]
       },
-      "calibration_status": "REPLICATED_IN_EVA_PENDING_E1_NAIBBE_AND_V101",
+      "calibration_status": "PROMOTED_TRANSCRIPTION_INVARIANT",
       "required_controls": [
         "e1_naibbe_control",
         "v101_cross_check"
-      ]
+      ],
+      "e2_verification": {
+        "verdict": "PROMOTED (TRANSCRIPTION_INVARIANT)",
+        "ledger_ids": [
+          "E2_2_05_V101_1EDIT_STAR",
+          "E2_2_06_V101_5GKN_3WAY"
+        ],
+        "v101_b6k_k500": {
+          "gcc": 0.976,
+          "mean_deg": 8.07,
+          "max_deg": 37,
+          "clust": 0.357,
+          "assort": 0.251
+        },
+        "v101_5gkn_b6k_ml5_or": 3.25,
+        "v101_5gkn_b6k_ml4_or": 3.15
+      }
     },
     {
       "id": "REG_05_TEN_STATE_SLOT_FSA",
@@ -170,12 +239,44 @@
         "oos_bpc_rec_b": 2.173,
         "oos_bpc_herb_b": 2.342
       },
-      "calibration_status": "PENDING_MDL_AND_BITS_PER_PAGE_CEILING",
+      "calibration_status": "PROMOTED_OOS_VS_SHUFFLED_PROVISIONAL_MDL_CAPACITY_BOUND",
       "required_controls": [
         "held_out_perplexity",
         "mdl_vs_5g_kn",
         "bits_per_page_ceiling"
-      ]
+      ],
+      "e2_verification": {
+        "verdict": "PROMOTED",
+        "ledger_ids": [
+          "E2_3_01_SLOTFSA_VS_SHUF_B",
+          "E2_3_02_MDL_SLOTFSA_VS_5GKN",
+          "E2_3_03_CAPACITY_BITS_PAGE_B",
+          "E2_3_04_APPLES_TO_APPLES_6K"
+        ],
+        "zero_folio_leakage": true,
+        "currier_b_slot_fsa_oos_bpc": 2.2752,
+        "currier_b_slot_fsa_mdl_bpc": 2.2854,
+        "currier_b_5gkn_oos_bpc": 1.8449,
+        "currier_b_5gkn_mdl_bpc": 2.6965,
+        "currier_b_shuffled_slot_fsa_bpc": 3.8265,
+        "currier_b_emp_bits_per_page": 3932.2,
+        "currier_b_std165_bits_per_page": 2286.3,
+        "q_bh_fdr": 0.001794,
+        "verdict_mdl_vs_5gkn": "PROVISIONAL (model-cost-sensitive; UNVERIFIED_POWER vs pruned KN)"
+      },
+      "e2_5_hardening": {
+        "mdl_status": "PROVISIONAL (model-cost-sensitive; UNVERIFIED_POWER vs pruned KN)",
+        "capacity_framing": "CHANNEL_CAPACITY_BOUND_NOT_LANGUAGE_DISCRIMINATOR",
+        "folio_bootstrap_n": 1000,
+        "currier_b_slot_fsa_bpc_ci95": [
+          2.2356,
+          2.3176
+        ],
+        "ledger_ids": [
+          "E2_5D_01_FOLIO_BOOT_CI_B",
+          "E2_5D_02_CAPACITY_BOUND_6K"
+        ]
+      }
     },
     {
       "id": "REG_06_CODICOLOGICAL_SESSION_COUPLING",
@@ -194,11 +295,44 @@
           "H3": 13.14
         }
       },
-      "calibration_status": "PENDING_H4_H5_INCLUSION_AND_H3_AB_SPLIT",
+      "calibration_status": "PROMOTED_H1_TO_H5_AND_H3_AB_VERIFIED",
       "required_controls": [
         "h1_to_h5_full_split",
         "h3_a_vs_h3_b"
-      ]
+      ],
+      "e2_verification": {
+        "verdict": "PROMOTED",
+        "ledger_ids": [
+          "E2_1_01_H3_ED_DIFF_ZL",
+          "E2_1_02_H3_FSA_VE_DY",
+          "E2_1_03_H3_ED_DIFF_V101",
+          "E2_1_05_H4_ZODIAC_AUDIT",
+          "E2_1_06_H5_AUDIT",
+          "E2_1_07_OLS_CURRIER_VS_HAND"
+        ],
+        "h3_ed_ratio_delta_zl": 0.6555,
+        "h3_ed_ratio_delta_v101": 0.6454,
+        "h3_fsa_ve_dy_delta_pp": 4.46,
+        "h3_fsa_voa_br_delta_pp": -3.41,
+        "ols_currier_b_vs_a_ed_beta": 0.6263,
+        "q_bh_fdr": 0.001794
+      },
+      "e2_5_hardening": {
+        "f58_codicology": "1 physical folio (2 pages f58r/v, 80 clean lines, 752 clean tokens)",
+        "hc3_ols_status": "DEPRECATED_SINGLE_CLUSTER_N1",
+        "primary_inference": "10/10 contiguous-block + exact physical-folio randomization",
+        "exact_phys_folio_rank_p": 0.0667,
+        "quire_section_claim": "register is a text-block property, not a scribe-hand property",
+        "h3_b_quires_verified": [
+          "Q (Quire 17 Herbal-B)",
+          "T (Quire 20 Starred-B)"
+        ],
+        "quire_13_hand_verified": "H2_B (100%)",
+        "ledger_ids": [
+          "E2_5B_01_H3_RANDOMIZATION",
+          "E2_5B_02_QUIRE_SECTION_CONTROL"
+        ]
+      }
     }
   ],
   "open_frontiers": [
@@ -207,35 +341,60 @@
       "gate": "E1",
       "name": "Positive-Control Power Calibration (5 Schemes x 10 Seeds)",
       "description": "Blind calibration of Right-Cos, -m/edge shift, U-shape entropy, 1-edit graph, 5g KN 3-way split, and solver recovery rate across 1:1 monoalphabetic, verbose homophonic, Naibbe 2025, Cardan slot-table negative control, and diplomatic Latin.",
-      "status": "ACTIVE"
+      "status": "COMPLETED"
     },
     {
       "id": "FRONTIER_02_H3_WITHIN_SCRIBE_AB",
       "gate": "E2",
       "name": "Natural Within-Scribe Experiment: H3(Currier A) vs H3(Currier B)",
       "description": "Disentangle scribe-hand effects from Currier A/B dialect effects by testing Scribe H3 writing both Currier A and Currier B folios.",
-      "status": "QUEUED_AFTER_E1"
+      "status": "COMPLETED_PROMOTED"
     },
     {
       "id": "FRONTIER_03_V101_CROSS_CHECK",
       "gate": "E2",
       "name": "Non-EVA Dual-Transcription Cross-Check (v101 / Glen Claston)",
       "description": "Replicate a<->e right-context separation, line-final -m shift, U-shape entropy, and 1-edit topology on non-EVA v101 to rule out EVA stroke-splitting artifacts.",
-      "status": "QUEUED_AFTER_E1"
+      "status": "COMPLETED_5_INVARIANT_1_SEGMENTATION_DEPENDENT"
     },
     {
       "id": "FRONTIER_04_BITS_PER_PAGE_CEILING",
       "gate": "E2",
       "name": "Residual Free-Choice Information Ceiling (Bits/Page after FSA)",
       "description": "Measure exact residual bits per folio/page after conditioning on the 10-state slot FSA and 5g KN character model to bound possible hidden-message capacity.",
-      "status": "QUEUED_AFTER_E1"
+      "status": "COMPLETED_CAPACITY_BOUND_MDL_PROVISIONAL"
     },
     {
       "id": "FRONTIER_05_LZ_ICONOGRAPHIC_AND_VISUAL_CV",
       "gate": "E3",
       "name": "@Lz/@Ln/@Lt Visual-Label Signals & Direct PyMuPDF Stroke CV",
       "description": "Re-open @Lz zodiac label transitions (ot->ok, a->e) with exact folio-level permutations and held-out pages, plus direct PyMuPDF raster CV on scan pages 101-209.",
-      "status": "QUEUED_AFTER_E2"
+      "status": "READY_FOR_E3"
+    },
+    {
+      "id": "FRONTIER_06_E2_4_NAIBBE_DISCRIMINATOR",
+      "gate": "E2",
+      "name": "Hard-Gated Naibbe-vs-Cardan Local Stream Discriminator Search",
+      "description": "Closed E1 ZERO_POWER gap via D2e_TokenBigram_Spectral_CA3 (1.00 power on Pliny & 14c Italian Naibbe, 0.00 FP on Cardan) and D2a_SlotNorm_Bigram_MI (0.80/1.00 power, 0.00 FP). Voynich survives unbiased symmetric-mask -y|q- ablation on D2e (Z=+11.17 ZL, +12.64 v101); E3 required to separate linguistic cipher from Markov/affix/split-token template mechanisms.",
+      "status": "GATE_BLOCKED_BY_S6_MARKOV_AFFIX_DRIFT (S4_IID_REJECTED_ONLY)",
+      "ledger_ids": [
+        "E2_4_01_HARD_GATE_SUMMARY",
+        "E2_4_02_D2a",
+        "E2_4_03_D2e",
+        "E2_4_99_GATE_BLOCKED"
+      ],
+      "e2_5_s6_qualified": [
+        "D2e_TokenBigram_Spectral_CA3_SymMask"
+      ],
+      "e2_5_s6_blocked": [
+        "D2a_SlotNorm_Bigram_MI",
+        "D2a_SlotNorm_Bigram_MI_SymMask",
+        "D2e_TokenBigram_Spectral_CA3",
+        "D2f_Lag2_Spectral_CA3",
+        "D2g_SingularValue_Decay"
+      ]
     }
-  ]
+  ],
+  "e2_audit_utc": "2026-12-18T13:43:05.367502+00:00",
+  "e2_5_audit_utc": "2026-12-18T14:59:52.859546+00:00"
 }
