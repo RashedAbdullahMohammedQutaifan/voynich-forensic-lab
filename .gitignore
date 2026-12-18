@@ -1,0 +1,22 @@
+# Python virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Large / binary raw manuscript scans (never commit PDFs)
+data/raw/*.pdf
+
+# Local untracked forensic audit reports
+VOYNICH_BOOTSTRAP_E1_REPORT.md
+*_FORENSIC_REPORT.md
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

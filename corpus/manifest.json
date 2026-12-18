@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-18T12:15:50.178773+00:00",
+  "transcriptions": {
+    "ZL3b-n": {
+      "key": "ZL3b-n",
+      "alphabet": "EVA",
+      "target_path": "corpus/ZL3b-n.txt",
+      "candidate_urls": [
+        "https://www.voynich.nu/data/ZL3b-n.txt"
+      ],
+      "source_url": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "resolved_url": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "download_date_utc": "2026-12-18T12:15:42.035665+00:00",
+      "status": "downloaded",
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "byte_size": 411671,
+      "line_count": 8510,
+      "error": null
+    },
+    "v101": {
+      "key": "v101",
+      "alphabet": "v101",
+      "target_path": "corpus/v101.txt",
+      "candidate_urls": [
+        "https://www.voynich.nu/data/GC2a-n.txt",
+        "https://www.voynich.nu/data/previous/GC_ivtff_1b.txt",
+        "https://www.voynich.nu/data/previous/GC_ivtff_0c.txt"
+      ],
+      "source_url": "https://www.voynich.nu/data/GC2a-n.txt",
+      "resolved_url": "https://www.voynich.nu/data/GC2a-n.txt",
+      "download_date_utc": "2026-12-18T12:15:43.361027+00:00",
+      "status": "downloaded",
+      "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+      "byte_size": 314916,
+      "line_count": 5822,
+      "error": null
+    }
+  },
+  "historical_controls": {
+    "latin_herbal_pliny_nh20": {
+      "title": "Pliny the Elder, Naturalis Historia, Book XX (Medicinal Remedies from Garden Plants)",
+      "language": "Latin",
+      "domain": "herbal_medical",
+      "source_url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/20*.html",
+      "resolved_url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/20*.html",
+      "target_path": "corpus/controls/latin_herbal_pliny_nh20.txt",
+      "download_date_utc": "2026-12-18T12:15:46.657281+00:00",
+      "status": "downloaded",
+      "raw_html_sha256": "f8b36e7ee6ad7ece05a9a06ea07614d089e520fbce3dcd49bc20e32cff3eecb2",
+      "sha256": "287440bf38604e46222d7a161b92c82c4219fd1c7e17ccff497a5136d5a938f0",
+      "byte_size": 92705,
+      "token_count": 13367,
+      "error": null
+    },
+    "latin_pharma_celsus_v": {
+      "title": "Aulus Cornelius Celsus, De Medicina, Book V (Pharmacology & Recipes)",
+      "language": "Latin",
+      "domain": "pharmacology_recipes",
+      "source_url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/5*.html",
+      "resolved_url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/5*.html",
+      "target_path": "corpus/controls/latin_pharma_celsus_v.txt",
+      "download_date_utc": "2026-12-18T12:15:48.462128+00:00",
+      "status": "downloaded",
+      "raw_html_sha256": "9b45a6e24849ec0e9e7c726b0fadf8c5140a5244a36fd69bbe6639b29ac5bb43",
+      "sha256": "ea80634a6866020fc0d26da8799b98abfeff82334739ad68229d478a25fb9457",
+      "byte_size": 115477,
+      "token_count": 17682,
+      "error": null
+    },
+    "italian_recipes_sec14": {
+      "title": "Il libro della cucina del sec. XIV (ed. Francesco Zambrini, PG #33954)",
+      "language": "Italian_14c",
+      "domain": "medieval_recipes",
+      "source_url": "https://www.gutenberg.org/cache/epub/33954/pg33954.txt",
+      "resolved_url": "https://www.gutenberg.org/cache/epub/33954/pg33954.txt",
+      "target_path": "corpus/controls/italian_recipes_sec14.txt",
+      "download_date_utc": "2026-12-18T12:15:48.739326+00:00",
+      "status": "downloaded",
+      "raw_source_sha256": "124f23ba81ef44756d21dc4e86d1579d4d5a0e8da6304b1d4345fe8ee2146848",
+      "sha256": "5263469c44d12d8baf284428a23baf954d080d538c9630c21562a12a41471c12",
+      "byte_size": 59113,
+      "token_count": 10778,
+      "error": null
+    }
+  },
+  "naibbe_official": {
+    "repo": "https://github.com/greshko/naibbe-cipher",
+    "branch": "main",
+    "download_date_utc": "2026-12-18T12:15:48.746326+00:00",
+    "status": "downloaded_official",
+    "files": [
+      {
+        "repo_path": "README.md",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/README.md",
+        "local_path": "corpus/controls/naibbe_2025_official/README.md",
+        "sha256": "b9e78e849a3478341d1c3167b7c3ae960e18f57b4857a0297d296adfe480ec99",
+        "byte_size": 3227
+      },
+      {
+        "repo_path": "LICENSE",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/LICENSE",
+        "local_path": "corpus/controls/naibbe_2025_official/LICENSE",
+        "sha256": "e8fb5c1110aaa38618eab2013d1e7c5cae343efd21ea9859478df4930f7746bc",
+        "byte_size": 1064
+      },
+      {
+        "repo_path": "naibbe.py",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/naibbe.py",
+        "local_path": "corpus/controls/naibbe_2025_official/naibbe.py",
+        "sha256": "3f5e353d2c50f4e6a6b81567ca31cee4f0537a490b6346d054d26661648a6003",
+        "byte_size": 9468
+      },
+      {
+        "repo_path": "naibbe_v2.py",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/naibbe_v2.py",
+        "local_path": "corpus/controls/naibbe_2025_official/naibbe_v2.py",
+        "sha256": "8a28fc7677a9a117ad79e8060b42059eb17069bea58d82ccf7ef1f0747ea06b7",
+        "byte_size": 11626
+      },
+      {
+        "repo_path": "decrypt_naibbe.py",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/decrypt_naibbe.py",
+        "local_path": "corpus/controls/naibbe_2025_official/decrypt_naibbe.py",
+        "sha256": "1c18514bbaba914989f1961f41a3930b7c1afe81d6db37b07b1dd7d9e6ea3b49",
+        "byte_size": 6752
+      },
+      {
+        "repo_path": "references/naibbe_tables.csv",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/references/naibbe_tables.csv",
+        "local_path": "corpus/controls/naibbe_2025_official/references/naibbe_tables.csv",
+        "sha256": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+        "byte_size": 8913
+      },
+      {
+        "repo_path": "references/voynichesque_alphabet_options.csv",
+        "raw_url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/main/references/voynichesque_alphabet_options.csv",
+        "local_path": "corpus/controls/naibbe_2025_official/references/voynichesque_alphabet_options.csv",
+        "sha256": "bff090b70ee384b0d6b9dc43369ec18845f96936c5591f6d428e3ff766c076c2",
+        "byte_size": 3316
+      }
+    ],
+    "error": null
+  }
+}

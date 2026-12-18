@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-18T12:15:59.743919+00:00",
+  "source_baseline_doc": "docs/CYCLES_0_24_FORENSIC_BASELINE.md",
+  "source_baseline_sha256": "389c2c1651874667980da2c016367c59b80340a97ad27af51ee37c16d9b2abbb",
+  "total_classes": 21,
+  "global_policy": "All 21 prior hypothesis classes are set to UNVERIFIED_POWER until Gate E1 verifies diagnostic detection power on positive controls. None are hard-banned.",
+  "classes": [
+    {
+      "class_id": "H01",
+      "prior_number": 1,
+      "name_en": "1:1 Monoalphabetic Substitution / Medieval Latin Shorthand",
+      "name_ar": "الاستبدال الحرفي `1:1` / الاختزال اللاتيني",
+      "original_cycles": [
+        "1"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "أعمى $0/10$؛ $Z=+7.14$ كان أثراً لتكرار `ok-/ot-` ($90\\%$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H02",
+      "prior_number": 2,
+      "name_en": "Homophonic / Verbose Many-to-One Substitution Cipher",
+      "name_ar": "الشيفرة المتجانسة/المسهبة (`Many-to-One`)",
+      "original_cycles": [
+        "2"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "فشل $H_2 = 2.453 < 2.50$؛ انهيار `da/de/di`؛ $0/15$ كلمات محتوى.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H03",
+      "prior_number": 3,
+      "name_en": "Random Cardan Grille (Independent Prefix/Suffix)",
+      "name_ar": "شبكة كاردان العشوائية (`Random Cardan Grille`)",
+      "original_cycles": [
+        "3A"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "سقوط الاستقلالية $I(\\text{Pre};\\text{Suf}) = 0.4687$ ($Z=+12.59$) وقفزة `-m` ($p=2.38\\times 10^{-38}$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H04",
+      "prior_number": 4,
+      "name_en": "Naibbe / SVD-Cluster / Sub-Word Substitution Tables",
+      "name_ar": "شيفرة `Naibbe` وجداول `SVD` وتحت-الكلمة",
+      "original_cycles": [
+        "3B",
+        "19C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "أعمى $0/15$؛ وسقوط `M_Naibbe_SubWord` بنتيجة `1/8` (`Hapax=26.5%, Heaps=0.475, ΔMono=+0.6%`).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H05",
+      "prior_number": 5,
+      "name_en": "Non-Latin Natural Languages (Arabic, Hebrew, Turkic, Czech, Occitan, Tibetan, Vietnamese, Korean, Sinitic Pinyin, MHG)",
+      "name_ar": "اللغات غير اللاتينية (العربية، العبرية، التركية، التشيكية، الأوكسيتانية، التبتية، الفيتنامية، الكورية، الصينية، الألمانية الوسطى)",
+      "original_cycles": [
+        "4",
+        "8D",
+        "10A",
+        "11A",
+        "12A"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "العربية $Z=+0.41$ ($0/15$)؛ الألمانية الوسطى $0/15$؛ تشبع `Sinitic_Pinyin` ($V(1625)=526$) وسقوطه في `1-Edit` ($Z=-0.17, p=0.559$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H06",
+      "prior_number": 6,
+      "name_en": "Internal Word Alphagramming (Sorted Letters / Bag-of-Letters)",
+      "name_ar": "ترتيب الحروف الداخلي (`Alphagramming`)",
+      "original_cycles": [
+        "5A"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "`Bag-of-Letters SA` صفري ($Z=+0.14$)، أعمى $0/15$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H07",
+      "prior_number": 7,
+      "name_en": "Hierarchical Taxonomic Prefix-Tree",
+      "name_ar": "الشجرة التصنيفية الهرمية (`Taxonomic Prefix-Tree`)",
+      "original_cycles": [
+        "5B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "هبوط $I(\\text{Pre};\\text{Sec})$ بـ $79.5\\%$ داخل A وتفوّق `Core` على `Prefix` في كل الشرائح.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H08",
+      "prior_number": 8,
+      "name_en": "Periodic Polyalphabetic Cipher",
+      "name_ar": "التشفير متعدد الأبجديات الدوري (`Polyalphabetic`)",
+      "original_cycles": [
+        "5C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "$\\text{IoC} = 0.0769 / 0.0884 > \\text{Latin } 0.0686$ (عكس التسطيح الدوري).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H09",
+      "prior_number": 9,
+      "name_en": "Steganographic Shell-Stripping Streams",
+      "name_ar": "الإخفاء بحذف القشرة (`Steganographic Stripping`)",
+      "original_cycles": [
+        "6A"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "فشل $0/5$ تيارات؛ نزع القشرة يرفع $\\text{IoC}$ إلى $0.1010–0.4260$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H10",
+      "prior_number": 10,
+      "name_en": "Consonant/Vowel Half-Split & 3-Slot FSA",
+      "name_ar": "فصل الصوامت/الصوائت وآلة `3-Slot FSA`",
+      "original_cycles": [
+        "6B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "تداخل النصفين $\\text{Cos}=0.585$ (مقابل $0.169$)؛ `3-Slot FSA` $r=+0.535$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H11",
+      "prior_number": 11,
+      "name_en": "Local Self-Citation Hoax (Torsten Timm)",
+      "name_ar": "خدعة الاستشهاد الذاتي المحلي (`Torsten Timm`)",
+      "original_cycles": [
+        "9A",
+        "20B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "`S/L = 1.13–1.27` و`Fano = 1.30` (مقابل $2.81$ و$3.49$) + ارتداد عابر للأوراق ($Z=+4.9$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H12",
+      "prior_number": 12,
+      "name_en": "EVA Stroke Over-Segmentation (BPE) & Fake Word Spaces",
+      "name_ar": "تجزئة ضربات القلم (`BPE`) والمسافات الكاذبة",
+      "original_cycles": [
+        "9B",
+        "16B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "دمج `BPE` رفع الرتابة ($75.2\\% \\rightarrow 80.0\\%$)؛ والدمج الجراحي أبقى `15B CMI_Z` سالباً و$H_{2w}=1.91$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H13",
+      "prior_number": 13,
+      "name_en": "Proclitic-Fused Latin & Non-Prose Latin Genres",
+      "name_ar": "اللاتينية المدمجة السوابق (`Proclitic Latin`) والأجناس غير النثرية",
+      "original_cycles": [
+        "13B",
+        "16C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "$\\text{DistB}_{7M}=4.38–4.69$ (`Mono 59–64%, H2 3.28`)؛ وعدم مطابقة أي جنس لاتيني للبصمة الرباعية.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H14",
+      "prior_number": 14,
+      "name_en": "Direct Visual Grounding of Illustrations & Color/Pool Labels",
+      "name_ar": "التأصيل البصري المباشر للرسومات والوسوم",
+      "original_cycles": [
+        "13C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "ارتفاع `shedy/chedy` في `f76r` الخالية من الصور؛ `@Ln -> @Lz` صفري ($Z=+0.26$)؛ الألوان $p_{\\text{folio}}=0.200$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H15",
+      "prior_number": 15,
+      "name_en": "Sequential Conditional Root-to-Root Syntax (Lag-1, Lag-2, Stopwords, Whole-Word)",
+      "name_ar": "النحو الجذري التسلسلي (`Lag-1, Lag-2, Stopwords, Whole-Word`)",
+      "original_cycles": [
+        "15B",
+        "16A"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "انهيار تام ($Z=-1.59$ B, $-0.91$ A؛ `ΔPPL = +4.21` مقابل اللاتينية $Z=+9.98, \\Delta\\text{PPL}=-3.99$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H16",
+      "prior_number": 16,
+      "name_en": "Grid / Stride & Columnar Transposition",
+      "name_ar": "الترحيل الشبكي والعمودي (`Columnar Transposition`)",
+      "original_cycles": [
+        "17A",
+        "17B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "مسح `Stride k=3..15` صفري ($q \\ge 0.51$) و`Vertical CMI` صفري ($Z=-3.07/+0.88$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H17",
+      "prior_number": 17,
+      "name_en": "Within-Folio Paragraph & Interior-Line Semantic Coherence",
+      "name_ar": "التلازم الدلالي للفقرات ووسط السطر",
+      "original_cycles": [
+        "17B",
+        "18A",
+        "19B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "`Starred_Recipes_B` `Same-Para Z = +0.49` (مقابل اللاتينية $+26.26$)؛ ووسط سطر `Bio_B` عند $d\\ge 2$ ينهار إلى $+0.18 / -1.33$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H18",
+      "prior_number": 18,
+      "name_en": "Context-Sensitive Root-Level Homophonic Cipher (H-Enc)",
+      "name_ar": "التشفير الهوموفوني الجذري الحساس للسياق (`H-Enc`)",
+      "original_cycles": [
+        "18C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "تسريب `Same-Para Z = +4.78` وهدم عدم تماثل `12A` (`Cor=+1.80` مقابل `Pre=+1.91`).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H19",
+      "prior_number": 19,
+      "name_en": "Closed Slot-Table Grille & Blind Mechanical Tool",
+      "name_ar": "الجداول المغلقة والأداة الميكانيكية العمياء",
+      "original_cycles": [
+        "14A",
+        "18B",
+        "20C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "عجز `G2-v2` عن `Hapax=67%` ($45.7\\%$) و$\\text{ZM}_\\beta$ ($4.71$)؛ وقِصر نهاية السطر البشري ($p=2.62\\times 10^{-26}$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H20",
+      "prior_number": 20,
+      "name_en": "Continuous Memory Drift, Bifolio Rare-Root Sharing & Page Fatigue",
+      "name_ar": "الانجراف المتصل، التشارك الباي-فوليوي النادر، وإرهاق الصفحة",
+      "original_cycles": [
+        "19A",
+        "21C"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "`L1 Excl r->v` صفري ($\\le +1.22$)؛ الهندسات الأربع صفرية تحت بونفيروني؛ إرهاق `Herb_A` صفري ($p=0.536$).",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    },
+    {
+      "class_id": "H21",
+      "prior_number": 21,
+      "name_en": "Fixed Open Semantic Lexicon (Currier A & B, 5g KN 3-Way)",
+      "name_ar": "المعجم الدلالي المفتوح الثابت (`Currier A & B`)",
+      "original_cycles": [
+        "23A",
+        "24B"
+      ],
+      "original_status_archived": "PRIOR_REJECTED_UNCALIBRATED",
+      "calibrated_status": "UNVERIFIED_POWER",
+      "hard_banned": false,
+      "requires_e1_power_gate": true,
+      "original_metrics_and_evidence": "في التقسيم الثلاثي الخالي من الحفظ (`5g KN RARE`): فوينيتش $0.82\\times–1.28\\times$ (مقابل `M_SlotFSA_v4` $1.32\\times$ واللاتينية $4.20\\times$) + انضغاط قالبي $30\\times–50\\times$.",
+      "calibration_note": "Downgraded from prior uncalibrated rejection to UNVERIFIED_POWER pending Gate E1 positive-control detection-power verification. Not hard-banned."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+#=IVTFF v101 2.0
+# Realistic v101 IVTFF fixture containing numeric and punctuation glyph codes (0-9, 4, 8, 9, c, o).
+<f1r>      <! $Q=A $P=A $F=a $B=1 $I=H $L=A $H=1>
+<f1r.1,@P0;G>	fa19s.y8a2.a4.a1aiin.1o2.1o4y.c14es.y.8o4.1o2dy
+<f1r.2,+P0;G>	so4y.c8a4.o4.y.8ai4.c1aiin.1a4.a4e.c1a4.dan
+<f70v2>    <! $Q=J $P=B $F=b $B=2 $I=Z $H=4>
+<f70v2.1,@Lz;G>	o1y.o8y.o1a2
+<f75r>     <! $Q=M $P=A $F=a $B=1 $I=B $L=B $H=2>
+<f75r.1,@P0;G>	4o8e9y.1e9y.4o8ain.ce9y.o2.1e9y.4o8am

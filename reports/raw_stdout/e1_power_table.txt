@@ -1,0 +1,39 @@
+============================================================================================================================
+EXPERIMENT E1: MANDATORY POSITIVE-CONTROL CALIBRATION — DETECTION POWER TABLE
+============================================================================================================================
+Seeds: 42..51 (n=10) | Sample-Size Parity: N_match=6000 tokens/corpus | 1-Edit K=500 | 5g KN min_len=5, caliper=0.25 | Perms=1000 | SA steps=2500
+Authentic Plaintext Controls: Pliny NH XX (SHA256=287440bf38604e46..., N_avail=13367) | 14c Italian Recipes (SHA256=5263469c44d12d8b..., N_avail=10778)
+Disjoint Solver Reference LM: Disjoint Celsus V (17682 tok) + Italian 14c tail (4278 tok)
+Voynich Anchor Slice: ZL3b-n Currier B running text (SHA256=bf5b6d4ac1e3a51b..., N_match=6000)
+Runtime: 53.20 s | Multiple-Testing Correction: Benjamini-Hochberg FDR (m=28)
+----------------------------------------------------------------------------------------------------------------------------
+Scheme                       GT       N  a<->eCos  -mJumpPP  U-Ex(b)  1EdGCC   5gKN_OR  5gPwr  SolvHit SlvPwr 5g_Verdict         Solver_Verdict    
+----------------------------------------------------------------------------------------------------------------------------
+S1_monoalphabetic            POS   6000    0.5770     -0.03   +0.010   0.074      5.40   1.00    46.7%   1.00 HIGH_POWER         HIGH_POWER        
+S2_verbose_homophonic        POS   6000    0.4812     +0.00   +0.004   0.011     22.77   1.00     0.1%   0.00 HIGH_POWER         ZERO_POWER        
+S3_naibbe_2025_official      POS   6000    0.0039     -0.09   -0.003   0.747      1.82   0.20     1.3%   0.00 ZERO_POWER         ZERO_POWER        
+S4_cardan_slot_table         NEG   6000    0.0000     +0.20   -0.018   0.561      1.06   0.00     2.6%   0.00 TRUE_NEGATIVE_PASS TRUE_NEGATIVE_PASS
+S5_diplomatic_latin          POS   6000    0.8825     +6.79   +0.021   0.080      5.09   1.00    27.6%   1.00 HIGH_POWER         HIGH_POWER        
+S3_naibbe_2025_official_it14 POS   6000    0.0057     -0.10   +0.033   0.712      2.21   0.70     1.4%   0.00 PARTIAL_POWER      ZERO_POWER        
+REF_voynich_currier_b        REF   6000    0.0094    +13.39   +0.256   0.906      2.36   1.00     1.2%   0.00 ANCHOR_REFERENCE   ANCHOR_REFERENCE  
+----------------------------------------------------------------------------------------------------------------------------
+DETAILED METRICS (MEAN +/- SD ACROSS 10 SEEDS) & BH-FDR q-VALUES:
+  [S1_monoalphabetic] a<->e=0.5770+/-0.2993 (blindMin=0.1805) | -mJump=-0.03+/-0.47pp (p = 0.8122, q=0.8747) | LenDelta=-0.034ch | U-Ex=+0.010+/-0.126b (p = 0.4086, q=0.5448) | 1Ed: GCC=0.074, MeanDeg=0.66, Clust=0.061 | 5gKN: OR=5.40+/-0.33, Z=+15.58 (p = 2.183e-54, q=6.111e-53) | Solver: Hit=46.7+/-0.0%, Z=+308.87 (p = 0.0050, q=0.01266) | OracleTop15CharAcc=100.0%
+  [S2_verbose_homophonic] a<->e=0.4812+/-0.1175 (blindMin=0.1376) | -mJump=+0.00+/-0.00pp (p = 1.0000, q=1) | LenDelta=-0.082ch | U-Ex=+0.004+/-0.046b (p = 0.3681, q=0.5399) | 1Ed: GCC=0.011, MeanDeg=0.21, Clust=0.015 | 5gKN: OR=22.77+/-8.88, Z=+13.84 (p = 7.039e-43, q=6.57e-42) | Solver: Hit=0.1+/-0.2%, Z=+0.36 (p = 1.0000, q=1)
+  [S3_naibbe_2025_official] a<->e=0.0039+/-0.0012 (blindMin=0.0004) | -mJump=-0.09+/-0.59pp (p = 0.6289, q=0.7043) | LenDelta=+0.005ch | U-Ex=-0.003+/-0.085b (p = 0.5519, q=0.6719) | 1Ed: GCC=0.747, MeanDeg=3.27, Clust=0.197 | 5gKN: OR=1.82+/-0.23, Z=+5.28 (p = 1.228e-07, q=5.732e-07) | Solver: Hit=1.3+/-0.6%, Z=+5.43 (p = 0.0149, q=0.02786)
+  [S4_cardan_slot_table] a<->e=0.0000+/-0.0000 (blindMin=0.0000) | -mJump=+0.20+/-0.93pp (p = 0.2582, q=0.4519) | LenDelta=-0.001ch | U-Ex=-0.018+/-0.096b (p = 0.6124, q=0.7043) | 1Ed: GCC=0.561, MeanDeg=6.25, Clust=0.219 | 5gKN: OR=1.06+/-0.16, Z=+0.38 (p = 0.3225, q=0.5017) | Solver: Hit=2.6+/-1.7%, Z=+7.05 (p = 0.0075, q=0.01741)
+  [S5_diplomatic_latin] a<->e=0.8825+/-0.0007 (blindMin=0.2066) | -mJump=+6.79+/-1.48pp (p = 0.0010, q=0.003497) | LenDelta=-0.201ch | U-Ex=+0.021+/-0.124b (p = 0.3856, q=0.5399) | 1Ed: GCC=0.080, MeanDeg=0.71, Clust=0.071 | 5gKN: OR=5.09+/-0.41, Z=+14.94 (p = 2.273e-50, q=3.182e-49) | Solver: Hit=27.6+/-4.5%, Z=+171.49 (p = 0.0050, q=0.01266)
+  [S3_naibbe_2025_official_it14] a<->e=0.0057+/-0.0012 (blindMin=0.0002) | -mJump=-0.10+/-0.95pp (p = 0.5519, q=0.6719) | LenDelta=-0.043ch | U-Ex=+0.033+/-0.080b (p = 0.2752, q=0.4533) | 1Ed: GCC=0.712, MeanDeg=3.22, Clust=0.209 | 5gKN: OR=2.21+/-0.34, Z=+7.26 (p = 7.050e-14, q=4.935e-13) | Solver: Hit=1.4+/-0.9%, Z=+6.86 (p = 0.0149, q=0.02786)
+  [REF_voynich_currier_b] a<->e=0.0094+/-0.0000 (blindMin=0.0008) | -mJump=+13.39+/-0.00pp (p = 0.0010, q=0.003497) | LenDelta=-0.376ch | U-Ex=+0.256+/-0.000b (p = 0.0020, q=0.006216) | 1Ed: GCC=0.906, MeanDeg=5.77, Clust=0.279 | 5gKN: OR=2.36+/-0.18, Z=+5.89 (p = 3.476e-09, q=1.947e-08) | Solver: Hit=1.2+/-1.0%, Z=+5.71 (p = 0.0124, q=0.02679)
+----------------------------------------------------------------------------------------------------------------------------
+NAIBBE SPECIFICATION AUDIT (S3_naibbe_2025_official):
+  implementation_mode: official_greshko_2025
+  reference_citation: Greshko, M. A. (2025). The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext. Cryptologia. doi:10.1080/01611194.2025.2566408
+  tables_csv_sha256: 4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec
+  respacing_p_unigram: 17/36 (0.4722)
+  deck_weights_52: {'alpha': 20, 'beta1': 8, 'beta2': 8, 'beta3': 8, 'gamma1': 4, 'gamma2': 4}
+  unambiguous_bigram_guard: True
+  space_removal_rate: 0.03
+  ambiguity_retries: 265
+  spec_delta_vs_paper: Exact published 414-entry references/naibbe_tables.csv and naibbe.py algorithm; only difference is isolated per-seed random.Random(seed) RNG and fixed N_match line wrapping.
+============================================================================================================================

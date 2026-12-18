@@ -1,0 +1,19 @@
+{
+  "phase": "BOOTSTRAP_AND_GATE_E1_COMPLETE",
+  "generated_utc": "2026-12-18T12:24:04.928701+00:00",
+  "e1_verdict": "CALIBRATED_WITH_EXPLICIT_ZERO_POWER_FLAGS",
+  "next_gate": "E2 (H3 A vs B, v101 cross-check, Bits/Page ceiling)",
+  "pytest_status": "29/29 PASSED",
+  "artifact_sha256": {
+    ".agents/skills/voynich-adversarial-solver/SKILL.md": "6362ddb891e1dbc87bb87c4e3efadcd227c12e6815b9d12b9eabe400da7c69cc",
+    "corpus/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "corpus/v101.txt": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+    "corpus/manifest.json": "8b68464394347695775e9a240efdcd4a62d699e7a76358e62c68ef88aa7a2e91",
+    "data/processed/canonical.json": "5e6f9a6481b251601b8e14fa29b45e152a83b7ab37fbcf82e590fb5f1d17a0ac",
+    "data/processed/canonical_v101.json": "d665056854081c904d054301bc00a1e2b3d2aaf6b9f54332b20271c0983167fd",
+    "registry/hypothesis_registry.json": "b3df1ed248832527421f0cffde814f6a0b5e3ae4f69342f8c8d9ae73e94d49c1",
+    "registry/regularities_baseline.json": "33dce997c29c41952db699ead090ed9a2c72f2482b01eba22db8c820c3a5fec5",
+    "reports/raw_stdout/e1_power_table.txt": "58868f44e39261cbf4fe2ff1980596f95294dcab2e2ae8b61205052f45d7e959",
+    "claims/ledger.csv": "8ac40f9a7764d2728cc29d5db93b8255efeb21666ce967733aab1c30e434c9f9"
+  }
+}

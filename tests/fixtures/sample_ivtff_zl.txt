@@ -1,0 +1,32 @@
+#=IVTFF Eva- 2.0
+# Synthetic but realistic IVTFF 2.0 test fixture covering H1..H5, Currier A/B/None,
+# quires $Q, folio sides r/v, line slots INIT/BODY/FINAL, paragraphs, and @P0/@Lz/@Ln/@Lt/@Cc.
+<f1r>      <! $Q=A $P=A $F=a $B=1 $I=H $L=A $H=1 $X=V>
+<f1r.1,@P0;H>	fachys.ykal.ar.ataiin.shol.shory.cthres.y.kor.sholdy
+<f1r.2,+P0;H>	sory.ckhar.or.y.kair.chtaiin.shar.are.cthar.cthar.dan
+<f1r.3,@P0;H>	syaiir.sheky.or.ykaiin.shod.cthoary.cthes.daraiin.sa[o:a]m
+<f1r.4,@Lt;H>	daiin.shol.cthy
+<f1v>      <! $Q=A $P=B $F=a $B=1 $I=H $L=A $H=1 $X=V>
+<f1v.1,@P0;H>	kydainy.ypchol.dain.otol.dain.cheol.shol.daiin.otam
+<f41r>     <! $Q=F $P=A $F=a $B=1 $I=H $L=A $H=5 $X=V>
+<f41r.1,@P0;H>	pchedy.qokedy.shol.daiin.chol.okedy.qokal.chey.dar.am
+<f41r.2,+P0;H>	dchey.qokeey.chedy.okeey.cthol.chor.daiin.cthy.sam
+<f58r>     <! $Q=H $P=A $F=a $B=1 $I=H $L=A $H=3 $X=V>
+<f58r.1,@P0;H>	polchey.qokain.shol.daiin.cthol.chor.okal.shey.otam
+<f58r.2,+P0;H>	tchol.daiin.chor.shol.cthy.qokol.dain.chey.dam
+<f67r1>    <! $Q=I $P=A $F=a $B=1 $I=A $H=4 $X=V>
+<f67r1.1,@Cc;H>	otaiin.okal.ar.al.otedy.okey.qokal.chedy.otam
+<f67r1.2,@Lz;H>	otal.okody
+<f67r1.3,@Lz;H>	okeoly
+<f70v2>    <! $Q=J $P=B $F=b $B=2 $I=Z $H=4 $X=V>
+<f70v2.1,@Cc;H>	otaiin.okar.chey.okal.otey.shedy.qokar.otam
+<f70v2.2,@Lz;H>	oty.oky.otal
+<f70v2.3,@Lz;H>	okeodaly.chal.otar
+<f75r>     <! $Q=M $P=A $F=a $B=1 $I=B $L=B $H=2 $X=V>
+<f75r.1,@P0;H>	pchedar.qokedy.shedy.qokain.chedy.ol.shedy.qokeedy.qokam
+<f75r.2,+P0;H>	dshedy.qokeey.qokedy.shedy.ol.chedy.qokar.otam
+<f75r.3,@Ln;H>	okedy.shedy
+<f103r>    <! $Q=T $P=A $F=a $B=1 $I=S $L=B $H=3 $X=V>
+<f103r.1,@P0;H>	pchedy.qokeedy.shedy.qokain.chedy.qokedy.ol.chedy.qokam
+<f103r.2,+P0;H>	tshedy.qokedy.shedy.qokar.chedy.qokain.ol.shey.am
+<f103r.3,@P0;H>	kchedy.qokeey.shedy.ol.chedy.qokedy.qokal.dar.dam
