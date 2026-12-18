@@ -12,9 +12,10 @@ build/
 data/raw/*.pdf
 data/raw/iiif_scans/
 
-# Large regenerable intermediate E3 PNG renders (78 MB total; blind-coding JSONs remain tracked)
+# Large regenerable intermediate E3/E4 PNG renders (blind-coding JSONs remain tracked)
 data/processed/e3_blind_visual/*.png
 data/processed/e3_cv_qa/*.png
+data/processed/e4_cv_qa/*.png
 
 # Local untracked forensic audit reports
 VOYNICH_BOOTSTRAP_E1_REPORT.md

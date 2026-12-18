@@ -1,0 +1,43 @@
+========================================================================================
+EXPERIMENT E4 — AGENT A (THE BREAKER) UNIFIED SUMMARY & BH-FDR FAMILY
+Generated UTC: 2026-12-18T17:52:54.712258+00:00
+Unified BH-FDR Family: m = 553 | Rejected (q <= 0.05): 113/553
+By Track: {'E4.1': {'m': 214, 'rejected': 30}, 'E4.2': {'m': 195, 'rejected': 32}, 'E4.4': {'m': 144, 'rejected': 51}}
+========================================================================================
+  E4.1 Fair 1v1 ed_ratio (ZL/v101): Leaf=+0.7104/+0.7195 | Conj=+0.6711/+0.6799
+  E4.1 Zodiac ZL_Lz strict 5v6    : p = 0.0022 | q_BH = 0.0130
+  E4.1 f72r1 within-page ot/ok    : Fisher p = 1.0000 | nymph ot_rate p = 0.2507
+  E4.2 Latin p4 wICC / lfICC      : 0.9537 / 0.8311 | gate=False
+  E4.2 Voynich exp (67p/44lf) : wICC=0.9218 | lfICC=0.5871 | targets={'d2e_aligned_e1_n': 20, 'd2e_aligned_e2_n': 5, 'd2e_target_ge_40': False, 'final_m_zl_n': 41, 'final_p_v101_n': 41, 'final_m_target_ge_40': True}
+  E4.2 Retrospective E3 m=147     : 30 -> 32 rejected | flips=0
+  E4.3 Qualified Modes            : ['B1', 'B2a'] | Blocked: ['ModeA_mdl', 'ModeA_slot_fsa', 'B2b', 'B3']
+  E4.4 Voynich Targets Evaluated  : 48 | Promoted (Guard C unified): 0 | Flagged 2-metric: 0
+
+  [Figures Generated (300 DPI)]:
+    e4_1: reports/figures/e4/e4_1_fair_bifolio_and_zodiac.png (572,343 bytes)
+    e4_2: reports/figures/e4/e4_2_latin_ctrl_and_unified_cv.png (516,370 bytes)
+    e4_3: reports/figures/e4/e4_3_solver_v3_calibration.png (316,285 bytes)
+    e4_4: reports/figures/e4/e4_4_voynich_decryption_audit.png (181,677 bytes)
+
+  [Selected Key Unified BH-FDR q-values]:
+    E4_1_LOPO_ZL_ed_ratio_LEAF_VS_CONJ                      : p=0.5674 | q=0.8569 | rej=False
+    E4_1_LOPO_ZL_ed_ratio_CONJ_VS_QUIRE                     : p=0.000999 | q=0.007466 | rej=True
+    E4_1_ALTBIND_ZL_ed_ratio_NOCF_CONJ_VS_ADJNC             : p=0.000999 | q=0.007466 | rej=True
+    E4_1_ALTBIND_ZL_fsa_ve_to_dy_pct_WITHIN_QH_REPAIR       : p=0.001998 | q=0.01228 | rej=True
+    E4_1_ZOD_ZL_Lz_ot_over_otok_STRICT5V6                   : p=0.002165 | q=0.01301 | rej=True
+    E4_1_ZOD_ZL_Lz_ot_over_otok_SIGN10                      : p=0.0119 | q=0.05486 | rej=False
+    E4_2_VEXP_REG02B_Currier_B_Aligned                      : p=0.000999 | q=0.007466 | rej=True
+    E4_2_VEXP_REG02B_H3_B_Aligned                           : p=0.000999 | q=0.007466 | rej=True
+    E4_2_VEXP_REG02B_Currier_A_Aligned                      : p=0.4585 | q=0.7795 | rej=False
+    E4_2_VEXP_REG02B_H3_A_f58_E2                            : p=0.006993 | q=0.03906 | rej=True
+    E4_2_VEXP_REG02B_H3_B_E2                                : p=0.000999 | q=0.007466 | rej=True
+    E4_2_VEXP_M2_DISP_VS_CONS                               : p=3.298e-155 | q=1.824e-152 | rej=True
+    E4_2_VEXP_M3_D2E_extractor_1_all                        : p=0.1718 | q=0.4399 | rej=False
+    E4_2_VEXP_FINM_VS_FNM_tail_vert_extent                  : p=0.1049 | q=0.2958 | rej=False
+    E4_2_VEXP_FINM_VS_BNM_tok_width_norm                    : p=0.03297 | q=0.1199 | rej=False
+    E4_2_VEXP_OLS_tok_ink_density_raw_glyph_resid_HAND      : p=0.000999 | q=0.007466 | rej=True
+    E4_2_VEXP_OLS_tok_ink_density_double_resid_photo2_HAND  : p=0.03996 | q=0.1339 | rej=False
+    E4_2_VEXP_OLS_tok_ink_density_double_resid_photo4_HAND  : p=0.2727 | q=0.6057 | rej=False
+    E4_2_VEXP_LOPLO_hand_raw_glyph_resid                    : p=0.000999 | q=0.007466 | rej=True
+    E4_2_VEXP_LOPLO_hand_double_resid_photo2                : p=0.008991 | q=0.04479 | rej=True
+    E4_2_VEXP_LOPLO_hand_double_resid_photo4                : p=0.4725 | q=0.7942 | rej=False

@@ -23,7 +23,11 @@ import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
 from scipy.signal import find_peaks
-from scipy.stats import f as f_dist
+from scipy.stats import f as f_dist, linregress
+
+# Unified high-resolution minimum word-box filter (min_w_px, min_h_px, min_ink_area_px)
+UNIFIED_HIGHRES_BOX_FILTER: tuple[int, int, int] = (10, 9, 45)
+LEGACY_LOWRES_BOX_FILTER: tuple[int, int, int] = (5, 5, 14)
 
 
 @dataclass(frozen=True)
@@ -327,6 +331,7 @@ def extract_words_projection_valley(
     gap_scale: float = 0.24,
     min_words_per_line: int = 3,
     deskew: bool = True,
+    min_box: tuple[int, int, int] | None = None,
 ) -> dict[str, Any]:
     """Extractor 1: Sauvola local adaptive thresholding + projection-variance deskew +
     autocorrelation single-line band detection + vertical column-valley word splitting.
@@ -356,12 +361,32 @@ def extract_words_projection_valley(
     raw_ink = (gray < np.minimum(sauvola_thr, mean - min_delta)) & (~is_paint) & interior
     ink = _filter_drawing_and_specks(raw_ink, img_h=h, img_w=w)
 
+    # Strictly blind page-level photometric stats (aligned with raw gray prior to deskew)
+    bg_mask = interior & (~is_paint) & (~ink)
+    bg_vals = gray[bg_mask]
+    ink_vals = gray[ink]
+    page_bg_brightness = float(np.median(bg_vals)) if bg_vals.size > 0 else float("nan")
+    page_bg_sd = float(np.std(bg_vals)) if bg_vals.size > 1 else float("nan")
+    page_ink_gray_med = float(np.median(ink_vals)) if ink_vals.size > 0 else float("nan")
+    page_ink_darkness = (
+        float(page_bg_brightness - page_ink_gray_med)
+        if (math.isfinite(page_bg_brightness) and math.isfinite(page_ink_gray_med))
+        else float("nan")
+    )
+
     angle_deg = _estimate_deskew_angle(ink) if deskew else 0.0
     if abs(angle_deg) >= 0.2:
         ink = ndimage.rotate(ink.astype(np.float32), angle=angle_deg, reshape=False, order=1, mode="constant", cval=0.0) > 0.35
 
     bands, pitch = _detect_single_line_bands(ink)
     gap_thr = max(5, int(round(pitch * gap_scale)))
+
+    if min_box is not None:
+        min_bw, min_bh, min_ba = int(min_box[0]), int(min_box[1]), int(min_box[2])
+    elif w >= 800:
+        min_bw, min_bh, min_ba = UNIFIED_HIGHRES_BOX_FILTER
+    else:
+        min_bw, min_bh, min_ba = LEGACY_LOWRES_BOX_FILTER
 
     lines_out: list[LineSeg] = []
     for y0, y1 in bands:
@@ -388,9 +413,6 @@ def extract_words_projection_valley(
         raw_runs.append((r_start, prev_x + 1))
 
         words: list[WordBox] = []
-        min_bw = 10 if w >= 800 else 5
-        min_bh = 9 if w >= 800 else 5
-        min_ba = 45 if w >= 800 else 14
         for rx0, rx1 in raw_runs:
             tight = _tight_ink_bbox(band_ink, y0, rx0, rx1)
             if tight is None:
@@ -421,6 +443,12 @@ def extract_words_projection_valley(
 
     return {
         "extractor": "E1_Sauvola_ProjectionValley",
+        "box_filter_used": (min_bw, min_bh, min_ba),
+        "sauvola_min_delta": float(min_delta),
+        "page_bg_brightness": page_bg_brightness,
+        "page_bg_sd": page_bg_sd,
+        "page_ink_gray_med": page_ink_gray_med,
+        "page_ink_darkness": page_ink_darkness,
         "deskew_deg": angle_deg,
         "line_pitch_px": round(pitch, 2),
         "gap_threshold_px": gap_thr,
@@ -438,6 +466,7 @@ def extract_words_morph_cc(
     gap_scale: float = 0.24,
     min_words_per_line: int = 3,
     deskew: bool = True,
+    min_box: tuple[int, int, int] | None = None,
 ) -> dict[str, Any]:
     """Extractor 2: Difference-of-Gaussians background normalization + binary_opening +
     horizontal morphological closing + connected-component gap clustering.
@@ -519,6 +548,12 @@ def extract_words_morph_cc(
     close_w = max(5, int(round(pitch * gap_scale)))
     h_struct = np.ones((3, max(3, close_w)), dtype=bool)
 
+    if min_box is not None:
+        e2_min_bw, e2_min_bh, e2_min_ba = int(min_box[0]), int(min_box[1]), int(min_box[2])
+    else:
+        # Preserve legacy E3 default when caller does not specify min_box
+        e2_min_bw, e2_min_bh, e2_min_ba = LEGACY_LOWRES_BOX_FILTER
+
     lines_out: list[LineSeg] = []
     for y0, y1 in bands:
         band_ink = ink[y0:y1, :]
@@ -555,7 +590,7 @@ def extract_words_morph_cc(
             if tight is None:
                 continue
             tx0, ty0, tx1, ty1, area = tight
-            if (tx1 - tx0) < 5 or (ty1 - ty0) < 5 or area < 14:
+            if (tx1 - tx0) < e2_min_bw or (ty1 - ty0) < e2_min_bh or area < e2_min_ba:
                 continue
             words.append(
                 WordBox(
@@ -579,6 +614,7 @@ def extract_words_morph_cc(
 
     return {
         "extractor": "E2_DoG_MorphClosing_CC",
+        "box_filter_used": (e2_min_bw, e2_min_bh, e2_min_ba),
         "deskew_deg": angle_deg,
         "line_pitch_px": round(pitch, 2),
         "gap_threshold_px": close_w,
@@ -740,6 +776,38 @@ def compute_icc_2_1(x: Sequence[float], y: Sequence[float], alpha: float = 0.05)
         "mean_diff_e1_minus_e2": float(np.mean(diffs)),
         "sd_diff": float(np.std(diffs, ddof=1)),
         "mae_px": float(np.mean(np.abs(diffs))),
+    }
+
+
+def compute_bland_altman(x: Sequence[float], y: Sequence[float]) -> dict[str, float]:
+    """Compute Bland-Altman bias, 95% Limits of Agreement, and proportional-bias regression."""
+    xa = np.asarray(x, dtype=np.float64)
+    ya = np.asarray(y, dtype=np.float64)
+    if xa.shape != ya.shape or xa.ndim != 1 or xa.size < 2:
+        raise ValueError(f"Bland-Altman requires >= 2 paired values, got {xa.shape}, {ya.shape}")
+    diffs = xa - ya
+    means = 0.5 * (xa + ya)
+    bias = float(np.mean(diffs))
+    sd_diff = float(np.std(diffs, ddof=1))
+    loa_lo = float(bias - 1.96 * sd_diff)
+    loa_hi = float(bias + 1.96 * sd_diff)
+    if xa.size >= 3 and np.std(means) > 1e-12 and np.std(diffs) > 1e-12:
+        lr = linregress(means, diffs)
+        prop_slope = float(lr.slope)
+        prop_r = float(lr.rvalue)
+        prop_p = float(lr.pvalue)
+    else:
+        prop_slope, prop_r, prop_p = 0.0, 0.0, 1.0
+    return {
+        "n_pairs": int(xa.size),
+        "bias_e1_minus_e2": bias,
+        "sd_diff": sd_diff,
+        "loa_lo": loa_lo,
+        "loa_hi": loa_hi,
+        "loa_width": float(loa_hi - loa_lo),
+        "prop_bias_slope": prop_slope,
+        "prop_bias_r": prop_r,
+        "prop_bias_p": prop_p,
     }
 
 

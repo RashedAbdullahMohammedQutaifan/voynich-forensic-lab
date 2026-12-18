@@ -1,0 +1,13 @@
+folio,physical_leaf_id,quire,source_url,sign,half_sign_group,is_half_sign,month_label,tubs,tubs_detail_note,ring_count,extra_top_nymphs,nymph_count_published,crown,label_count_published,cc_count_published,rz_page,rz_folio,rz_bifolio,e3_blind_nymph_state,e3_discrepancy_flag
+f70v2,leaf_f70,q10,https://www.voynich.nu/q10/index.html#f70v2,Pisces,Pisces,no,March,yes,All circular arrangements of nymphs are in tubs.,2,0,29,no,30,3,Ce-,Ce-,Ce-,clothed_barreled,MATCH
+f70v1,leaf_f70,q10,https://www.voynich.nu/q10/index.html#f70v1,Aries,Aries,yes,April,yes,All circular arrangements of nymphs are in tubs.,2,0,15,no,15,2,Ae-,Ce-,Ce-,clothed_barreled,MATCH
+f71r,leaf_f71,q11,https://www.voynich.nu/q11/index.html#f71r,Aries,Aries,yes,April,yes,All circular arrangements of nymphs are in tubs.,2,0,15,no,15,3,Ae-,Ae-,Ce-,clothed_barreled,MATCH
+f71v,leaf_f71,q11,https://www.voynich.nu/q11/index.html#f71v,Taurus,Taurus,yes,May,yes,All circular arrangements of nymphs are in tubs.,2,0,15,no,15,3,Ae-,Ae-,Ce-,clothed_barreled,MATCH
+f72r1,leaf_f72,q11,https://www.voynich.nu/q11/index.html#f72r1,Taurus,Taurus,yes,May,mixed,Inner ring nymphs in tubs (5); outer ring tubs disappeared (10).,2,0,15,no,15,3,Ce-,Ce-,Ce-,nude_tub,E3_COLLAPSED_MIXED_TO_TUB
+f72r2,leaf_f72,q11,https://www.voynich.nu/q11/index.html#f72r2,Gemini,Gemini,no,June,no,Standing human figures (nymphs) without tubs.,2,5,30,no,29,3,A,Ce-,Ce-,nude_free,MATCH
+f72r3,leaf_f72,q11,https://www.voynich.nu/q11/index.html#f72r3,Cancer,Cancer,no,July,yes,All circular arrangements of nymphs are in tubs.,3,0,30,yes,30,4,Ce-,Ce-,Ce-,nude_free,E3_MISMATCH_E3=nude_free_VS_ZAND=yes
+f72v3,leaf_f72,q11,https://www.voynich.nu/q11/index.html#f72v3,Leo,Leo,no,August,no,Standing human figures (nymphs) without tubs.,2,0,30,yes,30,3,Ce-,Ce-,Ce-,nude_free,MATCH
+f72v2,leaf_f72,q11,https://www.voynich.nu/q11/index.html#f72v2,Virgo,Virgo,no,September,no,Standing human figures (nymphs) without tubs.,2,0,30,no,30,3,Ce-,Ce-,Ce-,nude_free,MATCH
+f72v1,leaf_f72,q11,https://www.voynich.nu/q11/index.html#f72v1,Libra,Libra,no,October,no,Standing human figures (nymphs) without tubs.,2,0,30,yes,30,3,C-,Ce-,Ce-,nude_free,MATCH
+f73r,leaf_f73,q12,https://www.voynich.nu/q12/index.html#f73r,Scorpius,Scorpius,no,November,no,Standing human figures (nymphs) without tubs.,2,4,30,no,30,3,C-,Bs,Bs,nude_free,MATCH
+f73v,leaf_f73,q12,https://www.voynich.nu/q12/index.html#f73v,Sagittarius,Sagittarius,no,December,no,Circular rings have no tubs; 2 of 4 extra top nymphs stand in front of a barrel or tree trunk (?).,2,4,30,no,30,3,B,Bs,Bs,nude_free,MATCH

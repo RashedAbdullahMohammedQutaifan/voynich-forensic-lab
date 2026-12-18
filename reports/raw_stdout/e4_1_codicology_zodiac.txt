@@ -1,0 +1,54 @@
+====================================================================================================
+EXPERIMENT E4 — TRACK E4.1: FAIR 1v1 BIFOLIO LOPO, ORTHOGONAL H1/H4 RZ & ZANDBERGEN ZODIAC
+Seeds (1v1 LOPO) = 42..91 (50) | N_perms = 1000
+====================================================================================================
+
+--- 1. FAIR 1-PAGE-VS-1-PAGE LOPO (ZL3b-n) ---
+  Feature                  | N_pg | Leaf_1pg R2 | Conj_1pg R2 | E3_2pg R2 | Quire_1pg | Bif/Lf/Pg ICC  | Leaf vs Conj p (bif)
+  --------------------------------------------------------------------------------------------------------------------
+  ed_ratio                 |  160 |     +0.7104 |     +0.6711 |   +0.7435 |   -0.2244 | 0.81/0.01/0.18 | p = 0.567433 (k=567/1000)
+  fsa_ve_to_dy_pct         |  187 |     +0.6084 |     +0.6472 |   +0.7455 |   +0.1584 | 0.78/0.00/0.22 | p = 0.65035 (k=650/1000)
+  eo_rate                  |  187 |     +0.4824 |     +0.3987 |   +0.5248 |   -0.0296 | 0.70/0.02/0.28 | p = 0.636364 (k=636/1000)
+  q_init_rate              |  187 |     +0.2588 |     +0.1238 |   +0.3078 |   -0.0563 | 0.63/0.06/0.31 | p = 0.355644 (k=355/1000)
+  orth_chsh_prefix         |  187 |     +0.0187 |     -0.0968 |   +0.1231 |   -1.0301 | 0.38/0.14/0.48 | p = 0.287712 (k=287/1000)
+  orth_in_suffix           |  187 |     -0.4777 |     -0.3467 |   +0.0497 |   -0.9503 | 0.36/0.00/0.64 | p = 0.426573 (k=426/1000)
+  orth_mean_len            |  187 |     -0.8227 |     -1.0655 |   -0.5946 |   -0.8333 | 0.00/0.14/0.86 | p = 0.196803 (k=196/1000)
+  orth_voa_to_bridge_pct   |  187 |     -0.5836 |     -0.5201 |   -0.1281 |   -0.5802 | 0.35/0.00/0.65 | p = 0.975025 (k=975/1000)
+
+--- 2. FAIR 1-PAGE-VS-1-PAGE LOPO (v101 NATIVE ATOMIC GLYPHS) ---
+  Feature                  | N_pg | Leaf_1pg R2 | Conj_1pg R2 | E3_2pg R2 | Quire_1pg | Bif/Lf/Pg ICC  | Conj vs Quire p
+  --------------------------------------------------------------------------------------------------------------------
+  ed_ratio_v101            |  162 |     +0.7195 |     +0.6799 |   +0.7500 |   -0.1811 | 0.81/0.02/0.17 | p < 1/1001 (0.000999001)
+  co_rate_v101             |  187 |     +0.4946 |     +0.3885 |   +0.5113 |   -0.0609 | 0.70/0.03/0.28 | p = 0.002997 (k=2/1000)
+  g4_init_rate_v101        |  187 |     +0.2067 |     +0.0767 |   +0.2723 |   -0.1106 | 0.61/0.06/0.33 | p = 0.113886 (k=113/1000)
+  c_over_ac_v101           |  187 |     +0.3637 |     +0.3363 |   +0.4982 |   -0.3289 | 0.62/0.04/0.33 | p < 1/1001 (0.000999001)
+  orth_12_prefix_v101      |  187 |     +0.0254 |     +0.0008 |   +0.2303 |   -1.0318 | 0.42/0.09/0.49 | p < 1/1001 (0.000999001)
+  orth_mn_suffix_v101      |  187 |     -0.3575 |     -0.2672 |   +0.0867 |   -1.0021 | 0.38/0.00/0.62 | p < 1/1001 (0.000999001)
+  orth_mean_len_v101       |  187 |     -0.9489 |     -0.8369 |   -0.3645 |   -0.6851 | 0.25/0.00/0.75 | p = 0.833167 (k=833/1000)
+
+--- 3. ALTERNATE BINDING, CENTERFOLD EXCLUSION & SINGULION PERTURBATION ---
+  [ZL_ed_ratio] NoCF(13 excl): Conj=+0.6129 vs AdjNC=-0.4701 (p < 1/1001 (0.000999001)) | AdjPairBind R2=-0.2437 | WithinQ repair obs=+0.6106 vs null=+0.0053 (p < 1/1001 (0.000999001)) | WithinQH p = 0.589411 (k=589/1000) | Decay 0/25/50/100%: +0.611/+0.493/+0.262/-0.030
+  [ZL_fsa_ve_to_dy_pct] NoCF(14 excl): Conj=+0.6930 vs AdjNC=+0.1864 (p = 0.002997 (k=2/1000)) | AdjPairBind R2=+0.0873 | WithinQ repair obs=+0.5812 vs null=+0.1705 (p < 1/1001 (0.000999001)) | WithinQH p = 0.001998 (k=1/1000) | Decay 0/25/50/100%: +0.581/+0.516/+0.396/+0.191
+  [ZL_orth_chsh_prefix] NoCF(14 excl): Conj=-0.0214 vs AdjNC=-0.9149 (p = 0.00799201 (k=7/1000)) | AdjPairBind R2=-1.0679 | WithinQ repair obs=-0.2379 vs null=-0.9686 (p < 1/1001 (0.000999001)) | WithinQH p < 1/1001 (0.000999001) | Decay 0/25/50/100%: -0.238/-0.397/-0.485/-0.911
+  [v101_ed_ratio_v101] NoCF(13 excl): Conj=+0.6313 vs AdjNC=-0.4061 (p < 1/1001 (0.000999001)) | AdjPairBind R2=-0.2232 | WithinQ repair obs=+0.6208 vs null=+0.0092 (p < 1/1001 (0.000999001)) | WithinQH p = 0.558442 (k=558/1000) | Decay 0/25/50/100%: +0.621/+0.502/+0.272/-0.024
+
+--- 4. STRICT ORTHOGONAL FEATURES (EXCLUDING ed, eo, q-, ol, al) IN H1 & H4 (RUNNING) ---
+  H1 orth_chsh_prefix         (n=52L): KW H=3.281 (p = 0.198801 (k=198/1000)) | Ae-A=-0.0237 (p = 0.497502 (k=497/1000)) | means={'A': 0.2908, 'A-': 0.3752, 'Ae': 0.2671}
+  H1 orth_in_suffix           (n=52L): KW H=1.536 (p = 0.497502 (k=497/1000)) | Ae-A=-0.0184 (p = 0.508492 (k=508/1000)) | means={'A': 0.2173, 'A-': 0.1644, 'Ae': 0.199}
+  H1 orth_mean_len            (n=52L): KW H=0.332 (p = 0.835165 (k=835/1000)) | Ae-A=+0.0475 (p = 0.646354 (k=646/1000)) | means={'A': 4.4534, 'A-': 4.5221, 'Ae': 4.5009}
+  H1 orth_voa_to_bridge_pct   (n=52L): KW H=0.868 (p = 0.642358 (k=642/1000)) | Ae-A=+0.5050 (p = 0.440559 (k=440/1000)) | means={'A': 6.1526, 'A-': 5.9384, 'Ae': 6.6575}
+  H4 orth_chsh_prefix         (exact4 n=18p): H=1.649 (p = 0.676324 (k=676/1000)) | coll4 n=25p H=1.533 (p = 0.727273 (k=727/1000)) | within-leaf perm p = 0.704296 (k=704/1000) | FE dR2=+0.0163 (p = 0.8898)
+  H4 orth_in_suffix           (exact4 n=18p): H=0.671 (p = 0.902098 (k=902/1000)) | coll4 n=25p H=0.480 (p = 0.948052 (k=948/1000)) | within-leaf perm p = 0.957043 (k=957/1000) | FE dR2=+0.1908 (p = 0.1522)
+  H4 orth_mean_len            (exact4 n=18p): H=0.545 (p = 0.923077 (k=923/1000)) | coll4 n=25p H=2.226 (p = 0.55045 (k=550/1000)) | within-leaf perm p = 0.406593 (k=406/1000) | FE dR2=+0.0560 (p = 0.6423)
+  H4 orth_voa_to_bridge_pct   (exact4 n=18p): H=1.447 (p = 0.72028 (k=720/1000)) | coll4 n=25p H=2.437 (p = 0.515485 (k=515/1000)) | within-leaf perm p = 0.556444 (k=556/1000) | FE dR2=+0.0444 (p = 0.8201)
+
+--- 5. DECISIVE WITHIN-PAGE f72r1 TEST (INNER RING TUBS [5] VS OUTER RING NO TUBS [10]) ---
+  ZL3b: Inner(n=6 toks) ot/(ot+ok)=0.750 (3/4), a/(a+e)=0.750 | Outer(n=17 toks) ot/(ot+ok)=0.800 (4/5), a/(a+e)=0.952 | Fisher ot/ok p = 1.0000 | Fisher ot/non p = 0.3185 | NymphPerm ot_rate p = 0.2507 (exact 753/3003 nymph combos)
+  v101: Inner(n=6 toks) ot/(ot+ok)=0.750 (3/4), a/(a+e)=0.857 | Outer(n=17 toks) ot/(ot+ok)=0.800 (4/5), a/(a+e)=0.900 | Fisher ot/ok p = 1.0000 | Fisher ot/non p = 0.3185 | NymphPerm ot_rate p = 0.2507 (exact 753/3003 nymph combos)
+
+--- 6. PUBLISHED ZANDBERGEN ZODIAC RE-EVALUATION (f72r1=mixed, f72r3=yes, f72r2 rz=A) ---
+  Discrepancies vs E3 blind CSV: {'f72r1': 'E3_COLLAPSED_MIXED_TO_TUB', 'f72r3': 'E3_MISMATCH_E3=nude_free_VS_ZAND=yes'}
+  ZL_Lz         ot/(ot+ok): Yes(5)=0.699 vs No(6)=0.340 (p = 0.0022 (exact 1/462)) | WholeSign10 Yes=0.648/No=0.340 (p = 0.0119 (exact 1/84)) | Excl_f72r2_A p = 0.0079 (exact 2/252) | ring13 p = 0.0111 (exact 19/1716) | 4-Leaf p = 0.3333 (exact 2/6)
+  ZL_Cc_ctrl    ot/(ot+ok): Yes(5)=0.672 vs No(6)=0.696 (p = 0.7792 (exact 360/462)) | WholeSign10 Yes=0.701/No=0.696 (p = 0.9048 (exact 76/84)) | Excl_f72r2_A p = 0.6587 (exact 166/252) | 4-Leaf p = 1.0000 (exact 6/6)
+  v101_Lz       ot/(ot+ok): Yes(5)=0.691 vs No(6)=0.365 (p = 0.0108 (exact 5/462)) | WholeSign10 Yes=0.637/No=0.365 (p = 0.0476 (exact 4/84)) | Excl_f72r2_A p = 0.0238 (exact 6/252) | ring13 p = 0.0198 (exact 34/1716) | 4-Leaf p = 0.3333 (exact 2/6)
+  v101_Cc_ctrl  ot/(ot+ok): Yes(5)=0.662 vs No(6)=0.690 (p = 0.7294 (exact 337/462)) | WholeSign10 Yes=0.702/No=0.690 (p = 0.8690 (exact 73/84)) | Excl_f72r2_A p = 0.6111 (exact 154/252) | 4-Leaf p = 1.0000 (exact 6/6)

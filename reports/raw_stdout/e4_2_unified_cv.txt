@@ -1,0 +1,95 @@
+==================================================================================================
+EXPERIMENT E4 — TRACK E4.2: UNIFIED PHYSICAL CV, LATIN POSITIVE-CONTROL GATE & EXPOSURE OLS
+Unified Box Filter: (10, 9, 45) (E1 & E2) | N_perms=1000 | N_boot=2000 (leaf cluster)
+Latin gap_scale primary=0.18 (sens=0.24) | Voynich scans: 19 E3 + 48 E4 = 67 total
+==================================================================================================
+
+--- 0. PDF OCR-ZONE GUARD (pages 3,5,41,100 x get_text/get_textpage/search_for): ALL_BLOCKED=True ---
+    Unified Box Filter Verified: {'expected': [10, 9, 45], 'all_latin_e1_match': True, 'all_latin_e2_match': True, 'all_voynich_e1_match': True, 'all_voynich_e2_match': True}
+
+--- 1. 14TH-15TH C. LATIN POSITIVE-CONTROL GATE (gs=0.18, box=(10, 9, 45)) ---
+  csg756_primary_2          | wICC=0.9567 (n=504)     (bias=+1.6 LOA=[-54.4,+57.6]) | lfICC=DEGEN(n=2)     (bias=+1.8 LOA=[-62.1,+65.7])
+     E1:  62L (2lf) d=+21.15px [-10.81,+53.12] (p = 0.934066 (k=934/1000)) | E2:  62L d=+19.34px [+10.43,+28.26] (p = 0.923077 (k=923/1000))
+  csg756_primary_4          | wICC=0.9537 (n=842)     (bias=+2.2 LOA=[-64.4,+68.8]) | lfICC=0.8311 (n=4)   (bias=+10.4 LOA=[-36.0,+56.9])
+     E1: 113L (4lf) d= -1.29px [-34.82,+37.14] (p = 0.495504 (k=495/1000)) | E2: 113L d=-10.61px [-48.75,+19.34] (p = 0.17982 (k=179/1000))
+  csg756_all_5              | wICC=0.9518 (n=1005)    (bias=+3.4 LOA=[-66.5,+73.4]) | lfICC=0.8285 (n=5)   (bias=+11.5 LOA=[-29.0,+52.0])
+     E1: 137L (5lf) d= -6.25px [-32.75,+28.09] (p = 0.266733 (k=266/1000)) | E2: 137L d=-16.72px [-46.73,+13.35] (p = 0.02997 (k=29/1000))
+  csg758_companion_2        | wICC=0.9220 (n=199)     (bias=+17.6 LOA=[-54.4,+89.6]) | lfICC=DEGEN(n=2)     (bias=+7.7 LOA=[-40.3,+55.8])
+     E1:  59L (2lf) d= +2.46px [-11.48,+17.89] (p = 0.592408 (k=592/1000)) | E2:  49L d= -5.79px [ -7.21, -1.87] (p = 0.330669 (k=330/1000))
+  latin_14_15c_pooled_7     | wICC=0.9479 (n=1204)    (bias=+5.8 LOA=[-65.3,+76.8]) | lfICC=0.7822 (n=7)   (bias=+10.4 LOA=[-28.2,+49.1])
+     E1: 196L (7lf) d= -3.63px [-25.53,+20.63] (p = 0.321678 (k=321/1000)) | E2: 186L d=-13.84px [-35.27, +8.00] (p = 0.034965 (k=34/1000))
+  csg751_legacy_e3_unified  | wICC=0.9112 (n=100)     (bias=+41.5 LOA=[-82.1,+165.2]) | lfICC=DEGEN(n=2)     (bias=-45.7 LOA=[-94.9,+3.6])
+     E1:  20L (2lf) d=-52.29px [-76.75,-35.98] (p = 0.0869131 (k=86/1000)) | E2:  47L d= -6.65px [-48.87,+27.44] (p = 0.341658 (k=341/1000))
+  Per-page Latin deltas (gs=0.18):
+     csg756_p044   (csg756_L022, primary_2        ): pitch= 67.0 | E1=31L (291w) d= +53.1px | E2=31L (275w) d= +28.3px
+     csg756_p061   (csg756_L031, primary_4        ): pitch= 69.0 | E1=27L (218w) d= -44.0px | E2=28L (237w) d= -50.3px
+     csg756_p079   (csg756_L040, primary_2        ): pitch= 65.0 | E1=31L (278w) d= -10.8px | E2=31L (301w) d= +10.4px
+     csg756_p181   (csg756_L091, extra_iatro      ): pitch= 64.0 | E1=24L (193w) d= -29.6px | E2=24L (219w) d= -45.5px
+     csg756_p183   (csg756_L092, primary_4        ): pitch= 66.0 | E1=24L (187w) d= -11.2px | E2=23L (192w) d= -43.0px
+     csg758_p005   (csg758_L003, companion_medical): pitch= 51.0 | E1=31L (383w) d= -11.5px | E2=13L (161w) d=  -1.9px
+     csg758_p009   (csg758_L005, companion_medical): pitch= 50.0 | E1=28L (233w) d= +17.9px | E2=36L (319w) d=  -7.2px
+  LATIN GATE (wICC>=0.80 & lfICC>=0.80 & E1,E2 p<0.05): primary_4=False | pooled_7=False
+
+--- 2. LEGACY E2 (5,5,14) VS UNIFIED E2 (10,9,45) ABLATION (19-SCAN E3 COHORT) ---
+  Currier_B_E2  : legacy=-19.54px (p < 1/1001 (0.000999001)) -> unified=-14.53px (p < 1/1001 (0.000999001)) | shift= +5.02px
+  Currier_A_E2  : legacy=-16.08px (p < 1/1001 (0.000999001)) -> unified=-14.43px (p < 1/1001 (0.000999001)) | shift= +1.64px
+  H3_A_f58_E2   : legacy=-18.30px (p = 0.001998 (k=1/1000)) -> unified=-15.51px (p = 0.010989 (k=10/1000)) | shift= +2.78px
+  H3_B_E2       : legacy=-18.34px (p < 1/1001 (0.000999001)) -> unified=-18.00px (p < 1/1001 (0.000999001)) | shift= +0.34px
+
+--- 3A. VOYNICH 19-SCAN E3 COHORT (UNIFIED 10x9x45) (19 pages, 17 leaves) ---
+  Width ICC(2,1)=0.9200 (n=3976) | Gap ICC(2,1)=0.9305 (n=2694) | Per-Leaf FINAL-BODY ICC(2,1)=0.4866 (n=17, bias=+3.97, LOA=[-18.8,+26.7])
+  Slice                |   L (lf) | Body->Fin px  | Delta px [95% leaf CI]   | Delta mm | 1s Shorten p
+  --------------------------------------------------------------------------------------------------------
+  Currier_B_E1         |  395(10) | 106.2-> 92.6 | -13.68 [-20.06, -7.36] |   -1.16 | p < 1/1001 (0.000999001)
+  Currier_B_E2         |  393(10) |  81.1-> 66.5 | -14.53 [-21.55, -7.60] |   -1.22 | p < 1/1001 (0.000999001)
+  Currier_A_E1         |  195( 7) | 120.7->121.2 |  +0.51 [-10.28, +7.27] |   +0.07 | p = 0.553447 (k=553/1000)
+  Currier_A_E2         |  197( 7) |  99.7-> 85.3 | -14.43 [-17.34, -8.14] |   -1.25 | p < 1/1001 (0.000999001)
+  H3_A_f58_E1          |   74( 1) | 125.6->135.2 |  +9.67 [ -8.84,+30.56] |   +0.88 | p = 0.864136 (k=864/1000)
+  H3_A_f58_E2          |   72( 1) |  94.3-> 78.7 | -15.51 [-29.29, -0.87] |   -1.35 | p = 0.010989 (k=10/1000)
+  H3_B_E1              |  200( 5) | 109.5-> 96.4 | -13.04 [-20.57, -4.42] |   -1.08 | p = 0.001998 (k=1/1000)
+  H3_B_E2              |  197( 5) |  84.7-> 66.7 | -18.00 [-26.24,-11.90] |   -1.48 | p < 1/1001 (0.000999001)
+  Currier_B_Aligned    |   49(10) | 111.1-> 89.1 | -22.01 [-29.98,-16.51] |   -1.89 | p = 0.001998 (k=1/1000)
+  Currier_A_Aligned    |   28( 6) | 114.1->116.1 |  +2.09 [-13.94,+11.63] |   +0.18 | p = 0.574426 (k=574/1000)
+  H3_A_f58_Aligned     |   14( 1) | 105.7->108.7 |  +3.01 [-21.22,+32.96] |   +0.23 | p = 0.597403 (k=597/1000)
+  H3_B_Aligned         |   15( 5) | 114.9-> 93.5 | -21.41 [-43.11, -8.64] |   -1.75 | p = 0.026973 (k=26/1000)
+  M2 v101-disputed (n=146 on 79L): disp=6.60px (zero<=2px=38.4%) vs cons=20.75px (ratio=0.318, p = 1.224e-51) | intra=2.98px (p = 7.652e-06)
+  M3 D2e_SymMask (DP-aligned lines=80, exact=27): E1 n=6 (3lf) d=-1.63px [-3.90,-0.07] (p = 0.573427 (k=573/1000)) | E2 n=0 d=+nanpx (p = 1.0000)
+
+--- 3B. VOYNICH EXPANDED 67-SCAN COHORT (UNIFIED 10x9x45) (67 pages, 44 leaves) ---
+  Width ICC(2,1)=0.9218 (n=14421) | Gap ICC(2,1)=0.9313 (n=9705) | Per-Leaf FINAL-BODY ICC(2,1)=0.5871 (n=44, bias=-0.94, LOA=[-27.6,+25.7])
+  Slice                |   L (lf) | Body->Fin px  | Delta px [95% leaf CI]   | Delta mm | 1s Shorten p
+  --------------------------------------------------------------------------------------------------------
+  Currier_B_E1         | 1759(27) | 108.8-> 93.8 | -14.94 [-19.47,-10.22] |   -1.28 | p < 1/1001 (0.000999001)
+  Currier_B_E2         | 1762(27) |  82.9-> 71.7 | -11.23 [-15.03, -7.25] |   -0.96 | p < 1/1001 (0.000999001)
+  Currier_A_E1         |  403(17) | 112.4->104.6 |  -7.81 [-18.65, -0.37] |   -0.68 | p = 0.02997 (k=29/1000)
+  Currier_A_E2         |  383(17) |  97.3-> 82.4 | -14.87 [-20.07, -9.72] |   -1.30 | p < 1/1001 (0.000999001)
+  H3_A_f58_E1          |   74( 1) | 125.6->135.2 |  +9.67 [ -9.54,+30.25] |   +0.88 | p = 0.87013 (k=870/1000)
+  H3_A_f58_E2          |   72( 1) |  94.3-> 78.7 | -15.51 [-29.24, -0.44] |   -1.35 | p = 0.00699301 (k=6/1000)
+  H3_B_E1              |  909(13) | 111.8-> 95.9 | -15.92 [-21.88, -9.80] |   -1.32 | p < 1/1001 (0.000999001)
+  H3_B_E2              |  899(13) |  82.4-> 71.3 | -11.14 [-16.75, -5.79] |   -0.93 | p < 1/1001 (0.000999001)
+  Currier_B_Aligned    |  182(26) | 116.6-> 92.6 | -24.07 [-32.14,-16.75] |   -2.07 | p < 1/1001 (0.000999001)
+  Currier_A_Aligned    |   52(15) | 122.5->120.1 |  -2.38 [-20.16,+13.44] |   -0.23 | p = 0.458541 (k=458/1000)
+  H3_A_f58_Aligned     |   14( 1) | 105.7->108.7 |  +3.01 [-21.95,+30.35] |   +0.23 | p = 0.607393 (k=607/1000)
+  H3_B_Aligned         |   78(13) | 116.5-> 89.7 | -26.82 [-37.37,-13.55] |   -2.23 | p < 1/1001 (0.000999001)
+  M2 v101-disputed (n=530 on 271L): disp=7.45px (zero<=2px=39.1%) vs cons=20.99px (ratio=0.355, p = 3.298e-155) | intra=3.09px (p = 6.287e-15)
+  M3 D2e_SymMask (DP-aligned lines=249, exact=87): E1 n=20 (14lf) d=-4.41px [-12.36,+1.69] (p = 0.171828 (k=171/1000)) | E2 n=5 d=+6.34px (p = 0.373626 (k=373/1000))
+
+--- 4. SCALED STROKE GEOMETRY & PHOTOMETRIC EXPOSURE/FADING CONFOUND OLS ---
+  Targets: D2e_E1 n=20 (ge40=False) | FINAL -m ZL n=41 (ge40=True) | FINAL -p v101 n=41
+  [voynich_19_scan_e3_cohort] N_tok=685 (16lf) | H1-3=631 (15lf) | H5 excl=['leaf_f66']
+    FINAL -m (n=9, -p=10, agree=96.1%): tail_vert d=+0.098 (p = 0.185814 (k=185/1000)) | tok_w_norm vs body d=-0.415 (p = 0.277722 (k=277/1000))
+    Direct tok_ink_density ~ bg_bright + ink_dark R2=0.1138 | +bg_sd+min_delta R2=0.1945
+    tok_ink_density (glyph-resid): photo2 R2=0.1103, photo4 R2=0.1933 | Hand R2 raw=0.1078 (p = 0.016983 (k=16/1000)) -> photo2=0.0266 (p = 0.0749251 (k=74/1000)) -> photo4=0.0132 (p = 0.455544 (k=455/1000))
+    LOPLO Hand BalAcc (Centroid/LogReg): raw=0.456/0.522 (p = 0.162837 (k=162/1000)) | photo2=0.550/0.372 (p = 0.042957 (k=42/1000)) | photo4=0.278/0.222 (p = 0.523477 (k=523/1000))
+    LOPLO Currier BalAcc (Centroid/LogReg): raw=0.472/0.472 (p = 0.576424 (k=576/1000)) | photo4=0.222/0.222 (p = 0.945055 (k=945/1000))
+  [voynich_expanded_cohort] N_tok=2128 (41lf) | H1-3=2061 (39lf) | H5 excl=['leaf_f41', 'leaf_f66']
+    FINAL -m (n=41, -p=41, agree=98.3%): tail_vert d=+0.062 (p = 0.104895 (k=104/1000)) | tok_w_norm vs body d=-0.436 (p = 0.032967 (k=32/1000))
+    Direct tok_ink_density ~ bg_bright + ink_dark R2=0.0683 | +bg_sd+min_delta R2=0.1040
+    tok_ink_density (glyph-resid): photo2 R2=0.0657, photo4 R2=0.0987 | Hand R2 raw=0.0672 (p < 1/1001 (0.000999001)) -> photo2=0.0138 (p = 0.03996 (k=39/1000)) -> photo4=0.0029 (p = 0.272727 (k=272/1000))
+    LOPLO Hand BalAcc (Centroid/LogReg): raw=0.600/0.545 (p < 1/1001 (0.000999001)) | photo2=0.552/0.498 (p = 0.00899101 (k=8/1000)) | photo4=0.331/0.260 (p = 0.472527 (k=472/1000))
+    LOPLO Currier BalAcc (Centroid/LogReg): raw=0.750/0.771 (p = 0.003996 (k=3/1000)) | photo4=0.438/0.362 (p = 0.734266 (k=734/1000))
+
+--- 5. RETROSPECTIVE E3 BH-FDR CLOSURE (m=145 -> m=147, LOCKED E3 PAYLOAD UNTOUCHED) ---
+  m=145 rejected=30 -> m=147 rejected=32 | original_145_flips=0 | max_q_increase=0.000005
+  Added E3_2_PHYS_REG02B_H3_A_f58_E2: p=0.002997 -> q_m147=0.017622 | reject=True
+  Added E3_2_PHYS_REG02B_H3_B_E2: p=0.000999 -> q_m147=0.007729 | reject=True

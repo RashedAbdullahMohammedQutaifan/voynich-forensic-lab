@@ -169,6 +169,60 @@
           "E3_2_05_PHYS_REG02B_H3_LATIN",
           "E3_3_01_FINAL_M_P_FLOURISH"
         ]
+      },
+      "e4_verification": {
+        "verdict": "CURRIER_B_AND_H3_B_CONFIRMED_ON_67_SCANS_CAVEAT_LATIN_GATE_AND_LFICC",
+        "unified_box_filter": [
+          10,
+          9,
+          45
+        ],
+        "latin_csg756_p4_width_icc": 0.9537,
+        "latin_csg756_p4_leaf_delta_icc": 0.8311,
+        "latin_gate_primary_4_passed": false,
+        "latin_gate_pooled_7_passed": false,
+        "voynich_19_width_icc": 0.92,
+        "voynich_19_leaf_delta_icc": 0.4866,
+        "voynich_67_pages_leaves": [
+          67,
+          44
+        ],
+        "voynich_67_width_icc": 0.9218,
+        "voynich_67_gap_icc": 0.9313,
+        "voynich_67_leaf_delta_icc": 0.5871,
+        "voynich_67_currier_b_e1_delta_px": -14.94,
+        "voynich_67_currier_b_e2_delta_px": -11.23,
+        "voynich_67_currier_b_aligned_delta_px": -24.07,
+        "voynich_67_currier_a_e1_delta_px": -7.81,
+        "voynich_67_currier_a_e2_delta_px": -14.87,
+        "voynich_67_currier_a_aligned_delta_px": -2.38,
+        "voynich_67_h3_b_aligned_delta_px": -26.82,
+        "voynich_67_h3_a_f58_aligned_delta_px": 3.01,
+        "m2_v101_disputed_n": 530,
+        "m2_v101_disputed_ratio": 0.355,
+        "m3_d2e_e1_n": 20,
+        "m3_d2e_e1_delta_px": -4.41,
+        "m3_d2e_target_ge_40": false,
+        "final_m_zl_n": 41,
+        "final_p_v101_n": 41,
+        "final_m_target_ge_40": true,
+        "retrospective_e3_m147_rejected": "30->32",
+        "retrospective_e3_m147_flips": 0,
+        "summary_note": "Unified (10,9,45) box filter across 67 Yale IIIF scans (44 leaves) confirms Currier B (-14.94/-11.23/-24.07px) and H3_B (-15.92/-11.14/-26.82px) shortening across E1/E2/Aligned, while Currier A Aligned (-2.38px) and H3_A f58 Aligned (+3.01px) stay null (raw E2 remains negative on Currier A -14.87px; per-leaf delta ICC=0.5871 < 0.80). 14-15c Latin positive-control gate failed (primary_4=False, pooled_7=False) due to page-level variance (csg756 p044 +53.1/+28.3px vs p061 -44.0/-50.3px). M2 v101-disputed gaps scale to n=530 (0.355x consensus); FINAL -m/-p reaches n=41 (tail_vert null under BH-FDR); M3 D2e reaches E1 n=20 (below 40 target). Retrospective E3 BH-FDR m=145->147 adds both omitted H3 E2 slices with 0 flips (30->32 rejected).",
+        "ledger_ids": [
+          "E4_2_01_LATIN_14_15C_CTRL_GATE",
+          "E4_2_02_LEGACY_VS_UNIFIED_BOX_ABL",
+          "E4_2_03_VOY19_UNIFIED_ICC_BA",
+          "E4_2_04_VOY19_UNIFIED_REG02B",
+          "E4_2_05_VOY67_UNIFIED_ICC_BA",
+          "E4_2_06_VOY67_REG02B_CURB_CURA",
+          "E4_2_07_VOY67_REG02B_H3_AB",
+          "E4_2_08_M2_V101_DISPUTED_67",
+          "E4_2_09_M3_D2E_SYMMASK_GAPS_67",
+          "E4_2_10_FINAL_M_P_FLOURISH_67",
+          "E4_2_12_RETRO_E3_BHFDR_M147",
+          "E4_2_13_OCR_GUARD_AND_BOX_FILTER"
+        ]
       }
     },
     {
@@ -406,6 +460,54 @@
           "E3_3_03_SUBEVA_INK_DENSITY",
           "E3_3_04_SUBEVA_LOPLO_HAND_VS_RZ"
         ]
+      },
+      "e4_verification": {
+        "verdict": "FAIR_1V1_BIFOLIO_CONFIRMED_ORTH_NULL_INK_DENSITY_PHOTOMETRIC_ATTENUATED",
+        "fair_1v1_ed_ratio_zl_leaf_conj_q": [
+          0.7104,
+          0.6711,
+          -0.2244
+        ],
+        "fair_1v1_ed_ratio_v101_leaf_conj_q": [
+          0.7195,
+          0.6799,
+          -0.1811
+        ],
+        "fair_1v1_ve_dy_zl_leaf_conj_q": [
+          0.6084,
+          0.6472,
+          0.1584
+        ],
+        "altbind_zl_ed_within_qh_p": 0.5894,
+        "altbind_zl_ve_dy_within_qh_p": 0.002,
+        "strict_orthogonal_h1_h4_rejected": "0/68",
+        "f72r1_fisher_ot_ok_p": 1.0,
+        "f72r1_nymph_perm_ot_rate_p": 0.2507,
+        "zodiac_zand_zl_lz_strict5v6_p": 0.0022,
+        "zodiac_zand_zl_lz_strict5v6_q": 0.01301,
+        "ink_density_19_hand_r2_raw_p2_p4": [
+          0.1078,
+          0.0266,
+          0.0132
+        ],
+        "ink_density_67_hand_r2_raw_p2_p4": [
+          0.0672,
+          0.0138,
+          0.0029
+        ],
+        "ink_density_67_photo4_hand_q": 0.6057,
+        "summary_note": "Fair 50-seed 1-page-vs-1-page LOPO eliminates E3's 2-page averaging advantage: same-leaf and conjugate 1-page predictions match within noise (ed_ratio ZL +0.7104 vs +0.6711, v101 +0.7195 vs +0.6799) and strongly exceed other-quire 1-page controls (-0.2244 / -0.1811) and non-centerfold adjacent controls. Within-quire+hand re-pairing is null for ed_ratio (p=0.5894) but significant for VE->DY (p=0.0020) and orth_chsh (p<1/1001). Strict orthogonal H1/H4 tests (excl ed,eo,q-,ol,al) yield 0/68 BH-FDR rejections. E3 hand-level tok_ink_density attenuates to null after 4-covariate photometric exposure control (67-scan R2 0.0672->0.0138->0.0029, q=0.6057).",
+        "ledger_ids": [
+          "E4_1_01_FAIR_1V1_LOPO_ED_RATIO",
+          "E4_1_02_FAIR_1V1_LOPO_VE_DY_EO",
+          "E4_1_03_ALT_BINDING_NOCF_DECAY",
+          "E4_1_04_ORTH_H1_RZ_NULL",
+          "E4_1_05_ORTH_H4_RZ_NULL",
+          "E4_1_06_F72R1_WITHIN_PAGE",
+          "E4_1_07_ZODIAC_ZAND_OT_OVER_OTOK",
+          "E4_1_08_ZODIAC_ZAND_CC_CTRL",
+          "E4_2_11_EXPOSURE_OLS_INK_DENSITY"
+        ]
       }
     }
   ],
@@ -505,9 +607,52 @@
         "sloane_ms3188_d2e_raw_q_bh_fdr": 0.02897,
         "note": "E3 Step 0 50-seed calibration rejects D2e_TokenBigram_Spectral_CA3_SymMask under both |S6_mean_Z| < 1.0 (Z=+1.69+/-0.96) and Clopper-Pearson 1-sided 95% upper bound <= 0.10 (6/50 FPs, upper95=22.32%). Historical glossolalia control Sloane MS 3188 also triggers D2e_raw (Z=+3.06, q=0.02897). 0/14 tested discriminators survive strict Dual-Negative Guard."
       }
+    },
+    {
+      "id": "FRONTIER_07_E4_ACTIVE_CRYPTANALYSIS",
+      "gate": "E4",
+      "name": "Calibrated Active Cryptanalytic Solver v3 (B1/B2a Qualified, B2b/B3/ModeA Blocked)",
+      "description": "10-seed zero-leakage active solver calibration (1,420 jobs across Latin Celsus V, It14 tail[6500..10777], and German ENHG Kuchemaistrey 1490; scales 6000 & 1200; 200 null permutations) followed by blind attack on 8 homogeneous Voynich ZL3b units (pooled A/B + 6 single bifolios).",
+      "status": "COMPLETED_0_OF_48_PROMOTED_OFFICIAL_NAIBBE_NOT_SUPPORTED_GENERAL_UNVERIFIED_POWER",
+      "qualified_modes": [
+        "B1",
+        "B2a"
+      ],
+      "blocked_modes": [
+        "ModeA_mdl",
+        "ModeA_slot_fsa",
+        "B2b",
+        "B3"
+      ],
+      "calibration_total_jobs": 1420,
+      "voynich_targets_evaluated": 48,
+      "voynich_promoted_guard_c_unified": 0,
+      "voynich_flagged_2metric": 0,
+      "v101_primary_targets_executed": 0,
+      "bh_fdr_unified_rejected": "113/553",
+      "e4_summary": {
+        "qualified_gate": "B1 and B2a achieve 1.00/1.00 power on official S3 Naibbe (Latin & It14) with 0/180 FP on S4/S6/Sloane.",
+        "blocked_gate": "ModeA_mdl (10/180 FP) and ModeA_slot_fsa (12/180 FP) blocked by false positives; B2b (0.30 Lat / 0.60 It14 @6000, 0/180 FP) and B3 (0.00 Lat / 0.10 It14 @6000, 0.89-0.91 blind U+PxS EM accuracy, 0/180 FP) blocked by insufficient power.",
+        "guard_b_key_switch": "B2a recovers single-key N=1200 S3 at chAcc=0.998 (pwr=1.00) vs 0.023 (pwr=0.00) on 5-key pooled N=6000, proving single-bifolio isolation is required when keys switch.",
+        "voynich_attack": "0/48 targets promoted under strict Guard C (Z>=4.0, q<0.01, >neg_max, hit4>=0.15) despite 0.89-0.97 parse coverage. 51/144 E4.4 MWU tests yield q<=0.05 solely from B1 deterministic-seed tied-rank inflation. General permuted/unknown-inventory ciphers remain UNVERIFIED_POWER."
+      },
+      "ledger_ids": [
+        "E4_3_01_ZERO_LEAKAGE_PROVENANCE",
+        "E4_3_02_MODEA_MDL_AND_FSA_CAL",
+        "E4_3_03_MODEB1_QUALIFIED",
+        "E4_3_04_MODEB2A_QUALIFIED",
+        "E4_3_05_GUARDB_KEY_SWITCHED_S3",
+        "E4_3_06_MODEB2B_BLOCKED",
+        "E4_3_07_MODEB3_BLIND_UPS_BLOCKED",
+        "E4_4_01_BLIND_ATTACK_PROMOTION",
+        "E4_4_02_CURRIERB_6000_METRICS",
+        "E4_4_03_QT_B6_BIFOLIO_METRICS",
+        "E4_4_04_AGENT_B_AUDIT_VERDICT"
+      ]
     }
   ],
   "e2_audit_utc": "2026-12-18T13:43:05.367502+00:00",
   "e2_5_audit_utc": "2026-12-18T14:59:52.859546+00:00",
-  "e3_audit_utc": "2026-12-18T16:04:42.906540+00:00"
+  "e3_audit_utc": "2026-12-18T16:04:42.906540+00:00",
+  "e4_audit_utc": "2026-12-18T17:52:54.712258+00:00"
 }

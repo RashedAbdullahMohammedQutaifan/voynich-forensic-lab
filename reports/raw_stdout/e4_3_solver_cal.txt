@@ -1,0 +1,136 @@
+======================================================================================================================
+EXPERIMENT E4 — TRACK E4.3: 10-SEED ACTIVE SOLVER v3 CALIBRATION & ANTI-HALLUCINATION GATE
+Seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] (10) | Scales: [6000, 1200] | Null perms: 200 (key & shuffle) | Active LMs: ['latin_celsus_v', 'it14_tail', 'de_enhg_1490']
+Total Runs: 1420 | Runtime: 2017.2s
+======================================================================================================================
+
+--- 0. ZERO-LEAKAGE PROVENANCE ---
+  Pliny NH XX != Celsus V SHA256 : True (287440bf3860 vs ea80634a6866)
+  It14 head[0..5999] vs tail[6500..10777] : max_consumed=2397 (disjoint=True)
+
+--- 1. MODE QUALIFICATION GATE (Pos Power > 0.50 AND 0 FP across S4/S6/Sloane x all LMs x both scales) ---
+  ModeA_mdl       | target=S2_verbose_homophonic    | Pwr@6000=1.00 | Pwr@1200=1.00 | FP=10/180 | GATE_BLOCKED_UNVERIFIED_POWER
+  ModeA_slot_fsa  | target=S2_verbose_homophonic    | Pwr@6000=0.00 | Pwr@1200=0.00 | FP=12/180 | GATE_BLOCKED_UNVERIFIED_POWER
+  B1              | target=S3_naibbe_2025_official  | Pwr@6000=1.00 | Pwr@1200=1.00 | FP= 0/180 | QUALIFIED_FOR_E4_4
+  B2a             | target=S3_naibbe_2025_official  | Pwr@6000=1.00 | Pwr@1200=1.00 | FP= 0/180 | QUALIFIED_FOR_E4_4
+  B2b             | target=S3_naibbe_2025_official  | Pwr@6000=0.30 | Pwr@1200=0.00 | FP= 0/180 | GATE_BLOCKED_UNVERIFIED_POWER
+  B3              | target=S3_naibbe_2025_official  | Pwr@6000=0.00 | Pwr@1200=0.00 | FP= 0/180 | GATE_BLOCKED_UNVERIFIED_POWER
+  QUALIFIED: ['B1', 'B2a'] | BLOCKED: ['ModeA_mdl', 'ModeA_slot_fsa', 'B2b', 'B3']
+
+--- 2. GUARD B: SINGLE-BIFOLIO (1-KEY N=1200) VS POOLED KEY-SWITCHED (5-KEY N=6000) S3 CONTRAST ---
+  B1  : 1-key N=1200 chAcc=0.076 (pwr=0.00) | 5-key N=6000 chAcc=0.029 (pwr=0.00) | delta=+0.047
+  B2a : 1-key N=1200 chAcc=0.998 (pwr=1.00) | 5-key N=6000 chAcc=0.023 (pwr=0.00) | delta=+0.975
+  B2b : 1-key N=1200 chAcc=0.092 (pwr=0.00) | 5-key N=6000 chAcc=0.083 (pwr=0.00) | delta=+0.009
+  B3  : 1-key N=1200 chAcc=0.059 (pwr=0.00) | 5-key N=6000 chAcc=0.070 (pwr=0.00) | delta=-0.012
+
+--- 3. CALIBRATION POWER TABLE (10-SEED MEAN +/- SD; LATIN / IT14 / NEGATIVE CEILINGS) ---
+  Mode           |    N | LM             | Scheme                       |  Cov |  chAcc |  bgF1 |   dKey |   dShf |  hit4 | Pwr/FP
+  ----------------------------------------------------------------------------------------------------------------------------
+  B1             | 1200 | it14_tail      | S3_naibbe_2025_official_it14 | 1.00 |  0.994 | 0.995 |  +5.75 |  +2.62 | 0.374 | Pwr=1.00
+  B1             | 1200 | latin_celsus_v | S3_key_switched_bifolio      | 1.00 |  0.076 | 0.032 |  -0.04 |  +0.03 | 0.005 | Pwr=0.00
+  B1             | 1200 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.990 | 0.989 |  +4.70 |  +1.93 | 0.241 | Pwr=1.00
+  B1             | 1200 | latin_celsus_v | S4_cardan_slot_table         | 0.82 |    NA  |   NA  |  +2.00 |  -0.01 | 0.011 | FP=0/10
+  B1             | 1200 | latin_celsus_v | S6_markov_affix_drift        | 0.85 |    NA  |   NA  |  +1.89 |  +0.02 | 0.012 | FP=0/10
+  B1             | 1200 | latin_celsus_v | Sloane_MS3188                | 0.12 |    NA  |   NA  |  +1.25 |  +0.04 | 0.000 | FP=0/10
+  B1             | 6000 | it14_tail      | S3_naibbe_2025_official_it14 | 1.00 |  0.997 | 0.997 |  +6.07 |  +2.91 | 0.443 | Pwr=1.00
+  B1             | 6000 | latin_celsus_v | S3_key_switched_bifolio      | 1.00 |  0.029 | 0.024 |  +0.18 |  +0.02 | 0.005 | Pwr=0.00
+  B1             | 6000 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.997 | 0.997 |  +5.13 |  +2.31 | 0.314 | Pwr=1.00
+  B1             | 6000 | latin_celsus_v | S4_cardan_slot_table         | 0.82 |    NA  |   NA  |  +2.11 |  +0.01 | 0.010 | FP=0/10
+  B1             | 6000 | latin_celsus_v | S6_markov_affix_drift        | 0.87 |    NA  |   NA  |  +1.87 |  -0.01 | 0.012 | FP=0/10
+  B1             | 6000 | latin_celsus_v | Sloane_MS3188                | 0.15 |    NA  |   NA  |  +1.34 |  +0.16 | 0.000 | FP=0/10
+  B2a            | 1200 | it14_tail      | S3_naibbe_2025_official_it14 | 1.00 |  0.994 | 0.995 |  +5.75 |  +2.62 | 0.374 | Pwr=1.00
+  B2a            | 1200 | latin_celsus_v | S3_key_switched_bifolio      | 1.00 |  0.998 | 0.997 |  +4.71 |  +1.92 | 0.257 | Pwr=1.00
+  B2a            | 1200 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.990 | 0.989 |  +4.70 |  +1.93 | 0.241 | Pwr=1.00
+  B2a            | 1200 | latin_celsus_v | S4_cardan_slot_table         | 0.82 |    NA  |   NA  |  +2.60 |  +0.07 | 0.033 | FP=0/10
+  B2a            | 1200 | latin_celsus_v | S6_markov_affix_drift        | 0.85 |    NA  |   NA  |  +2.36 |  +0.02 | 0.024 | FP=0/10
+  B2a            | 1200 | latin_celsus_v | Sloane_MS3188                | 0.12 |    NA  |   NA  |  +2.49 |  +0.03 | 0.024 | FP=0/10
+  B2a            | 6000 | it14_tail      | S3_naibbe_2025_official_it14 | 1.00 |  0.997 | 0.997 |  +6.07 |  +2.91 | 0.443 | Pwr=1.00
+  B2a            | 6000 | latin_celsus_v | S3_key_switched_bifolio      | 1.00 |  0.023 | 0.026 |  +0.23 |  +0.03 | 0.007 | Pwr=0.00
+  B2a            | 6000 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.997 | 0.997 |  +5.13 |  +2.31 | 0.314 | Pwr=1.00
+  B2a            | 6000 | latin_celsus_v | S4_cardan_slot_table         | 0.82 |    NA  |   NA  |  +2.70 |  -0.02 | 0.043 | FP=0/10
+  B2a            | 6000 | latin_celsus_v | S6_markov_affix_drift        | 0.87 |    NA  |   NA  |  +2.42 |  +0.01 | 0.030 | FP=0/10
+  B2a            | 6000 | latin_celsus_v | Sloane_MS3188                | 0.15 |    NA  |   NA  |  +2.77 |  +0.05 | 0.019 | FP=0/10
+  B2b            | 1200 | it14_tail      | S3_naibbe_2025_official_it14 | 1.00 |  0.083 | 0.091 |  +3.68 |  +0.02 | 0.028 | Pwr=0.00
+  B2b            | 1200 | latin_celsus_v | S3_key_switched_bifolio      | 1.00 |  0.092 | 0.090 |  +3.63 |  +0.12 | 0.064 | Pwr=0.00
+  B2b            | 1200 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.093 | 0.088 |  +3.59 |  +0.08 | 0.048 | Pwr=0.00
+  B2b            | 1200 | latin_celsus_v | S4_cardan_slot_table         | 0.82 |    NA  |   NA  |  +4.23 |  -0.02 | 0.093 | FP=0/10
+  B2b            | 1200 | latin_celsus_v | S6_markov_affix_drift        | 0.85 |    NA  |   NA  |  +4.01 |  +0.05 | 0.104 | FP=0/10
+  B2b            | 1200 | latin_celsus_v | Sloane_MS3188                | 0.12 |    NA  |   NA  |  +3.93 |  +0.00 | 0.038 | FP=0/10
+  B2b            | 6000 | it14_tail      | S3_naibbe_2025_official_it14 | 1.00 |  0.550 | 0.461 |  +4.65 |  +1.07 | 0.132 | Pwr=0.60
+  B2b            | 6000 | latin_celsus_v | S3_key_switched_bifolio      | 1.00 |  0.083 | 0.100 |  +3.67 |  +0.00 | 0.061 | Pwr=0.00
+  B2b            | 6000 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.342 | 0.252 |  +4.11 |  +0.53 | 0.082 | Pwr=0.30
+  B2b            | 6000 | latin_celsus_v | S4_cardan_slot_table         | 0.82 |    NA  |   NA  |  +4.32 |  -0.01 | 0.093 | FP=0/10
+  B2b            | 6000 | latin_celsus_v | S6_markov_affix_drift        | 0.87 |    NA  |   NA  |  +4.17 |  +0.03 | 0.084 | FP=0/10
+  B2b            | 6000 | latin_celsus_v | Sloane_MS3188                | 0.15 |    NA  |   NA  |  +3.93 |  -0.07 | 0.004 | FP=0/10
+  B3             | 1200 | it14_tail      | S3_naibbe_2025_official_it14 | 0.92 |  0.070 | 0.107 |  +4.51 |  +0.00 | 0.073 | Pwr=0.00
+  B3             | 1200 | latin_celsus_v | S3_key_switched_bifolio      | 0.93 |  0.059 | 0.086 |  +4.26 |  -0.00 | 0.086 | Pwr=0.00
+  B3             | 1200 | latin_celsus_v | S3_naibbe_2025_official      | 0.94 |  0.062 | 0.112 |  +4.61 |  +0.00 | 0.106 | Pwr=0.00
+  B3             | 1200 | latin_celsus_v | S4_cardan_slot_table         | 0.97 |    NA  |   NA  |  +4.67 |  -0.00 | 0.119 | FP=0/10
+  B3             | 1200 | latin_celsus_v | S6_markov_affix_drift        | 0.96 |    NA  |   NA  |  +4.58 |  +0.09 | 0.112 | FP=0/10
+  B3             | 1200 | latin_celsus_v | Sloane_MS3188                | 0.83 |    NA  |   NA  |  +4.00 |  +0.03 | 0.087 | FP=0/10
+  B3             | 6000 | it14_tail      | S3_naibbe_2025_official_it14 | 0.99 |  0.156 | 0.170 |  +4.84 |  +0.27 | 0.085 | Pwr=0.10
+  B3             | 6000 | latin_celsus_v | S3_key_switched_bifolio      | 0.99 |  0.070 | 0.105 |  +4.43 |  +0.00 | 0.104 | Pwr=0.00
+  B3             | 6000 | latin_celsus_v | S3_naibbe_2025_official      | 0.99 |  0.095 | 0.116 |  +4.80 |  +0.12 | 0.116 | Pwr=0.00
+  B3             | 6000 | latin_celsus_v | S4_cardan_slot_table         | 1.00 |    NA  |   NA  |  +4.81 |  +0.02 | 0.136 | FP=0/10
+  B3             | 6000 | latin_celsus_v | S6_markov_affix_drift        | 0.99 |    NA  |   NA  |  +4.85 |  +0.06 | 0.131 | FP=0/10
+  B3             | 6000 | latin_celsus_v | Sloane_MS3188                | 0.95 |    NA  |   NA  |  +4.36 |  +0.05 | 0.091 | FP=0/10
+  ModeA_mdl      | 1200 | latin_celsus_v | S1_monoalphabetic            | 1.00 |  1.000 | 1.000 |  +7.03 |  +0.04 | 0.541 | Pwr=1.00
+  ModeA_mdl      | 1200 | latin_celsus_v | S2_verbose_homophonic        | 1.00 |  0.962 | 0.981 |  +6.95 |  +0.03 | 0.518 | Pwr=1.00
+  ModeA_mdl      | 1200 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.040 | 0.102 |  +5.02 |  +0.00 | 0.029 | Pwr=0.00
+  ModeA_mdl      | 1200 | latin_celsus_v | S4_cardan_slot_table         | 1.00 |    NA  |   NA  |  +5.39 |  -0.01 | 0.045 | FP=1/10
+  ModeA_mdl      | 1200 | latin_celsus_v | S6_markov_affix_drift        | 1.00 |    NA  |   NA  |  +4.91 |  +0.01 | 0.029 | FP=0/10
+  ModeA_mdl      | 1200 | latin_celsus_v | Sloane_MS3188                | 1.00 |    NA  |   NA  |  +4.24 |  +0.05 | 0.016 | FP=0/10
+  ModeA_mdl      | 6000 | latin_celsus_v | S1_monoalphabetic            | 1.00 |  1.000 | 1.000 |  +7.06 |  +0.04 | 0.466 | Pwr=1.00
+  ModeA_mdl      | 6000 | latin_celsus_v | S2_verbose_homophonic        | 1.00 |  0.975 | 0.988 |  +7.02 |  +0.04 | 0.455 | Pwr=1.00
+  ModeA_mdl      | 6000 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.031 | 0.095 |  +4.97 |  -0.01 | 0.023 | Pwr=0.00
+  ModeA_mdl      | 6000 | latin_celsus_v | S4_cardan_slot_table         | 1.00 |    NA  |   NA  |  +5.52 |  +0.01 | 0.035 | FP=1/10
+  ModeA_mdl      | 6000 | latin_celsus_v | S6_markov_affix_drift        | 1.00 |    NA  |   NA  |  +5.04 |  +0.00 | 0.054 | FP=0/10
+  ModeA_mdl      | 6000 | latin_celsus_v | Sloane_MS3188                | 1.00 |    NA  |   NA  |  +4.29 |  +0.03 | 0.020 | FP=0/10
+  ModeA_slot_fsa | 1200 | latin_celsus_v | S2_verbose_homophonic        | 1.00 |  0.060 | 0.261 |  +4.23 |  -0.01 | 0.004 | Pwr=0.00
+  ModeA_slot_fsa | 1200 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.042 | 0.097 |  +4.75 |  -0.02 | 0.036 | Pwr=0.00
+  ModeA_slot_fsa | 1200 | latin_celsus_v | S4_cardan_slot_table         | 1.00 |    NA  |   NA  |  +4.98 |  -0.02 | 0.008 | FP=0/10
+  ModeA_slot_fsa | 1200 | latin_celsus_v | S6_markov_affix_drift        | 1.00 |    NA  |   NA  |  +4.69 |  +0.01 | 0.038 | FP=2/10
+  ModeA_slot_fsa | 1200 | latin_celsus_v | Sloane_MS3188                | 1.00 |    NA  |   NA  |  +4.41 |  +0.07 | 0.005 | FP=0/10
+  ModeA_slot_fsa | 6000 | latin_celsus_v | S2_verbose_homophonic        | 1.00 |  0.054 | 0.255 |  +4.26 |  -0.00 | 0.004 | Pwr=0.00
+  ModeA_slot_fsa | 6000 | latin_celsus_v | S3_naibbe_2025_official      | 1.00 |  0.043 | 0.112 |  +4.70 |  +0.01 | 0.026 | Pwr=0.00
+  ModeA_slot_fsa | 6000 | latin_celsus_v | S4_cardan_slot_table         | 1.00 |    NA  |   NA  |  +4.95 |  -0.01 | 0.028 | FP=1/10
+  ModeA_slot_fsa | 6000 | latin_celsus_v | S6_markov_affix_drift        | 1.00 |    NA  |   NA  |  +4.68 |  +0.00 | 0.029 | FP=0/10
+  ModeA_slot_fsa | 6000 | latin_celsus_v | Sloane_MS3188                | 1.00 |    NA  |   NA  |  +4.36 |  +0.09 | 0.006 | FP=0/10
+
+--- 4. NEGATIVE-CONTROL CEILINGS ACROSS ALL ACTIVE LMs (MAX OF 30 RUNS: S4 + S6 + Sloane) ---
+  B1|N1200|de_enhg_1490                | FP= 0/30 | dKey_max=+2.22 | dShf_max=+0.32 | hit4_max=0.034
+  B1|N1200|it14_tail                   | FP= 0/30 | dKey_max=+2.29 | dShf_max=+0.52 | hit4_max=0.024
+  B1|N1200|latin_celsus_v              | FP= 0/30 | dKey_max=+2.33 | dShf_max=+0.58 | hit4_max=0.036
+  B1|N6000|de_enhg_1490                | FP= 0/30 | dKey_max=+1.58 | dShf_max=+0.13 | hit4_max=0.025
+  B1|N6000|it14_tail                   | FP= 0/30 | dKey_max=+2.05 | dShf_max=+0.15 | hit4_max=0.018
+  B1|N6000|latin_celsus_v              | FP= 0/30 | dKey_max=+2.25 | dShf_max=+0.16 | hit4_max=0.021
+  B2a|N1200|de_enhg_1490               | FP= 0/30 | dKey_max=+2.90 | dShf_max=+0.44 | hit4_max=0.091
+  B2a|N1200|it14_tail                  | FP= 0/30 | dKey_max=+3.50 | dShf_max=+0.31 | hit4_max=0.087
+  B2a|N1200|latin_celsus_v             | FP= 0/30 | dKey_max=+3.14 | dShf_max=+0.48 | hit4_max=0.105
+  B2a|N6000|de_enhg_1490               | FP= 0/30 | dKey_max=+2.70 | dShf_max=+0.18 | hit4_max=0.055
+  B2a|N6000|it14_tail                  | FP= 0/30 | dKey_max=+3.08 | dShf_max=+0.13 | hit4_max=0.082
+  B2a|N6000|latin_celsus_v             | FP= 0/30 | dKey_max=+2.98 | dShf_max=+0.20 | hit4_max=0.064
+  B2b|N1200|de_enhg_1490               | FP= 0/30 | dKey_max=+4.62 | dShf_max=+0.69 | hit4_max=0.174
+  B2b|N1200|it14_tail                  | FP= 0/30 | dKey_max=+5.13 | dShf_max=+0.22 | hit4_max=0.267
+  B2b|N1200|latin_celsus_v             | FP= 0/30 | dKey_max=+4.52 | dShf_max=+0.43 | hit4_max=0.186
+  B2b|N6000|de_enhg_1490               | FP= 0/30 | dKey_max=+4.94 | dShf_max=+0.15 | hit4_max=0.159
+  B2b|N6000|it14_tail                  | FP= 0/30 | dKey_max=+5.02 | dShf_max=+0.09 | hit4_max=0.408
+  B2b|N6000|latin_celsus_v             | FP= 0/30 | dKey_max=+4.47 | dShf_max=+0.12 | hit4_max=0.118
+  B3|N1200|de_enhg_1490                | FP= 0/30 | dKey_max=+4.52 | dShf_max=+0.17 | hit4_max=0.123
+  B3|N1200|it14_tail                   | FP= 0/30 | dKey_max=+5.01 | dShf_max=+0.21 | hit4_max=0.122
+  B3|N1200|latin_celsus_v              | FP= 0/30 | dKey_max=+4.92 | dShf_max=+0.23 | hit4_max=0.165
+  B3|N6000|de_enhg_1490                | FP= 0/30 | dKey_max=+5.01 | dShf_max=+0.14 | hit4_max=0.122
+  B3|N6000|it14_tail                   | FP= 0/30 | dKey_max=+5.15 | dShf_max=+0.10 | hit4_max=0.115
+  B3|N6000|latin_celsus_v              | FP= 0/30 | dKey_max=+4.99 | dShf_max=+0.21 | hit4_max=0.163
+  ModeA_mdl|N1200|de_enhg_1490         | FP= 3/30 | dKey_max=+5.78 | dShf_max=+0.13 | hit4_max=0.213
+  ModeA_mdl|N1200|it14_tail            | FP= 1/30 | dKey_max=+6.83 | dShf_max=+0.16 | hit4_max=0.250
+  ModeA_mdl|N1200|latin_celsus_v       | FP= 1/30 | dKey_max=+5.68 | dShf_max=+0.16 | hit4_max=0.300
+  ModeA_mdl|N6000|de_enhg_1490         | FP= 4/30 | dKey_max=+6.00 | dShf_max=+0.09 | hit4_max=0.600
+  ModeA_mdl|N6000|it14_tail            | FP= 0/30 | dKey_max=+7.05 | dShf_max=+0.12 | hit4_max=0.107
+  ModeA_mdl|N6000|latin_celsus_v       | FP= 1/30 | dKey_max=+5.69 | dShf_max=+0.07 | hit4_max=0.353
+  ModeA_slot_fsa|N1200|de_enhg_1490    | FP= 5/30 | dKey_max=+5.66 | dShf_max=+0.13 | hit4_max=0.241
+  ModeA_slot_fsa|N1200|it14_tail       | FP= 0/30 | dKey_max=+6.24 | dShf_max=+0.16 | hit4_max=0.071
+  ModeA_slot_fsa|N1200|latin_celsus_v  | FP= 2/30 | dKey_max=+5.37 | dShf_max=+0.14 | hit4_max=0.182
+  ModeA_slot_fsa|N6000|de_enhg_1490    | FP= 4/30 | dKey_max=+5.17 | dShf_max=+0.10 | hit4_max=0.206
+  ModeA_slot_fsa|N6000|it14_tail       | FP= 0/30 | dKey_max=+6.18 | dShf_max=+0.08 | hit4_max=0.082
+  ModeA_slot_fsa|N6000|latin_celsus_v  | FP= 1/30 | dKey_max=+5.33 | dShf_max=+0.13 | hit4_max=0.153
