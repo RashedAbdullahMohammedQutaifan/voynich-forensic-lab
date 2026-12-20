@@ -116,5 +116,5 @@ Experimental scripts, test harnesses, and technical documentation in this reposi
 ## Citation & License
 
 - **Citation Metadata:** [`CITATION.cff`](CITATION.cff) (`v1.0.0`, MIT)
-- **License:** [`LICENSE`](LICENSE) (MIT License, Copyright 2026 Rashed Qutaifan)
+- **License:** [`LICENSE`](LICENSE) (MIT License, Copyright 2026 Rashed Abdullah Qutaifan)
 - **Full Technical Archive:** [`docs/TECHNICAL_SUMMARY.md`](docs/TECHNICAL_SUMMARY.md)
