@@ -1,5 +1,7 @@
 # Voynich Forensic Lab (`v1.0.0`)
 
+[![DOI](https://zenodo.org/badge/github/1504518637.svg)](https://doi.org/10.5281/zenodo.25455728)
+
 Calibrated computational cryptanalysis, dual-transcription (`ZL3b-n` EVA & `v101`) physical/computer-vision controls, and mechanistic generative boundary testing on Beinecke MS 408 (the Voynich Manuscript). Every cryptanalytic and structural claim is gated by positive-control recovery calibration (`power = 0.90–1.00` on known historical ciphers), multi-null negative-control false-positive guards (`S4` Cardan, `S6` Markov-affix drift, and historical glossolalia `Sloane MS 3188`), exact `(k + 1) / (N + 1)` permutation bounds with Benjamini–Hochberg FDR, and SHA-256-tracked JSON/CSV artifacts across all five scribal hands (`H1–H5`).
 
 For the full engineering synthesis of the locked **E1–E4 baseline** and **Hunter Sprints 1–4.5**, see [`docs/TECHNICAL_SUMMARY.md`](docs/TECHNICAL_SUMMARY.md).
