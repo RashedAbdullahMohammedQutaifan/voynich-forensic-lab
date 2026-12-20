@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, scripts, or archived forensic outputs, please cite it using the metadata below."
 type: software
 title: "Voynich Forensic Lab: Calibrated Active Cryptanalysis, Mirage Quantification, and Physical/Mechanistic Audits of Beinecke MS 408"
-version: "1.0.0"
+version: "1.0.1"
 doi: 10.5281/zenodo.25455728
 date-released: "2026-12-20"
 url: "https://github.com/RashedAbdullahMohammedQutaifan/voynich-forensic-lab"
