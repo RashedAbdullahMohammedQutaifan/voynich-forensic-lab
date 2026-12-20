@@ -117,4 +117,5 @@ Experimental scripts, test harnesses, and technical documentation in this reposi
 
 - **Citation Metadata:** [`CITATION.cff`](CITATION.cff) (`v1.0.0`, MIT)
 - **License:** [`LICENSE`](LICENSE) (MIT License, Copyright 2026 Rashed Abdullah Qutaifan)
+- **Third-Party Notices & License Scope:** [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) — The MIT License in [`LICENSE`](LICENSE) applies exclusively to the original Python scripts, tests, derived experimental logs, figures, and documentation authored in this repository. All third-party transcriptions (`ZL3b-n`, `v101`), cipher reference tables (`Naibbe 2025`), historical control texts (including `CC-BY-NC-3.0-DE` DTAE *Kuchemaistrey 1490*), and manuscript thumbnails remain the property of their respective authors/institutions under their original attributions and terms detailed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 - **Full Technical Archive:** [`docs/TECHNICAL_SUMMARY.md`](docs/TECHNICAL_SUMMARY.md)
