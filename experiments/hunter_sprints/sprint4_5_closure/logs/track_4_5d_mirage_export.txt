@@ -1,0 +1,77 @@
+=== TRACK 4.5D — PROGRAMMATIC 'QUANTIFYING THE MIRAGE' MASTER TABLE EXPORT ===
+Runtime: 0.08s | Exported 8 verified rows -> experiments/hunter_sprints/sprint4_5_closure/logs/mirage_master_table.csv
+Provenance Rounding Audit (Guard #4): 14 checked, 2 minor display discrepancy(ies) flagged.
+
+--- PROVENANCE ROUNDING AUDIT (JSON EXACT vs EARLIER PROSE) ---
+  [MATCH] E3 D2e_SymMask S6 1s_Up95                     | JSON=22.32%   vs Prose=22.32%   | Exact match
+  [MATCH] E3 Sloane MS 3188 D2e_raw Z                   | JSON=+3.06    vs Prose=+3.06    | Exact match
+  [MATCH] E4.3 Guard B B2a 1-key chAcc                  | JSON=0.998    vs Prose=0.998    | Exact match
+  [MATCH] E4.3 Guard B B2a 5-key pooled chAcc           | JSON=0.023    vs Prose=0.023    | Exact match
+  [MATCH] E4.2 v101 disputed <=2px %                    | JSON=39.1%    vs Prose=39.1%    | Exact match
+  [FLAG ] E4.2 tok_ink_density photo2 R2 drop %         | JSON=-79.4%   vs Prose=-79.5%   | DISCREPANCY FLAGGED: JSON exact=-79.4% vs earlier prose=-79.5% (never silently reconciled)
+  [MATCH] E4.2 tok_ink_density photo4 R2 drop %         | JSON=-95.7%   vs Prose=-95.7%   | Exact match
+  [FLAG ] Sprint 4.1A CurB Z_GW min (all 6 LMs, LTR/RTL) | JSON=+3.6     vs Prose=+5.0     | DISCREPANCY FLAGGED: JSON exact=+3.6 vs earlier prose=+5.0 (never silently reconciled)
+  [MATCH] Sprint 4.1A CurB Z_GW max (all 6 LMs, LTR/RTL) | JSON=+7.4     vs Prose=+7.4     | Exact match
+  [MATCH] Sprint 4.1B S6 Arabic B3 cov3                 | JSON=0.282    vs Prose=0.282    | Exact match
+  [MATCH] Sprint 4.1B S6 Hebrew B3 cov3                 | JSON=0.343    vs Prose=0.343    | Exact match
+  [MATCH] Sprint 4.2 Anagram Neg max cov4               | JSON=0.616    vs Prose=0.616    | Exact match
+  [MATCH] Sprint 4.2 Anagram Neg max Z_hit4             | JSON=+46.8    vs Prose=+46.8    | Exact match
+  [MATCH] Sprint 4.2 Anagram Neg min glyph max_cov4 (vs prose 0.325) | JSON=0.325    vs Prose=0.325    | Exact match
+
+--- EXPORTED MIRAGE MASTER TABLE ROWS ---
+  [MIRAGE_01_PASSIVE_BULK_DISCRIMINATORS] Passive bulk cipher-vs-gibberish statistical discriminators (14 candidates, Dual-Negative Guard)
+    Power   : UNVERIFIED_POWER (0/14 pass 50-seed Dual-Negative Guard: 1s_Up95 <= 0.10 & |mean Z| < 1.0 on both S4 and S6)
+    Mirage  : D2e_SymMask on S6_markov: FP=6/50 (12.0%, 1s_Up95=22.32%, Z=+1.69±0.96); Sloane MS 3188 D2e_raw Z=+3.06
+    FP Guard: Strict guard survivors=0/14 (S4 FP=0/50, S6 FP=6/50)
+    Voynich : GATE_BLOCKED_BY_GUARD (UNVERIFIED_POWER; passive bulk feature-mining closed as non-identifiable)
+    Scope   : EVA ZL3b-n word boundaries; N_match=6,000; static S4 Cardan & S6 Markov-affix controls; rules out bulk statistical classification without a mechanism-specific decoder.
+    Source  : experiments/e3_visual_iconographic/step0_cache.json
+  [MIRAGE_02_GUARD_B_KEY_SWITCHING] Key-switched / multi-key Naibbe-class cipher pooled across sheets (Guard B)
+    Power   : Single-key N=1,200 bifolio B2a power=1.00 (chAcc=0.998) -> Pooled 5-key N=6,000 power=0.00 (chAcc=0.023)
+    Mirage  : Pooling 5 distinct keys collapses B2a key recovery by delta=+0.975 (0.998 -> 0.023); B1 drops 0.076 -> 0.029
+    FP Guard: 0/180 FP on B2a static gate (Guard B proves pooling destroys power rather than inflating FP)
+    Voynich : Mandatory Guard B scope boundary: single-key negative closures apply strictly to homogeneous static-key units (bifolios/hands/sections), NOT rapidly switching polyalphabetic/running-key ciphers
+    Scope   : Static-key vs 5-key sheet-switched S3 Naibbe (space-destroying); EVA word tokens; N=1,200 single-key vs N=6,000 pooled; dynamic/running-key ciphers remain UNVERIFIED_POWER.
+    Source  : experiments/e4_cryptanalysis/e4_3_cache.json
+  [MIRAGE_03_V101_GAPS_AND_PHOTOMETRIC_INK] v101 fine-split word boundaries & raw photometric ink-density hand discrimination (CV E4.2)
+    Power   : Medieval Latin high-res CV positive control passed primary 4-page gate=False & pooled 7-page gate=False; E1/E2 gap ICC=0.931
+    Mirage  : v101 disputed boundaries (n=530): 39.1% <= 2 px (mean=7.45 px vs consensus 20.99 px, ratio=0.355); Ink density Hand R^2 collapses 0.0672 -> 0.0138 (-79.4%) -> 0.0029 (-95.7%) after photo4 normalization; LOPLO Hand BalAcc 0.600 -> 0.331
+    FP Guard: OCR-zone contamination guard 12/12 blocked; photo4 double-residualization eliminates exposure FP (p=0.2727)
+    Voynich : NOT_SUPPORTED (ink-density hand signal is a photography/exposure artifact, -95.7% collapse; v101 disputed spaces sit at narrow intra-word/intermediate valleys)
+    Scope   : 67 Yale IIIF scans (44 physical leaves; 39 H1-H3 leaves for exposure OLS, H5 excluded); unified high-res box filter across EVA ZL3b-n and v101 word boundaries.
+    Source  : experiments/e4_cryptanalysis/e4_2_cache.json
+  [MIRAGE_04_STATIC_NAIBBE_AND_CHAR_SOLVERS] Static character, verbose homophonic (S1/S2), and Naibbe-2025 (S3) ciphers over European LMs (B1, B2a, B2b_v4, B3_v4, ModeA_mdl_v4)
+    Power   : B1/B2a power=1.00/1.00 (E4.3); B2b_v4 power=1.00 (Nlarge Lat/It14/Abbrev); B3_v4 power=0.90-1.00 (Nlarge Lat=1.00, It14=1.00, Abbrev=0.90); ModeA_mdl_v4 (N>=6,000) power=1.00 on S1/S2 Lat & Abbrev
+    Mirage  : Small-N=1,200 ModeA_mdl_v4 suffered 3/600 FP (blocked at N=1,200; 0/360 FP at N>=6,000); unconstrained dKey on S4/S6/Sloane reaches +5.72 bpc without Guard C
+    FP Guard: E4.3 B1/B2a: 0/180 & 0/180 FP; Sprint 2 B2b_v4+B3_v4: 0/1,200 FP; Sprint 3.0 ModeA (N>=6,000): 0/360 FP
+    Voynich : NOT_SUPPORTED (0/48 E4.4 B1/B2a, 0/60 Sprint 2 B2b_v4/B3_v4, 0/40 Sprint 3.0 ModeA_mdl_v4 N>=6,000 escalations across ZL3b-n & v101)
+    Scope   : Static-key only; European LMs (Latin Celsus V, 14c Italian, 1490 ENHG, Abbrev Latin); EVA ZL3b-n & v101 tokenization; B2b_v4/B3_v4 space-destroying (N>=6,000/Nlarge), ModeA space-preserving (N>=6,000); non-European B3 remains UNVERIFIED_POWER.
+    Source  : experiments/hunter_sprints/sprint2_fast_e5/logs/cal_sprint2_full.json; experiments/hunter_sprints/sprint2_fast_e5/logs/attack_voynich_sprint2.json; experiments/hunter_sprints/sprint3_nomenclator/logs/track_3_0_modea_large.json; experiments/e4_cryptanalysis/e4_4_cache.json
+  [MIRAGE_05_GWOT_NOMENCLATOR_MODULARITY] Whole-word Nomenclator (1:1 & 2:1, LTR & RTL, 6 European/Non-European LMs) & GWOT community-modularity mirage
+    Power   : Sprint 3.1 Euro 1:1/2:1 power=1.00-1.00 (100% across all positive cells); Sprint 4.1A RTL It14 + Arabic/Hebrew/Turkish power=16/16 (100%)
+    Mirage  : Currier B exhibits Z_GW=+3.6..+7.4 (Sprint 3.1 Euro LTR: +4.8..+7.8) equally across ALL 6 languages & BOTH reading orders (LTR/RTL); S6_markov alone hits Z_GW=+5.1..+5.5 purely from macro-section/folio modularity with flat syntax
+    FP Guard: Sprint 3.1: 0/90 FP; Sprint 4.1A: 0/30 FP (3-gate guard: Z_P, Z_S, Z_GW all exceeding S4/S6/Sloane ceilings)
+    Voynich : NOT_SUPPORTED (0/24 Sprint 3.1 LTR Euro escalations; 0/36 Sprint 4.1A RTL Euro & LTR/RTL Non-Euro primary escalations)
+    Scope   : Static-key whole-word nomenclator; top M <= 150 word types; EVA ZL3b-n & v101 word boundaries; space-preserving word tokenization; 6 tested LMs (Lat, It14, ENHG, Arabic, Hebrew, Turkish).
+    Source  : experiments/hunter_sprints/sprint3_nomenclator/logs/track_3_1_gwot_nomenclator.json; experiments/hunter_sprints/sprint4_showdown/logs/track_4_1_rtl_and_non_euro.json
+  [MIRAGE_06_ABJAD_ROOT_COV3] Semitic/Abjad triliteral root-coverage (cov3) mirage & non-European character/lattice ciphers (Arabic K=28, Hebrew K=22, Turkish K=23)
+    Power   : Space-preserving ModeA_mdl_v4_K: 3/3 non-Euro (+1/1 rev-word Lat) recovered (chAcc=0.853-0.985, gate=True); Space-destroying non-Euro B3_v4_K: 0/3 recovered at N=6,000 (chAcc=0.107-0.166) -> UNVERIFIED_POWER
+    Mirage  : Unconstrained Viterbi segmentation (B3_v4_K) on zero-language S6_markov hits cov3=0.282 (Arabic), 0.343 (Hebrew), 0.258 (Turkish) by slicing gibberish into dense 2-3 consonant roots
+    FP Guard: 0/3 ModeA_mdl_v4_K S6 FP & 0/3 B3_v4_K S6 FP under explicit S6 cov4+cov3+shuffle guard
+    Voynich : ModeA_mdl_v4_K: NOT_SUPPORTED (0/40 escalations across ZL3b-n & v101, LTR & RTL); Non-Euro B3_v4_K: UNVERIFIED_POWER (0/40 escalations, non-Euro S3 pos failed recovery)
+    Scope   : Static-key; EVA ZL3b-n & v101 tokenization; ModeA_mdl_v4_K space-preserving (calibrated, NOT_SUPPORTED); non-European space-destroying B3_v4_K explicitly UNVERIFIED_POWER.
+    Source  : experiments/hunter_sprints/sprint4_showdown/logs/track_4_1_rtl_and_non_euro.json
+  [MIRAGE_07_ANAGRAM_LEXICON_COV4] Within-word anagram / sorted-letter cipher (anagram_glyph & anagram_mdl across 6 LMs)
+    Power   : 30/30 (power=1.00; bagAcc=0.947-1.000 across Mono/Homo Latin & It14)
+    Mirage  : S4/S6/Sloane under anagram_glyph hit cov4=0.325-0.616 (max Z_hit4=+46.8) solely by mapping frequent ciphertext types onto high-yield anagram bags, while cross-word bigram syntax stays flat (max Z_bi=+4.30)
+    FP Guard: 0/150 FP (dual Z_hit4 + cross-word Z_bi guard)
+    Voynich : NOT_SUPPORTED (0/84 escalations across ZL3b-n & v101 x 6 LMs x glyph/mdl)
+    Scope   : Static-key within-word letter permutation (space-preserving word boundaries); EVA ZL3b-n & v101 tokenization; 6 tested LMs (Lat, It14, ENHG, Arabic, Hebrew, Turkish).
+    Source  : experiments/hunter_sprints/sprint4_showdown/logs/track_4_2_anagram_cipher.json
+  [MIRAGE_08_EDGE_LAG_AND_ALT2_KEY_CLOSURE] Un-locked line-edge 1D lag artifact (CurA_H1 L1), periodic k=2 alternating-key cipher, & S7 bucket-recycling overshoot
+    Power   : Pos_Alt2_S2_Latin continuous k=2: pooled chAcc=0.666 -> Even=0.977, Odd=0.985 (cal_pass=False)
+    Mirage  : Locking INIT/FINAL collapses CurA_H1 L1 from WL Z=+4.44 -> BODY-locked Z=+0.90 (q=0.5826); S7 fixed-bucket generator overshoots CurB S2 r_vis=+0.533 (MISS_OVERSHOOT) & S4 MH-OR=4.91 while collapsing GCC=0.579
+    FP Guard: Neg_S6_Markov demux FP=0/2; ModeA N>=6,000 0/360 FP; B3_v4 0/600 FP
+    Voynich : Alternating 2-key: ALTERNATING_2KEY_NOT_SUPPORTED (0/32 CurB Even/Odd escalations); H2_BioB BODY-locked Lag-2 survives (Z=+3.71, q=0.0180, SCRIBE_SPECIFIC_MEMORY); M_SlotFSA_v4_comb scores 2/4 (CurB) & 2/4 (CurA)
+    Scope   : Period-2 alternating static-key S2/S3 over Latin Celsus V & It14 (continuous & line-local parity, EVA ZL3b-n & v101); higher-order aperiodic/running-key ciphers remain UNVERIFIED_POWER.
+    Source  : experiments/hunter_sprints/sprint4_5_closure/logs/track_4_5a_lag_disentangle.json; experiments/hunter_sprints/sprint4_5_closure/logs/track_4_5b_periodic_gate.json; experiments/hunter_sprints/sprint4_5_closure/logs/track_4_5c_combinatorial_gauntlet.json

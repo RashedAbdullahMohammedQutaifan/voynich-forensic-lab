@@ -1,0 +1,57 @@
+==========================================================================================================================================
+HUNTER SPRINT 3 — TRACK 3.3: MARGIN-PRESSURE CONDITIONAL SUBSTITUTION PAIR MINING (CURRIER B FINAL vs BODY)
+Anchor Gate: BODY >= 15 & FINAL >= 5 | IPF 3-Way Null N_perms=1000 | Cal Controls OK=True | Runtime: 62.4s
+VERDICT: UNIFORM_GLOBAL_SUFFIX_TRUNCATION: Zero FDR-significant anchor-word substitutions (0/585 ZL3b, 0/512 v101) and non-significant 3-way IPF word interaction in BOTH ZL3b-n (G2_Z=+1.22, p = 0.110889 (k=110/1000); spec_Z=+0.69, p = 0.23976 (k=239/1000)) and v101 (G2_Z=+1.01, p = 0.153846 (k=153/1000); spec_Z=+1.58, p = 0.0599401 (k=59/1000)) — right-margin shift acts uniformly via global suffix transformation (-y/-dy/-in/-r/-l -> -m/-am/-p/-ap)
+==========================================================================================================================================
+
+  Corpus                     | Anc |   dLen | IPF_W Z | p_IPF_W     |  Spec_Z | p_Spec      | q_Spec | IPF_S1 Z | SigW_FDR | %Expl_S2
+  ----------------------------------------------------------------------------------------------------------------------------------------
+  Voy_ZL3b_CurrierB          |  94 | -0.281 |   +1.22 | p = 0.11088 |   +0.69 | p = 0.23976 | 0.2877 |    +2.41 |    0/585  |  43.9%
+  Voy_v101_CurrierB          |  86 | +0.006 |   +1.01 | p = 0.15384 |   +1.58 | p = 0.05994 | 0.0899 |    +2.53 |    0/512  |    NA
+  Celsus_Natural             |  52 | +0.007 |   +0.98 | p = 0.16483 |   +3.68 | p < 1/1001  | 0.0020 |    +1.21 |    0/273  |    NA
+  Pos_Celsus_UniformSuffix   |  52 | -0.211 |   +0.95 | p = 0.17682 |   +3.27 | p < 1/1001  | 0.0020 |    +2.20 |    0/269  | 119.9%
+  Pos_Celsus_ContextLexical  |  52 | -1.260 |   +1.78 | p = 0.03496 |  +23.32 | p < 1/1001  | 0.0020 |   +11.07 |   14/280  |  20.3%
+  Ctrl_S6_Markov             |  98 | +0.112 |   +1.66 | p = 0.04695 |   -2.05 | p = 0.97902 | 0.9790 |    +0.42 |    0/682  |  28.7%
+
+--- GLOBAL SUFFIX SHIFTS (FINAL - BODY, percentage points) ---
+  Voy_ZL3b_CurrierB:
+    1-char rising:  [('m', 16.94), ('g', 1.34), ('d', 0.71), ('i', 0.28), ('f', 0.12)] | falling: [('r', -5.81), ('y', -5.09), ('n', -4.79), ('l', -2.4), ('o', -0.58)]
+    2-char rising:  [('am', 14.45), ('ly', 4.37), ('ry', 2.73), ('om', 1.71), ('ky', 1.44)] | falling: [('ey', -7.57), ('dy', -6.31), ('in', -5.27), ('ar', -4.01), ('ol', -2.31)]
+  Voy_v101_CurrierB:
+    1-char rising:  [('p', 15.72), ('*', 2.06), ('P', 0.69), ('8', 0.51), ('Q', 0.34)] | falling: [('y', -5.56), ('e', -3.56), ('m', -3.16), ('o', -2.2), ('n', -1.2)]
+    2-char rising:  [('ap', 13.45), ('e9', 4.54), ('y9', 2.37), ('h9', 1.73), ('op', 1.68)] | falling: [('ay', -4.01), ('am', -3.27), ('c9', -3.23), ('C9', -2.82), ('89', -2.51)]
+  Pos_Celsus_UniformSuffix:
+    1-char rising:  [('b', 1.55), ('q', 1.32), ('i', 1.13), ('t', 0.95), ('d', 0.61)] | falling: [('e', -3.2), ('r', -1.29), ('x', -0.99), ('a', -0.56), ('s', -0.36)]
+    2-char rising:  [('am', 2.08), ('ns', 1.22), ('si', 0.9), ('im', 0.86), ('it', 0.73)] | falling: [('um', -5.5), ('us', -3.76), ('is', -2.9), ('ue', -1.78), ('ur', -1.04)]
+
+--- TOP CANDIDATE (anchor: long_body -> short_final) SUBSTITUTION PAIRS ---
+
+  [Pos_Celsus_ContextLexical] (n_word_fisher_q<0.05 = 14/280)
+    after 'et': 'cum' (L=3, B=0.033->F=0.000) -> 'qb' (L=2, B=0.000->F=0.569, cF=33, p=<0.0001, q=<0.0001, exLogOR=+4.80)
+    after 'est': 'quod' (L=4, B=0.037->F=0.000) -> 'qc' (L=2, B=0.000->F=0.375, cF=21, p=<0.0001, q=<0.0001, exLogOR=+4.52)
+    after 'in': 'quo' (L=3, B=0.050->F=0.035) -> 'qf' (L=2, B=0.000->F=0.552, cF=16, p=<0.0001, q=<0.0001, exLogOR=+4.53)
+    after 'p': 'iiii' (L=4, B=0.118->F=0.022) -> 'qd' (L=2, B=0.000->F=0.356, cF=16, p=<0.0001, q=<0.0001, exLogOR=+4.13)
+    after 'vel': 'etiam' (L=5, B=0.038->F=0.000) -> 'qg' (L=2, B=0.000->F=0.571, cF=16, p=<0.0001, q=<0.0001, exLogOR=+4.32)
+    after 'ex': 'his' (L=3, B=0.138->F=0.074) -> 'qh' (L=2, B=0.000->F=0.518, cF=14, p=<0.0001, q=<0.0001, exLogOR=+4.18)
+    after 'ad': 'sanitatem' (L=9, B=0.059->F=0.000) -> 'qp' (L=2, B=0.000->F=0.778, cF=14, p=<0.0001, q=<0.0001, exLogOR=+4.62)
+    after 'si': 'non' (L=3, B=0.034->F=0.000) -> 'ql' (L=2, B=0.000->F=0.518, cF=14, p=<0.0001, q=<0.0001, exLogOR=+4.06)
+
+  [Voy_ZL3b_CurrierB] (n_word_fisher_q<0.05 = 0/585)
+    after 'daiin': 'chedy' (L=5, B=0.036->F=0.028) -> 'otam' (L=4, B=0.000->F=0.111, cF=4, p=0.0002, q=0.1317, exLogOR=+0.80)
+    after 'or': 'aiin' (L=4, B=0.183->F=0.087) -> 'oly' (L=3, B=0.000->F=0.130, cF=3, p=0.0007, q=0.1938, exLogOR=+1.51)
+    after 'ol': 'chedy' (L=5, B=0.064->F=0.000) -> 'dam' (L=3, B=0.000->F=0.070, cF=3, p=0.0013, q=0.1938, exLogOR=+1.26)
+    after 'aiin': 'otar' (L=4, B=0.032->F=0.000) -> 'am' (L=2, B=0.000->F=0.059, cF=4, p=0.0013, q=0.1938, exLogOR=+0.23)
+    after 'qotal': 'shedy' (L=5, B=0.146->F=0.000) -> 'dar' (L=3, B=0.000->F=0.375, cF=3, p=0.0030, q=0.3556, exLogOR=+4.53)
+    after 'qokeedy': 'qokeedy' (L=7, B=0.068->F=0.000) -> 'lol' (L=3, B=0.004->F=0.079, cF=3, p=0.0068, q=0.6603, exLogOR=+0.69)
+    after 'qol': 'shedy' (L=5, B=0.083->F=0.000) -> 'chey' (L=4, B=0.025->F=0.286, cF=2, p=0.0242, q=1.0000, exLogOR=+4.22)
+    after 'qokedy': 'qokeedy' (L=7, B=0.062->F=0.000) -> 'dy' (L=2, B=0.008->F=0.080, cF=2, p=0.0456, q=1.0000, exLogOR=+1.30)
+
+  [Voy_v101_CurrierB] (n_word_fisher_q<0.05 = 0/512)
+    after 'am': 'ohae' (L=4, B=0.022->F=0.000) -> 'ap' (L=2, B=0.000->F=0.042, cF=4, p=0.0012, q=0.1184, exLogOR=-0.10)
+    after 'oe': '1c79' (L=4, B=0.018->F=0.000) -> '8ap' (L=3, B=0.000->F=0.052, cF=3, p=0.0014, q=0.1184, exLogOR=+1.00)
+    after '8ae': '2c89' (L=4, B=0.039->F=0.000) -> '79' (L=2, B=0.000->F=0.167, cF=3, p=0.0059, q=0.4312, exLogOR=+1.90)
+    after '4oe': '2c89' (L=4, B=0.035->F=0.000) -> '1c9' (L=3, B=0.028->F=0.286, cF=2, p=0.0261, q=1.0000, exLogOR=+3.50)
+    after '4okae': '3c89' (L=4, B=0.067->F=0.000) -> '8ay' (L=3, B=0.022->F=0.286, cF=2, p=0.0443, q=1.0000, exLogOR=+2.89)
+    after '2c89': '4oham' (L=5, B=0.049->F=0.000) -> '4oh9' (L=4, B=0.016->F=0.118, cF=2, p=0.0575, q=1.0000, exLogOR=+1.10)
+    after '4ohc89': '4ohc89' (L=6, B=0.055->F=0.000) -> '4ohae' (L=5, B=0.014->F=0.111, cF=2, p=0.0606, q=1.0000, exLogOR=+2.28)
+    after '1c79': '4ohan' (L=5, B=0.044->F=0.000) -> '7am' (L=3, B=0.007->F=0.074, cF=2, p=0.0723, q=1.0000, exLogOR=+0.86)

@@ -1,0 +1,99 @@
+==========================================================================================================================================
+HUNTER SPRINT 2 (FAST E5 TURBO) — STEP 2.2: MULTI-SEED QUALIFICATION GATE (10-SEED POS + 30-SEED NEG CLOPPER-PEARSON)
+Pos Seeds: 42..51 (10) | Neg Seeds: 42..71 (30) | N_large: 15000 | LMs: ['latin_celsus_v', 'it14_tail', 'de_enhg_1490', 'latin_abbrev_cons']
+Total Runs: 2000 | Runtime: 2376.8s | Parity PASS (<1e-9): True
+==========================================================================================================================================
+
+--- 1. MODE QUALIFICATION GATE (Pos Power > 0.50 AND 0/30 FP, exact 1s_Up95 <= 0.095 < 0.10 on EACH neg x 4 LMs) ---
+  ModeA_mdl_v4  | S1@6k=1.00 S2@6k=1.00 S2_abb@6k=1.00 S2@1.2k=1.00 | FP=3/600 (max_cell_1s_Up95=0.1953) | bifolios_1200=False | GATE_BLOCKED_UNVERIFIED_POWER
+  B2b_v4        | S3_Lat@15000=1.00 S3_It14@15000=1.00 S3_Abb@15000=1.00 (Lat@6k=1.00, It14@6k=1.00) | FP=0/600 (max_cell_1s_Up95=0.0950) | QUALIFIED_FOR_VOYNICH_STRIKE
+  B3_v4         | S3_Lat@15000=1.00 S3_It14@15000=1.00 S3_Abb@15000=0.90 (Lat@6k=0.50, It14@6k=1.00) | FP=0/600 (max_cell_1s_Up95=0.0950) | QUALIFIED_FOR_VOYNICH_STRIKE
+  QUALIFIED: ['B2b_v4', 'B3_v4'] | BLOCKED: ['ModeA_mdl_v4']
+
+--- 2. POSITIVE POWER SUMMARY (10-SEED MEAN +/- SD) ---
+  Mode         |     N | LM                | Scheme                       | chAcc (max)    |  bgF1 |   dKey |   dShf |  cov4 | Power
+  ----------------------------------------------------------------------------------------------------------------------------------
+  B2b_v4       | 15000 | it14_tail         | S3_naibbe_2025_official_it14 | 0.984 (0.988)  | 0.974 |  +5.78 |  +2.63 | 0.398 | 10/10 (1.00)
+  B2b_v4       | 15000 | latin_abbrev_cons | S3_latin_abbrev_cons         | 0.894 (0.910)  | 0.806 |  +3.24 |  +0.66 | 0.211 | 10/10 (1.00)
+  B2b_v4       | 15000 | latin_celsus_v    | S3_naibbe_2025_official      | 0.975 (0.982)  | 0.956 |  +5.08 |  +2.11 | 0.315 | 10/10 (1.00)
+  B2b_v4       |  6000 | it14_tail         | S3_naibbe_2025_official_it14 | 0.959 (0.967)  | 0.924 |  +5.75 |  +2.49 | 0.364 | 10/10 (1.00)
+  B2b_v4       |  6000 | latin_abbrev_cons | S3_latin_abbrev_cons         | 0.552 (0.648)  | 0.336 |  +2.86 |  +0.21 | 0.112 |  0/10 (0.00)
+  B2b_v4       |  6000 | latin_celsus_v    | S3_naibbe_2025_official      | 0.945 (0.956)  | 0.897 |  +4.92 |  +1.90 | 0.262 | 10/10 (1.00)
+  B3_v4        | 15000 | it14_tail         | S3_naibbe_2025_official_it14 | 0.902 (0.908)  | 0.876 |  +5.56 |  +2.24 | 0.333 | 10/10 (1.00)
+  B3_v4        | 15000 | latin_abbrev_cons | S3_latin_abbrev_cons         | 0.767 (0.801)  | 0.663 |  +3.43 |  +0.57 | 0.203 |  9/10 (0.90)
+  B3_v4        | 15000 | latin_celsus_v    | S3_naibbe_2025_official      | 0.854 (0.862)  | 0.813 |  +4.97 |  +1.75 | 0.257 | 10/10 (1.00)
+  B3_v4        |  6000 | it14_tail         | S3_naibbe_2025_official_it14 | 0.835 (0.865)  | 0.790 |  +5.37 |  +1.97 | 0.272 | 10/10 (1.00)
+  B3_v4        |  6000 | latin_abbrev_cons | S3_latin_abbrev_cons         | 0.390 (0.542)  | 0.235 |  +3.10 |  +0.13 | 0.129 |  0/10 (0.00)
+  B3_v4        |  6000 | latin_celsus_v    | S3_naibbe_2025_official      | 0.642 (0.748)  | 0.517 |  +4.51 |  +1.03 | 0.130 |  5/10 (0.50)
+  ModeA_mdl_v4 |  1200 | latin_abbrev_cons | S2_latin_abbrev_cons         | 0.932 (0.964)  | 0.950 |  +5.49 |  +0.06 | 0.225 | 10/10 (1.00)
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S1_monoalphabetic            | 1.000 (1.000)  | 1.000 |  +7.03 |  +0.04 | 0.446 | 10/10 (1.00)
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S2_verbose_homophonic        | 0.962 (0.986)  | 0.981 |  +6.94 |  +0.03 | 0.424 | 10/10 (1.00)
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S3_naibbe_2025_official      | 0.027 (0.040)  | 0.096 |  +4.96 |  +0.00 | 0.015 |  0/10 (0.00)
+  ModeA_mdl_v4 |  6000 | latin_abbrev_cons | S2_latin_abbrev_cons         | 0.929 (0.962)  | 0.954 |  +5.49 |  +0.07 | 0.202 | 10/10 (1.00)
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S1_monoalphabetic            | 1.000 (1.000)  | 1.000 |  +7.06 |  +0.04 | 0.372 | 10/10 (1.00)
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S2_verbose_homophonic        | 0.976 (0.993)  | 0.989 |  +7.02 |  +0.04 | 0.363 | 10/10 (1.00)
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S3_naibbe_2025_official      | 0.029 (0.035)  | 0.095 |  +4.91 |  +0.01 | 0.013 |  0/10 (0.00)
+
+--- 3. NEGATIVE ANTI-HALLUCINATION GATE (30 SEEDS EACH x 4 LMs; EXACT 1-SIDED 95% CLOPPER-PEARSON 1s_Up95) ---
+  Mode         |     N | LM                | Neg Scheme             |    FP | 1s_Up95 | FP_3M | dKey_max | dShf_max | cov4_max
+  ----------------------------------------------------------------------------------------------------------------------------
+  B2b_v4       | 15000 | de_enhg_1490      | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.45 |    +0.06 |    0.140
+  B2b_v4       | 15000 | de_enhg_1490      | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.51 |    +0.17 |    0.101
+  B2b_v4       | 15000 | it14_tail         | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.65 |    +0.06 |    0.037
+  B2b_v4       | 15000 | it14_tail         | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.74 |    +0.18 |    0.034
+  B2b_v4       | 15000 | latin_abbrev_cons | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.14 |    +0.04 |    0.146
+  B2b_v4       | 15000 | latin_abbrev_cons | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.19 |    +0.09 |    0.152
+  B2b_v4       | 15000 | latin_celsus_v    | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.71 |    +0.06 |    0.081
+  B2b_v4       | 15000 | latin_celsus_v    | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.70 |    +0.10 |    0.072
+  B2b_v4       |  4079 | de_enhg_1490      | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +3.70 |    +0.30 |    0.099
+  B2b_v4       |  4079 | it14_tail         | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +5.28 |    +0.11 |    0.425
+  B2b_v4       |  4079 | latin_abbrev_cons | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +3.40 |    +0.17 |    0.150
+  B2b_v4       |  4079 | latin_celsus_v    | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +4.88 |    +0.09 |    0.131
+  B2b_v4       |  6000 | de_enhg_1490      | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.58 |    +0.06 |    0.119
+  B2b_v4       |  6000 | de_enhg_1490      | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.51 |    +0.20 |    0.107
+  B2b_v4       |  6000 | it14_tail         | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.79 |    +0.07 |    0.057
+  B2b_v4       |  6000 | it14_tail         | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.67 |    +0.17 |    0.038
+  B2b_v4       |  6000 | latin_abbrev_cons | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.24 |    +0.04 |    0.149
+  B2b_v4       |  6000 | latin_abbrev_cons | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.21 |    +0.09 |    0.151
+  B2b_v4       |  6000 | latin_celsus_v    | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.84 |    +0.09 |    0.091
+  B2b_v4       |  6000 | latin_celsus_v    | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.74 |    +0.16 |    0.074
+  B3_v4        | 15000 | de_enhg_1490      | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.53 |    +0.06 |    0.086
+  B3_v4        | 15000 | de_enhg_1490      | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +4.08 |    +0.23 |    0.128
+  B3_v4        | 15000 | it14_tail         | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.53 |    +0.05 |    0.027
+  B3_v4        | 15000 | it14_tail         | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +4.08 |    +0.22 |    0.040
+  B3_v4        | 15000 | latin_abbrev_cons | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.23 |    +0.04 |    0.147
+  B3_v4        | 15000 | latin_abbrev_cons | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.41 |    +0.07 |    0.170
+  B3_v4        | 15000 | latin_celsus_v    | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.99 |    +0.05 |    0.150
+  B3_v4        | 15000 | latin_celsus_v    | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +4.12 |    +0.22 |    0.091
+  B3_v4        |  4079 | de_enhg_1490      | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +3.49 |    +0.08 |    0.092
+  B3_v4        |  4079 | it14_tail         | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +3.78 |    +0.09 |    0.047
+  B3_v4        |  4079 | latin_abbrev_cons | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +3.18 |    +0.08 |    0.131
+  B3_v4        |  4079 | latin_celsus_v    | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +3.77 |    +0.09 |    0.073
+  B3_v4        |  6000 | de_enhg_1490      | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.41 |    +0.10 |    0.098
+  B3_v4        |  6000 | de_enhg_1490      | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.99 |    +0.21 |    0.126
+  B3_v4        |  6000 | it14_tail         | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.60 |    +0.10 |    0.029
+  B3_v4        |  6000 | it14_tail         | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.93 |    +0.29 |    0.043
+  B3_v4        |  6000 | latin_abbrev_cons | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.24 |    +0.08 |    0.156
+  B3_v4        |  6000 | latin_abbrev_cons | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.39 |    +0.07 |    0.164
+  B3_v4        |  6000 | latin_celsus_v    | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +3.70 |    +0.09 |    0.099
+  B3_v4        |  6000 | latin_celsus_v    | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +3.92 |    +0.22 |    0.094
+  ModeA_mdl_v4 |  1200 | de_enhg_1490      | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.72 |    +0.11 |    0.103
+  ModeA_mdl_v4 |  1200 | de_enhg_1490      | S6_markov_affix_drift  |  1/30 |  0.1486 |  0/30 |    +5.87 |    +0.13 |    0.154
+  ModeA_mdl_v4 |  1200 | it14_tail         | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.58 |    +0.08 |    0.074
+  ModeA_mdl_v4 |  1200 | it14_tail         | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +5.90 |    +0.10 |    0.067
+  ModeA_mdl_v4 |  1200 | latin_abbrev_cons | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.38 |    +0.09 |    0.069
+  ModeA_mdl_v4 |  1200 | latin_abbrev_cons | S6_markov_affix_drift  |  2/30 |  0.1953 |  0/30 |    +5.49 |    +0.07 |    0.161
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.27 |    +0.07 |    0.062
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +5.51 |    +0.11 |    0.126
+  ModeA_mdl_v4 |  4079 | de_enhg_1490      | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +5.05 |    +0.07 |    0.026
+  ModeA_mdl_v4 |  4079 | it14_tail         | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +5.06 |    +0.09 |    0.008
+  ModeA_mdl_v4 |  4079 | latin_abbrev_cons | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +4.75 |    +0.08 |    0.058
+  ModeA_mdl_v4 |  4079 | latin_celsus_v    | Sloane_MS3188          |  0/30 |  0.0950 |  0/30 |    +4.45 |    +0.09 |    0.010
+  ModeA_mdl_v4 |  6000 | de_enhg_1490      | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.43 |    +0.04 |    0.086
+  ModeA_mdl_v4 |  6000 | de_enhg_1490      | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +5.72 |    +0.07 |    0.138
+  ModeA_mdl_v4 |  6000 | it14_tail         | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.51 |    +0.02 |    0.055
+  ModeA_mdl_v4 |  6000 | it14_tail         | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +5.69 |    +0.07 |    0.057
+  ModeA_mdl_v4 |  6000 | latin_abbrev_cons | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.24 |    +0.04 |    0.048
+  ModeA_mdl_v4 |  6000 | latin_abbrev_cons | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +5.30 |    +0.04 |    0.119
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S4_cardan_slot_table   |  0/30 |  0.0950 |  0/30 |    +5.21 |    +0.03 |    0.044
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S6_markov_affix_drift  |  0/30 |  0.0950 |  0/30 |    +5.39 |    +0.05 |    0.067

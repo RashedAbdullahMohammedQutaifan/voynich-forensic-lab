@@ -1,0 +1,215 @@
+==========================================================================================================================================
+HUNTER SPRINT 3 — TRACK 3.1: GPU ENTROPIC GROMOV-WASSERSTEIN NOMENCLATOR ALIGNMENT (GTX 1660 Ti sm_75)
+Torch 2.14.1+cu126 | NVIDIA GeForce GTX 1660 Ti (sm_75) | bmm_diff=1.53e-05 | asym_GW_grad_diff=1.19e-07
+M=150 (sens M=100) | Restarts=64 | Chosen alpha_freq=0.02 | Cal Gate PASS=True | Runtime: 804.3s
+VERDICT: NOT_SUPPORTED (0/24 Voynich targets escalated across ZL3b-n & v101 x 3 LMs; positive calibration power=1.00 Lat1K / 1.00 Hom2 / 1.00 It14)
+==========================================================================================================================================
+
+--- 1. SMOKE SEED=42 alpha_freq AUDIT (PURE alpha=0.00 SIDE-BY-SIDE; HOMOPHONE GUARD) ---
+  alpha_0.00: Lat1K top1_sh=0.059 (top5=0.157, Zp=+4.1, Zs=+8.0) | Hom2 top1_sh=0.083 (top5=0.181, Zp=+5.4, Zs=+7.5) | It14 top1_sh=0.531 (top5=0.663, Zp=+7.9, Zs=+21.7)
+  alpha_0.02: Lat1K top1_sh=0.118 (top5=0.196, Zp=+4.4, Zs=+8.0) | Hom2 top1_sh=0.083 (top5=0.194, Zp=+5.6, Zs=+8.1) | It14 top1_sh=0.520 (top5=0.663, Zp=+8.0, Zs=+22.2)
+  alpha_0.05: Lat1K top1_sh=0.059 (top5=0.176, Zp=+4.5, Zs=+14.0) | Hom2 top1_sh=0.056 (top5=0.292, Zp=+4.7, Zs=+8.1) | It14 top1_sh=0.531 (top5=0.653, Zp=+8.1, Zs=+22.3)
+
+--- 2. 10-SEED CALIBRATION SUMMARY (SEEDS 42..51; POSITIVES vs NEGATIVE ANTI-HALLUCINATION CEILINGS) ---
+  Group|Corpus                         | Target LM       | Sds | Top1/Top5 (Sh)  | dBpt_P (Z)     | dBpt_S (Z)     | dGW (Z)         | Gate
+  --------------------------------------------------------------------------------------------------------------------------------------
+  NEG|S4_cardan_slot_table             | de_enhg_1490    |  10 |       NA        | +0.044 (+2.0)  | -0.001 (-0.1)  | +0.0545 (+2.5)  |  0/10
+  NEG|S4_cardan_slot_table             | it14_tail       |  10 |       NA        | +0.063 (+2.6)  | +0.008 (+0.5)  | +0.0732 (+2.2)  |  0/10
+  NEG|S4_cardan_slot_table             | latin_celsus_v  |  10 |       NA        | +0.040 (+1.9)  | +0.007 (+0.4)  | +0.0505 (+1.7)  |  0/10
+  NEG|S6_markov_affix_drift            | de_enhg_1490    |  10 |       NA        | +0.153 (+3.2)  | +0.039 (+2.1)  | +0.0758 (+3.7)  |  0/10
+  NEG|S6_markov_affix_drift            | it14_tail       |  10 |       NA        | +0.179 (+2.4)  | +0.021 (+1.2)  | +0.0777 (+2.4)  |  0/10
+  NEG|S6_markov_affix_drift            | latin_celsus_v  |  10 |       NA        | +0.154 (+2.9)  | +0.045 (+2.6)  | +0.0772 (+2.6)  |  0/10
+  NEG|Sloane_MS3188                    | de_enhg_1490    |  10 |       NA        | +0.027 (+0.8)  | +0.016 (+0.9)  | +0.0036 (+0.1)  |  0/10
+  NEG|Sloane_MS3188                    | it14_tail       |  10 |       NA        | +0.057 (+1.1)  | +0.024 (+1.4)  | +0.0160 (+0.3)  |  0/10
+  NEG|Sloane_MS3188                    | latin_celsus_v  |  10 |       NA        | +0.035 (+1.1)  | +0.015 (+0.8)  | +0.0235 (+0.5)  |  0/10
+  POS|Pos_Nom_It14_1Key                | it14_tail       |  10 | 0.52/0.66 (98)  | +1.131 (+7.7)  | +0.704 (+22.3) | +0.3297 (+7.8)  | 10/10
+  POS|Pos_Nom_Latin_1Key               | latin_celsus_v  |  10 | 0.12/0.20 (51)  | +0.300 (+4.7)  | +0.118 (+7.8)  | +0.2710 (+6.3)  | 10/10
+  POS|Pos_Nom_Latin_Homophonic2        | latin_celsus_v  |  10 | 0.05/0.19 (72)  | +0.186 (+5.4)  | +0.118 (+8.3)  | +0.2186 (+5.5)  | 10/10
+
+--- 3. NEGATIVE CONTROL CEILINGS PER TARGET LM (MAX OVER 30 RUNS: S4 + S6 + SLOANE) ---
+  latin_celsus_v  : dBpt_perm_max=+0.2416 (Z_max=+4.0) | dBpt_shuf_max=+0.0761 (Z_max=+3.9) | dGW_max=+0.13182 (Z_max=+5.1) | self_gate_FP=0/30
+  it14_tail       : dBpt_perm_max=+0.2256 (Z_max=+3.5) | dBpt_shuf_max=+0.0415 (Z_max=+2.4) | dGW_max=+0.11765 (Z_max=+3.7) | self_gate_FP=0/30
+  de_enhg_1490    : dBpt_perm_max=+0.2008 (Z_max=+4.3) | dBpt_shuf_max=+0.0674 (Z_max=+3.7) | dGW_max=+0.09683 (Z_max=+4.7) | self_gate_FP=0/30
+
+--- 4. BLIND VOYNICH GWOT STRIKE (ZL3b-n & v101 x 3 TARGET LMs) ---
+  Unit                     |     N | Target LM      | Sds | dBpt_P (negMax)   |   Z_P | dBpt_S (negMax)   |   Z_S | dGW (negMax)        |  Z_GW | Status
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Voy_ZL3b_CurrierA_full   | 11294 | de_enhg_1490   |   1 | +0.136 (+0.201)   |  +2.9 | -0.001 (+0.067)   |  -0.1 | +0.0476 (+0.0968)   |  +1.6 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_CurrierA_full   | 11294 | it14_tail      |   5 | +0.202 (+0.226)   |  +3.4 | +0.033 (+0.042)   |  +2.4 | +0.1343 (+0.1177)   |  +2.8 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_CurrierA_full   | 11294 | latin_celsus_v |   5 | +0.146 (+0.242)   |  +3.1 | +0.017 (+0.076)   |  +1.2 | +0.0416 (+0.1318)   |  +0.9 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_CurrierB_full   | 23270 | de_enhg_1490   |   5 | +0.157 (+0.201)   |  +4.6 | +0.024 (+0.067)   |  +2.1 | +0.2020 (+0.0968)   |  +7.8 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_CurrierB_full   | 23270 | it14_tail      |   5 | +0.130 (+0.226)   |  +3.3 | +0.020 (+0.042)   |  +1.7 | +0.1990 (+0.1177)   |  +5.5 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_CurrierB_full   | 23270 | latin_celsus_v |   1 | +0.032 (+0.242)   |  +1.1 | -0.010 (+0.076)   |  -0.9 | +0.1646 (+0.1318)   |  +5.0 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_Q13_Bio_B       |  6811 | de_enhg_1490   |   1 | +0.178 (+0.201)   |  +3.0 | +0.035 (+0.067)   |  +1.2 | +0.0500 (+0.0968)   |  +2.2 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_Q13_Bio_B       |  6811 | it14_tail      |   1 | +0.166 (+0.226)   |  +2.5 | +0.017 (+0.042)   |  +0.7 | +0.0222 (+0.1177)   |  +0.7 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_Q13_Bio_B       |  6811 | latin_celsus_v |   5 | +0.199 (+0.242)   |  +3.6 | +0.059 (+0.076)   |  +2.2 | +0.0564 (+0.1318)   |  +1.7 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_Q20_Starred_B   | 10389 | de_enhg_1490   |   5 | +0.125 (+0.201)   |  +3.9 | +0.020 (+0.067)   |  +1.0 | +0.1375 (+0.0968)   |  +5.2 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_Q20_Starred_B   | 10389 | it14_tail      |   5 | +0.106 (+0.226)   |  +3.2 | +0.020 (+0.042)   |  +1.2 | +0.1446 (+0.1177)   |  +3.3 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_ZL3b_Q20_Starred_B   | 10389 | latin_celsus_v |   5 | +0.127 (+0.242)   |  +4.3 | +0.018 (+0.076)   |  +1.0 | +0.0969 (+0.1318)   |  +2.5 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_CurrierA_full   | 11540 | de_enhg_1490   |   5 | +0.158 (+0.201)   |  +3.4 | +0.014 (+0.067)   |  +0.9 | +0.1173 (+0.0968)   |  +3.7 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_CurrierA_full   | 11540 | it14_tail      |   1 | +0.183 (+0.226)   |  +2.6 | +0.009 (+0.042)   |  +0.6 | +0.0855 (+0.1177)   |  +1.9 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_CurrierA_full   | 11540 | latin_celsus_v |   1 | +0.041 (+0.242)   |  +0.8 | -0.012 (+0.076)   |  -0.9 | +0.0414 (+0.1318)   |  +0.9 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_CurrierB_full   | 24727 | de_enhg_1490   |   1 | +0.061 (+0.201)   |  +1.6 | +0.014 (+0.067)   |  +1.3 | +0.1187 (+0.0968)   |  +4.8 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_CurrierB_full   | 24727 | it14_tail      |   1 | +0.044 (+0.226)   |  +1.0 | +0.028 (+0.042)   |  +2.7 | +0.1745 (+0.1177)   |  +4.9 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_CurrierB_full   | 24727 | latin_celsus_v |   5 | +0.042 (+0.242)   |  +0.9 | +0.042 (+0.076)   |  +3.5 | +0.1721 (+0.1318)   |  +5.3 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_Q13_Bio_B       |  7178 | de_enhg_1490   |   5 | +0.164 (+0.201)   |  +3.8 | +0.013 (+0.067)   |  +0.5 | +0.0469 (+0.0968)   |  +2.0 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_Q13_Bio_B       |  7178 | it14_tail      |   1 | +0.134 (+0.226)   |  +2.8 | +0.031 (+0.042)   |  +1.2 | +0.0483 (+0.1177)   |  +1.4 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_Q13_Bio_B       |  7178 | latin_celsus_v |   5 | +0.147 (+0.242)   |  +3.8 | +0.025 (+0.076)   |  +1.0 | +0.1019 (+0.1318)   |  +2.8 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_Q20_Starred_B   | 11315 | de_enhg_1490   |   5 | +0.119 (+0.201)   |  +4.2 | +0.046 (+0.067)   |  +2.6 | +0.1805 (+0.0968)   |  +6.0 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_Q20_Starred_B   | 11315 | it14_tail      |   5 | +0.157 (+0.226)   |  +4.3 | +0.072 (+0.042)   |  +4.3 | +0.1787 (+0.1177)   |  +3.8 | NOT_SUPPORTED_BELOW_CEILING
+  Voy_v101_Q20_Starred_B   | 11315 | latin_celsus_v |   5 | +0.149 (+0.242)   |  +5.3 | +0.035 (+0.076)   |  +2.1 | +0.2683 (+0.1318)   |  +6.0 | NOT_SUPPORTED_BELOW_CEILING
+
+--- 5. M = 100 SENSITIVITY CHECK (seed = 42) ---
+  Pos_Nom_Latin_1Key|latin_celsus_v     : top1_sh=0.128, top5_sh=0.282, dBpt_P=+0.311 (Z=+4.4) | dBpt_S=+0.155 (Z=+11.6) | dGW=+0.2286 (Z=+4.9)
+  Pos_Nom_Latin_Homophonic2|latin_celsus_v: top1_sh=0.019, top5_sh=0.231, dBpt_P=+0.101 (Z=+3.6) | dBpt_S=+0.089 (Z=+6.4) | dGW=+0.1116 (Z=+2.4)
+  Pos_Nom_It14_1Key|it14_tail           : top1_sh=0.581, top5_sh=0.730, dBpt_P=+0.957 (Z=+6.2) | dBpt_S=+0.624 (Z=+20.0) | dGW=+0.3339 (Z=+7.0)
+  S6_markov|latin_celsus_v              : dBpt_P=+0.101 (Z=+2.2) | dBpt_S=+0.036 (Z=+2.0) | dGW=+0.0685 (Z=+2.3)
+  Voy_ZL3b_CurrierB_full|latin_celsus_v : dBpt_P=+0.139 (Z=+4.2) | dBpt_S=+0.042 (Z=+3.8) | dGW=+0.2006 (Z=+5.7)
+  Voy_ZL3b_CurrierB_full|it14_tail      : dBpt_P=+0.077 (Z=+2.0) | dBpt_S=+0.002 (Z=+0.2) | dGW=+0.2103 (Z=+5.9)
+  Voy_ZL3b_CurrierB_full|de_enhg_1490   : dBpt_P=+0.112 (Z=+3.5) | dBpt_S=+0.014 (Z=+1.2) | dGW=+0.2209 (Z=+6.8)
+
+--- 6. VERBATIM TOP-25 ALIGNED WORD PAIRS & FIRST-5 HELD-OUT DECODED LINES (ZERO CHERRY-PICKING) ---
+
+[POSITIVE CONTROL: Pos_Nom_It14_1Key|it14_tail]
+  PAIRS: 1:faaian->e*(gt=e) | 2:kachean->con*(gt=con) | 3:okkor->di*(gt=di) | 4:oteeey->a*(gt=a) | 5:taaiar->togli*(gt=togli)
+  PAIRS: 6:lktoor->in*(gt=in) | 7:orar->o*(gt=o) | 8:kakeky->poi*(gt=poi) | 9:ckhaial->la*(gt=la) | 10:kaay->carne*(gt=carne)
+  PAIRS: 11:oraiam->metti(gt=poni) | 12:ckhcheeey->bene*(gt=bene) | 13:aroiin->per(gt=et) | 14:oteein->spezie*(gt=spezie) | 15:taoan->che*(gt=che)
+  PAIRS: 16:shker->il(gt=ova) | 17:tacheshy->de*(gt=de) | 18:lkeaiin->le*(gt=le) | 19:fateam->uno(gt=acqua) | 20:oktes->lardo(gt=oglio)
+  PAIRS: 21:areeky->poco*(gt=poco) | 22:paeeiin->ova(gt=sale) | 23:sakoshy->del*(gt=del) | 24:dashes->si*(gt=si) | 25:aliin->zaffarano*(gt=zaffarano)
+  L0: CT=faaian kaaior faaian oteeey lkeaiin kaaiaiin dashe -> DEC=e [kaaior] e a le [kaaiaiin] si [oreey] nella detto | GT=e simili e a le quali si conviene il detto
+  L1: CT=ckhchedy faaian oroeeor okkor taaior kachean oteei -> DEC=[ckhchedy] e [oroeeor] di [taaior] con spezie se tu | GT=savore e succhio di melangole con spezie se tu
+  L2: CT=otaiey taaiar pachey orkey ytteaiin areeky okkor a -> DEC=vuoli togli pane [orkey] un poco di zaffarano che | GT=vuoli togli pane abbrusticato un poco di zaffarano che
+  L3: CT=dateaiin saaieey oteein faaian qody arol faaian ck -> DEC=non [saaieey] spezie e [qody] [arol] e [ckhoeer] per quantita | GT=non colori spezie e fegati triti e pesti nel mortaio
+  L4: CT=faaian paoeel kachean taoeeol orar daaiiin faaian  -> DEC=e distempera con pepe o pentola e [tateiin] [cthaal] | GT=e distempera con aceto o vino e bruodo predetto
+
+[POSITIVE CONTROL: Pos_Nom_Latin_1Key|latin_celsus_v]
+  PAIRS: 1:faaian->est(gt=et) | 2:kachean->in*(gt=in) | 3:okkor->et(gt=cum) | 4:oteeey->ex*(gt=ex) | 5:lktoor->quae(gt=ad)
+  PAIRS: 6:taaiar->p(gt=aceto) | 7:kakeky->non(gt=est) | 8:orar->his(gt=vino) | 9:kaay->sed(gt=contra) | 10:ckhcheeey->quoque*(gt=quoque)
+  PAIRS: 11:ckhaial->p(gt=melle) | 12:oteein->quod(gt=vel) | 13:tacheshy->etiam(gt=si) | 14:taoan->sunt(gt=item) | 15:sakoshy->id(gt=eius)
+  PAIRS: 16:lkeaiin->autem(gt=aut) | 17:dashes->ut*(gt=ut) | 18:oraiam->eo(gt=aqua) | 19:shker->a(gt=vocant) | 20:oktes->si(gt=quae)
+  PAIRS: 21:aroiin->ad(gt=semen) | 22:fateam->si(gt=non) | 23:ytcheol->iii(gt=ac) | 24:yktein->ubi(gt=sucus) | 25:qotoin->aut(gt=etiam)
+  L0: CT=lkky kachean ckhteol shiin ckhaiam daoeeky artechy -> DEC=[lkky] in [ckhteol] sic [ckhaiam] [daoeeky] [artechy] [aleear] aut | GT=praeterquam in balineis ita liberatum incommodo omni quin etiam
+  L1: CT=ytoeeam aroy faear saaiam paoeean sael otaity kach -> DEC=[ytoeeam] [aroy] [faear] [saaiam] habet aceto [otaity] [kacheey] [ar | GT=inveni apud auctores caput inlitum ea destillationem anno toto
+  L2: CT=fateam otaty otkes oloor ortoan fatoal dakeol shal -> DEC=si [otaty] [otkes] ab [ortoan] [fatoal] [dakeol] parte | GT=non sentire oculos tamen hebetare putatur coriandri inter
+  L3: CT=oloeeshy fateam shaiy oleeal cthtoty kaoeeeey cthc -> DEC=[oloeeshy] si [shaiy] [oleeal] ea [kaoeeeey] [cthchey] [saeoiin] sed | GT=silvestria non invenitur praecipuum esse constat aegyptium valet 
+  L4: CT=dakody olteaiin chachy paeeiin otteor shker ytteai -> DEC=contrita primum [chachy] potest [otteor] a fit [chteiin] haec est | GT=serpentium genus unum quod amphisbaenis vocant potum inpositumque
+
+[POSITIVE CONTROL: Pos_Nom_Latin_Homophonic2|latin_celsus_v]
+  PAIRS: 1:kachean->est(gt=et) | 2:faaian->sunt(gt=et) | 3:oteeey->in*(gt=in) | 4:okkor->si(gt=in) | 5:taaiar->quod(gt=cum)
+  PAIRS: 6:lktoor->p(gt=cum) | 7:kakeky->ex*(gt=ex) | 8:kaay->b(gt=ad) | 9:orar->ex*(gt=ex) | 10:ckhaial->quae(gt=ad)
+  PAIRS: 11:shker->quoque*(gt=quoque) | 12:oteein->his(gt=aceto) | 13:tacheshy->quibus(gt=vino) | 14:ckhcheeey->p(gt=aceto) | 15:lkeaiin->vero(gt=est)
+  PAIRS: 16:ytcheol->et(gt=vel) | 17:aroiin->c(gt=contra) | 18:dashes->iiii(gt=melle) | 19:sakoshy->habet(gt=melle) | 20:fateam->sed(gt=contra)
+  PAIRS: 21:oraiam->neque(gt=est) | 22:taoan->id(gt=vino) | 23:daeoty->debet(gt=esse) | 24:alshein->ea(gt=si) | 25:dateaiin->non(gt=sic)
+  L0: CT=tatoy okkor shtoor alair chkedy pator kaaeey ortei -> DEC=[tatoy] si [shtoor] se [chkedy] [pator] [kaaeey] [orteiin] ante | GT=praeterquam in balineis ita liberatum incommodo omni quin etiam
+  L1: CT=pakel lkar okteaiin taer otal lkedy shsheaiin qoke -> DEC=[pakel] [lkar] [okteaiin] [taer] murrae [lkedy] [shsheaiin] [qokeol] | GT=inveni apud auctores caput inlitum ea destillationem anno toto
+  L2: CT=kaety lkchel choeeor ckhoeeey tatoar aroiin lkkoty -> DEC=ulcus [lkchel] [choeeor] [ckhoeeey] [tatoar] c [lkkoty] magis | GT=non sentire oculos tamen hebetare putatur coriandri inter
+  L3: CT=taaichy qoody paol saaky daeoty chr aly ykeey aroi -> DEC=[taaichy] medicamenta [paol] [saaky] debet [chr] cui [ykeey] c | GT=silvestria non invenitur praecipuum esse constat aegyptium valet 
+  L4: CT=olkody saeeey cheeshy paoeean yteoin shoin dakody  -> DEC=squamae quid [cheeshy] tamen [yteoin] parte sit [chtoan] quia sunt | GT=serpentium genus unum quod amphisbaenis vocant potum inpositumque
+
+[NEGATIVE CONTROL: S4_cardan_slot_table|latin_celsus_v]
+  PAIRS: 1:qoedy->est(1.00) | 2:qoaiin->si(0.57) | 3:chedy->et(1.00) | 4:qoar->ex(0.50) | 5:chaiin->autem(0.66)
+  PAIRS: 6:qoain->in(1.00) | 7:qoeey->ex(1.00) | 8:qoeedy->sunt(1.00) | 9:char->in(0.68) | 10:qoal->est(1.00)
+  PAIRS: 11:shedy->quoque(1.00) | 12:qoey->non(1.00) | 13:qool->ad(0.78) | 14:cheedy->quae(1.00) | 15:shaiin->vero(0.87)
+  PAIRS: 16:chain->habet(0.66) | 17:okedy->si(0.95) | 18:cheey->et(1.00) | 19:sheey->quam(0.82) | 20:chal->autem(0.33)
+  PAIRS: 21:chol->quod(1.00) | 22:oedy->haec(0.67) | 23:shain->tamen(0.60) | 24:chey->cum(1.00) | 25:shal->etiam(0.97)
+  L0: CT=chkain chaiin tkeedy qoedy shedy oain shedy oain d -> DEC=[chkain] autem [tkeedy] est quoque vino quoque vino iam [ykor]
+  L1: CT=ded qokeey shkedy doy dchain qoedy dam poty oeey d -> DEC=viii qua quid [doy] [dchain] est per [poty] esse medicamentis
+  L2: CT=qoeky chkeedy chchal qoteo shoy shchey otkol chtey -> DEC=medicamentum semen [chchal] [qoteo] aridae [shchey] [otkol] [chtey]
+  L3: CT=qocheky qoshain qoed oal ychal dtol chaiin qokey c -> DEC=[qocheky] [qoshain] ac nam [ychal] [dtol] autem [qokey] eius
+  L4: CT=okor oal chedy qokeey choty qochedy qotar shedy qo -> DEC=idem nam et qua nonnumquam resinae eaque quoque ad
+
+[NEGATIVE CONTROL: S6_markov_affix_drift|latin_celsus_v]
+  PAIRS: 1:or->si(0.59) | 2:ol->est(1.00) | 3:chedy->in(1.00) | 4:oiin->et(1.00) | 5:ar->sed(0.72)
+  PAIRS: 6:al->et(0.30) | 7:chey->sunt(0.90) | 8:aiin->etiam(0.77) | 9:shedy->ex(1.00) | 10:shey->autem(0.87)
+  PAIRS: 11:cheedy->vel(0.99) | 12:ain->non(1.00) | 13:oin->aut(1.00) | 14:dy->quae(1.00) | 15:cheey->quoque(0.87)
+  PAIRS: 16:char->id(1.00) | 17:r->c(0.63) | 18:chal->ut(0.82) | 19:l->ad(0.94) | 20:okedy->vero(0.93)
+  PAIRS: 21:chor->potest(0.73) | 22:sheedy->cum(1.00) | 23:sheey->vel(0.53) | 24:chol->quidem(0.62) | 25:qokdy->p(1.00)
+  L0: CT=ar key deor shkey rar chkedy qolor shaky qoshedy q -> DEC=sed fere [deor] [shkey] [rar] [chkedy] [qolor] [shaky] argenti cerae
+  L1: CT=or oin shey ol cheey shol aiin ol toin -> DEC=si aut autem est quoque tum etiam est [toin]
+  L2: CT=qoshey lr qoshey qotam tor chey shoin -> DEC=[qoshey] [lr] [qoshey] [qotam] [tor] sunt sic
+  L3: CT=or aktedy dal qopdy om kar y qooiinr -> DEC=si [aktedy] [dal] [qopdy] eius [kar] deinde [qooiinr]
+  L4: CT=otedy qodar oly lr oiin chedy qotedy sey ser eor a -> DEC=donec [qodar] pars [lr] et in contrita is [ser] ac sed
+
+[NEGATIVE CONTROL: Sloane_MS3188|latin_celsus_v]
+  PAIRS: 1:a->sunt(0.71) | 2:na->est(1.00) | 3:pa->quod(1.00) | 4:oh->et(1.00) | 5:ar->si(1.00)
+  PAIRS: 6:al->ad(0.99) | 7:ma->p(1.00) | 8:ga->quae(0.34) | 9:da->id(1.00) | 10:dan->in(0.72)
+  PAIRS: 11:gem->non(1.00) | 12:vax->quoque(0.97) | 13:van->etiam(0.91) | 14:or->et(0.67) | 15:ah->ex(0.99)
+  PAIRS: 16:o->tamen(0.53) | 17:dah->in(1.00) | 18:ne->quae(0.97) | 19:ges->haec(0.67) | 20:ax->aut(0.66)
+  PAIRS: 21:vor->vel(1.00) | 22:se->ea(0.84) | 23:ox->deinde(0.76) | 24:ge->habet(0.74) | 25:nax->cum(0.61)
+  L0: CT=vorts vmrod val manqh noh sam naga vrbrast lurvand -> DEC=olei [vmrod] arida [manqh] [noh] [sam] [naga] [vrbrast] [lurvandax]
+  L1: CT=vpplod dam zurtax loa an avarn nar gemplicabnadah  -> DEC=[vpplod] quibus [zurtax] [loa] [an] [avarn] [nar] [gemplicabnadah] [
+  L2: CT=nooa babna ampha dum nonsap vrs daluah marsaqual o -> DEC=[nooa] [babna] resina [dum] [nonsap] [vrs] [daluah] [marsaqual] [orm
+  L3: CT=nabath sabaothal netma vol sempra isch laue ondeh  -> DEC=[nabath] [sabaothal] [netma] [vol] [sempra] [isch] [laue] [ondeh] [n
+  L4: CT=semblax or mansa macapal vngenel vorsepax vrsabada -> DEC=[semblax] et [mansa] [macapal] [vngenel] [vorsepax] [vrsabada] [noxa
+
+[VOYNICH: Voy_ZL3b_CurrierB_full|latin_celsus_v (Z_P=+1.1, Z_S=-0.9, Z_GW=+5.0)]
+  PAIRS: 1:chedy->sunt(0.74) | 2:shedy->est(1.00) | 3:ol->in(0.64) | 4:aiin->p(1.00) | 5:daiin->et(1.00)
+  PAIRS: 6:qokeedy->si(1.00) | 7:qokedy->sed(0.76) | 8:or->p(0.53) | 9:qokain->etiam(0.82) | 10:qokeey->id(0.92)
+  PAIRS: 11:chey->quoque(0.85) | 12:qokaiin->quod(1.00) | 13:ar->singulorum(1.00) | 14:dar->et(0.53) | 15:shey->in(0.43)
+  PAIRS: 16:qokal->non(1.00) | 17:otedy->aut(0.22) | 18:okaiin->quae(1.00) | 19:y->ex(1.00) | 20:dal->autem(1.00)
+  PAIRS: 21:qol->neque(0.60) | 22:qokar->vero(0.74) | 23:al->murrae(0.63) | 24:chdy->eadem(0.55) | 25:dy->ulcus(0.41)
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al ar qo -> DEC=[salkeedy] alia vel [rky] quoque [okeeo] [chr] murrae singulorum si 
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lkar aii -> DEC=[qockhedy] [qokeechy] [qotchey] [chtar] singulorum [chkeey] omnia p 
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qokeey qo -> DEC=[sheotchedy] [shedain] [shkeyqokeaiin] [shkeody] id si [chkal] per
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain cho lk -> DEC=[dsheeoteey] [qokeeo] quo [keey] [tear] [qoteey] circa [cho] [lkeeed
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal keeodal  -> DEC=[qoeeeo] nitri ii singulorum in [keey] [lkair] [cheda] [chkal] [keeo
+
+[VOYNICH: Voy_ZL3b_CurrierB_full|it14_tail (Z_P=+3.3, Z_S=+1.7, Z_GW=+5.5)]
+  PAIRS: 1:chedy->e(1.00) | 2:shedy->e(1.00) | 3:ol->di(1.00) | 4:aiin->de(0.73) | 5:daiin->nel(0.76)
+  PAIRS: 6:qokeedy->con(1.00) | 7:qokedy->zaffarano(0.63) | 8:or->che(1.00) | 9:qokain->in(0.89) | 10:qokeey->togli(1.00)
+  PAIRS: 11:chey->il(0.60) | 12:qokaiin->fa(0.83) | 13:ar->si(0.99) | 14:dar->o(1.00) | 15:shey->poi(0.99)
+  PAIRS: 16:qokal->bene(1.00) | 17:otedy->lardo(0.60) | 18:okaiin->per(0.93) | 19:y->la(1.00) | 20:dal->et(0.76)
+  PAIRS: 21:qol->da(0.19) | 22:qokar->mettivi(0.49) | 23:al->uccelli(0.60) | 24:chdy->polli(0.41) | 25:dy->detto(0.48)
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al ar qo -> DEC=[salkeedy] grasso su [rky] il [okeeo] [chr] uccelli si con zaffarano
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lkar aii -> DEC=[qockhedy] [qokeechy] [qotchey] [chtar] si [chkeey] secondo de e tog
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qokeey qo -> DEC=[sheotchedy] [shedain] [shkeyqokeaiin] [shkeody] togli con [chkal] p
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain cho lk -> DEC=[dsheeoteey] [qokeeo] vuoli [keey] [tear] [qoteey] quantita [cho] [l
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal keeodal  -> DEC=[qoeeeo] non tu si di [keey] [lkair] [cheda] [chkal] [keeodal] [eees
+
+[VOYNICH: Voy_ZL3b_CurrierB_full|de_enhg_1490 (Z_P=+4.6, Z_S=+2.1, Z_GW=+7.8)]
+  PAIRS: 1:chedy->und(0.68) | 2:shedy->und(1.00) | 3:ol->ein(1.00) | 4:aiin->uon(1.00) | 5:daiin->oder(1.00)
+  PAIRS: 6:qokeedy->es(1.00) | 7:qokedy->saltz(0.55) | 8:or->item(0.73) | 9:qokain->in(1.00) | 10:qokeey->sie(1.00)
+  PAIRS: 11:chey->die(1.00) | 12:qokaiin->das(0.92) | 13:ar->machen(0.68) | 14:dar->zu(1.00) | 15:shey->dz(1.00)
+  PAIRS: 16:qokal->uuol(1.00) | 17:otedy->mit(1.00) | 18:okaiin->der(1.00) | 19:y->so(1.00) | 20:dal->darein(0.59)
+  PAIRS: 21:qol->schon(0.65) | 22:qokar->auch(0.46) | 23:al->man(1.00) | 24:chdy->dy(0.70) | 25:dy->uuein(0.69)
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al ar qo -> DEC=[salkeedy] sy in [rky] die [okeeo] [chr] man machen es saltz mach [q
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lkar aii -> DEC=[qockhedy] [qokeechy] [qotchey] [chtar] machen [chkeey] alss uon und
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qokeey qo -> DEC=[sheotchedy] [shedain] [shkeyqokeaiin] [shkeody] sie es [chkal] eine
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain cho lk -> DEC=[dsheeoteey] [qokeeo] so [keey] [tear] [qoteey] umb [cho] [lkeeedy] 
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal keeodal  -> DEC=[qoeeeo] essen uuiltu machen ein [keey] [lkair] [cheda] [chkal] [kee
+
+[VOYNICH: Voy_v101_CurrierB_full|latin_celsus_v (Z_P=+0.9, Z_S=+3.5, Z_GW=+5.3)]
+  PAIRS: 1:oe->in(1.00) | 2:am->p(1.00) | 3:1c89->est(1.00) | 4:oy->cerae(0.53) | 5:ay->singulorum(0.88)
+  PAIRS: 6:8am->quoque(0.79) | 7:1c9->sunt(1.00) | 8:4ohan->etiam(0.83) | 9:2c89->est(0.99) | 10:4oham->et(1.00)
+  PAIRS: 11:ae->turis(0.63) | 12:4ohC9->sed(0.94) | 13:4ohc89->neque(0.49) | 14:8ay->ad(0.94) | 15:9->ex(1.00)
+  PAIRS: 16:4ohae->quod(0.86) | 17:e->quae(1.00) | 18:1c79->b(0.60) | 19:4oe->non(1.00) | 20:89->et(0.89)
+  PAIRS: 21:s->habet(0.57) | 22:y->ex(0.46) | 23:2c9->ut(0.94) | 24:4ohC89->si(1.00) | 25:oham->autem(0.99)
+  L0: CT=saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79  -> DEC=[saehC89] [ehcc89] quaedam ex [h9] sunt [ohCo] [1y] turis singulorum
+  L1: CT=4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4o -> DEC=[4oHc79] [4ohC19] [4ok1c9] [1kaY] singulorum [1hcc9] [ehay] p est ma
+  L2: CT=2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1 -> DEC=[2cok1c8(] [2c8] his [2hc9] [4ohccM] [2kco79] sed [4ohcc79] [1hae] p
+  L3: CT=82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c -> DEC=[82ccokC9] [4ohcco] quae [hC(] [kcay] [4okC9] eius [1oehd79] [e1c179
+  L4: CT=4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 -> DEC=[4odo] [T] his singulorum [oehcc9] [ehan] [1c8a] [1hae] [hCo8ae] [ds
+
+[VOYNICH: Voy_v101_Q20_Starred_B|it14_tail (Z_P=+4.3, Z_S=+4.3, Z_GW=+3.8)]
+  PAIRS: 1:am->e(1.00) | 2:ay->con(1.00) | 3:ae->togli(0.81) | 4:e->del(0.74) | 5:oe->spezie(0.62)
+  PAIRS: 6:4ohC9->che(0.98) | 7:1c9->di(1.00) | 8:1c89->la(1.00) | 9:8am->poi(0.98) | 10:4oham->a(0.46)
+  PAIRS: 11:an->e(1.00) | 12:9->fa(0.89) | 13:oham->per(1.00) | 14:oy->zaffarano(0.52) | 15:4ohan->o(1.00)
+  PAIRS: 16:y->lardo(0.70) | 17:o->col(0.83) | 18:4o->nel(0.82) | 19:1oe->su(0.85) | 20:okam->li(0.50)
+  PAIRS: 21:ohC9->si(1.00) | 22:1c79->de(1.00) | 23:2c89->di(0.58) | 24:1co->cocere(0.92) | 25:2c9->polli(0.77)
+  L0: CT=9ham ae hay ohan 4o ham 1Ahaz ohay ae 1co89 4ohay  -> DEC=[9ham] togli pepe carne nel latte [1Ahaz] mangiare togli li uno mett
+  L1: CT=oehC9 e1C9 eoay 1cos -> DEC=[oehC9] [e1C9] [eoay] [1cos]
+  L2: CT=kohay9 eh1c9 ehcc89 okc9 g1coe 4oj1c9 Koe ogam oe  -> DEC=[kohay9] [eh1c9] testi fine [g1coe] [4oj1c9] [Koe] [ogam] spezie [hC
+  L3: CT=ohm ae hC19 4okCoe okay ay ok1c9 okam ae okam okoe -> DEC=[ohm] togli [hC19] [4okCoe] distempera con [ok1c9] li togli li [okoe
+  L4: CT=91Co e 1Co aehC89 -> DEC=[91Co] del tuorla [aehC89]
+
+[VOYNICH: Voy_v101_Q20_Starred_B|latin_celsus_v (Z_P=+5.3, Z_S=+2.1, Z_GW=+6.0)]
+  PAIRS: 1:am->est(1.00) | 2:ay->id(0.71) | 3:ae->quod(0.85) | 4:e->in(1.00) | 5:oe->quoque(0.76)
+  PAIRS: 6:4ohC9->p(1.00) | 7:1c9->et(1.00) | 8:1c89->ex(1.00) | 9:8am->aut(0.72) | 10:4oham->sunt(1.00)
+  PAIRS: 11:an->est(0.51) | 12:9->sed(1.00) | 13:oham->c(0.57) | 14:oy->non(1.00) | 15:4ohan->quae(1.00)
+  PAIRS: 16:y->his(0.60) | 17:o->ut(0.92) | 18:4o->ad(0.99) | 19:1oe->etiam(1.00) | 20:okam->ac(0.50)
+  PAIRS: 21:ohC9->iii(0.76) | 22:1c79->vel(0.28) | 23:2c89->haec(0.45) | 24:1co->neque(0.82) | 25:2c9->cum(1.00)
+  L0: CT=9ham ae hay ohan 4o ham 1Ahaz ohay ae 1co89 4ohay  -> DEC=[9ham] quod quaedam vel ad ulcus [1Ahaz] at quod post sit ubi [ehe] 
+  L1: CT=oehC9 e1C9 eoay 1cos -> DEC=[oehC9] [e1C9] [eoay] [1cos]
+  L2: CT=kohay9 eh1c9 ehcc89 okc9 g1coe 4oj1c9 Koe ogam oe  -> DEC=[kohay9] [eh1c9] sebi croci [g1coe] [4oj1c9] [Koe] [ogam] quoque [hC
+  L3: CT=ohm ae hC19 4okCoe okay ay ok1c9 okam ae okam okoe -> DEC=[ohm] quod [hC19] [4okCoe] si id [ok1c9] ac quod ac [okoe] [4oko89] 
+  L4: CT=91Co e 1Co aehC89 -> DEC=[91Co] in quid [aehC89]

@@ -1,0 +1,246 @@
+=== TRACK 4.5B — CONDITIONAL PERIODIC / ALTERNATING-KEY GATE (k = 2..8) ===
+Runtime: 171.7s | N_perms=1000 | Seed=42
+Verdict: ALTERNATING_2KEY_NOT_SUPPORTED
+Trigger: hard=True (4.5A_Lag2=True, 4.5B_k2=True, phases=['continuous_stream', 'line_local_body'])
+Pos_Alt2_S2_Latin Periodicity Sanity (cont k=2): ICw Z=+102.26, JSDw Z=+72.96, SciPy diff=1.76e-12
+
+--- PART 1: PERIODICITY SCAN (k = 2..8, WITHIN_LINE_BODY_LOCKED 1,000 PERMS) ---
+  ZL3b_H2_BioB       [continuous_stream] k=2:ICwZ=+3.7(q=0.021),JSDwZ=+1.3(q=0.221),JSDaZ=+1.1(q=0.577) | k=3:ICwZ=+0.1(q=0.476),JSDwZ=-0.7(q=0.862),JSDaZ=+0.8(q=0.577) | k=4:ICwZ=+2.2(q=0.068),JSDwZ=+1.8(q=0.112),JSDaZ=-0.5(q=0.680) | k=5:ICwZ=+0.8(q=0.292),JSDwZ=-0.3(q=0.831),JSDaZ=-0.0(q=0.578) | k=6:ICwZ=+1.1(q=0.259),JSDwZ=+0.5(q=0.528),JSDaZ=+0.1(q=0.578) | k=7:ICwZ=-1.3(q=0.906),JSDwZ=-1.7(q=0.955),JSDaZ=+0.5(q=0.577) | k=8:ICwZ=+2.0(q=0.068),JSDwZ=+2.0(q=0.112),JSDaZ=+0.4(q=0.577)
+  ZL3b_H2_BioB       [line_local_body  ] k=2:ICwZ=+1.9(q=0.057),JSDwZ=+0.9(q=0.334),JSDaZ=-0.4(q=0.649) | k=3:ICwZ=-0.1(q=0.516),JSDwZ=-0.4(q=0.704),JSDaZ=+0.0(q=0.636) | k=4:ICwZ=+1.4(q=0.098),JSDwZ=+1.0(q=0.334),JSDaZ=+2.1(q=0.115) | k=5:ICwZ=+2.5(q=0.019),JSDwZ=-0.5(q=0.704),JSDaZ=+2.5(q=0.077) | k=6:ICwZ=+1.8(q=0.057),JSDwZ=+0.2(q=0.600),JSDaZ=-0.4(q=0.649) | k=7:ICwZ=+2.9(q=0.017),JSDwZ=+1.0(q=0.334),JSDaZ=+1.5(q=0.177) | k=8:ICwZ=+2.8(q=0.017),JSDwZ=+0.8(q=0.334),JSDaZ=+1.2(q=0.201)
+  ZL3b_H3_StarB      [continuous_stream] k=2:ICwZ=+0.2(q=0.586),JSDwZ=+0.6(q=0.503),JSDaZ=-0.5(q=0.793) | k=3:ICwZ=+3.0(q=0.035),JSDwZ=-0.0(q=0.503),JSDaZ=+0.7(q=0.793) | k=4:ICwZ=-0.4(q=0.635),JSDwZ=+0.0(q=0.503),JSDaZ=-0.7(q=0.793) | k=5:ICwZ=+1.3(q=0.173),JSDwZ=+0.4(q=0.503),JSDaZ=-0.4(q=0.793) | k=6:ICwZ=+1.3(q=0.173),JSDwZ=+1.1(q=0.497),JSDaZ=-0.3(q=0.793) | k=7:ICwZ=+1.4(q=0.173),JSDwZ=+1.2(q=0.497),JSDaZ=+1.2(q=0.793) | k=8:ICwZ=-0.2(q=0.635),JSDwZ=+0.4(q=0.503),JSDaZ=-0.8(q=0.793)
+  ZL3b_H3_StarB      [line_local_body  ] k=2:ICwZ=+1.4(q=0.091),JSDwZ=+0.5(q=0.328),JSDaZ=+2.7(q=0.015) | k=3:ICwZ=+1.5(q=0.090),JSDwZ=+1.6(q=0.066),JSDaZ=+2.8(q=0.013) | k=4:ICwZ=+2.8(q=0.017),JSDwZ=+1.7(q=0.055),JSDaZ=+5.0(q=0.002) | k=5:ICwZ=+2.1(q=0.040),JSDwZ=+2.8(q=0.014),JSDaZ=+4.5(q=0.002) | k=6:ICwZ=+2.0(q=0.056),JSDwZ=+2.5(q=0.014),JSDaZ=+2.7(q=0.013) | k=7:ICwZ=+2.6(q=0.019),JSDwZ=+2.2(q=0.028),JSDaZ=+2.3(q=0.018) | k=8:ICwZ=+4.7(q=0.007),JSDwZ=+2.8(q=0.014),JSDaZ=+5.3(q=0.002)
+  ZL3b_CurrierB_full [continuous_stream] k=2:ICwZ=+2.8(q=0.042),JSDwZ=+0.7(q=0.979),JSDaZ=+0.2(q=0.488) | k=3:ICwZ=+0.9(q=0.327),JSDwZ=-2.0(q=0.979),JSDaZ=+0.6(q=0.488) | k=4:ICwZ=+0.4(q=0.359),JSDwZ=-1.8(q=0.979),JSDaZ=+0.0(q=0.488) | k=5:ICwZ=+0.0(q=0.473),JSDwZ=-0.9(q=0.979),JSDaZ=+0.5(q=0.488) | k=6:ICwZ=+0.7(q=0.327),JSDwZ=-1.0(q=0.979),JSDaZ=+1.3(q=0.488) | k=7:ICwZ=+0.7(q=0.327),JSDwZ=+0.3(q=0.979),JSDaZ=+0.0(q=0.488) | k=8:ICwZ=+1.8(q=0.136),JSDwZ=-0.3(q=0.979),JSDaZ=+0.3(q=0.488)
+  ZL3b_CurrierB_full [line_local_body  ] k=2:ICwZ=+3.8(q=0.003),JSDwZ=+0.5(q=0.314),JSDaZ=+3.9(q=0.002) | k=3:ICwZ=+2.3(q=0.024),JSDwZ=+1.3(q=0.122),JSDaZ=+3.4(q=0.001) | k=4:ICwZ=+4.2(q=0.002),JSDwZ=+2.5(q=0.021),JSDaZ=+5.8(q=0.001) | k=5:ICwZ=+4.1(q=0.002),JSDwZ=+3.3(q=0.007),JSDaZ=+5.8(q=0.001) | k=6:ICwZ=+3.7(q=0.003),JSDwZ=+2.2(q=0.021),JSDaZ=+4.3(q=0.001) | k=7:ICwZ=+4.1(q=0.002),JSDwZ=+3.2(q=0.007),JSDaZ=+4.5(q=0.002) | k=8:ICwZ=+5.3(q=0.002),JSDwZ=+3.9(q=0.007),JSDaZ=+6.5(q=0.001)
+  v101_H2_BioB       [continuous_stream] k=2:ICwZ=+0.0(q=0.818),JSDwZ=-1.3(q=0.914),JSDaZ=-0.8(q=0.792) | k=3:ICwZ=+0.6(q=0.660),JSDwZ=+0.2(q=0.914),JSDaZ=+0.3(q=0.792) | k=4:ICwZ=-1.2(q=0.950),JSDwZ=-1.2(q=0.914),JSDaZ=-0.8(q=0.792) | k=5:ICwZ=+0.9(q=0.660),JSDwZ=+0.4(q=0.914),JSDaZ=+0.6(q=0.792) | k=6:ICwZ=+0.5(q=0.660),JSDwZ=-0.2(q=0.914),JSDaZ=-0.1(q=0.792) | k=7:ICwZ=-1.6(q=0.950),JSDwZ=-0.6(q=0.914),JSDaZ=-0.2(q=0.792) | k=8:ICwZ=-0.3(q=0.890),JSDwZ=-0.9(q=0.914),JSDaZ=-0.0(q=0.792)
+  v101_H2_BioB       [line_local_body  ] k=2:ICwZ=+2.7(q=0.069),JSDwZ=+0.8(q=0.312),JSDaZ=+0.1(q=0.506) | k=3:ICwZ=+1.3(q=0.098),JSDwZ=+1.0(q=0.312),JSDaZ=+1.4(q=0.309) | k=4:ICwZ=+1.8(q=0.069),JSDwZ=+0.9(q=0.312),JSDaZ=-0.3(q=0.592) | k=5:ICwZ=+1.8(q=0.069),JSDwZ=+0.5(q=0.317),JSDaZ=+1.1(q=0.309) | k=6:ICwZ=+1.7(q=0.071),JSDwZ=+0.6(q=0.312),JSDaZ=+0.3(q=0.506) | k=7:ICwZ=+1.7(q=0.069),JSDwZ=+0.6(q=0.312),JSDaZ=+1.4(q=0.309) | k=8:ICwZ=+2.1(q=0.069),JSDwZ=+1.2(q=0.312),JSDaZ=+0.9(q=0.309)
+  v101_H3_StarB      [continuous_stream] k=2:ICwZ=+2.8(q=0.030),JSDwZ=+0.6(q=0.341),JSDaZ=+0.3(q=0.439) | k=3:ICwZ=+0.1(q=0.434),JSDwZ=+1.1(q=0.259),JSDaZ=+1.7(q=0.128) | k=4:ICwZ=+3.9(q=0.007),JSDwZ=+1.3(q=0.259),JSDaZ=+1.1(q=0.214) | k=5:ICwZ=+1.6(q=0.106),JSDwZ=+1.1(q=0.259),JSDaZ=+2.5(q=0.066) | k=6:ICwZ=+1.5(q=0.106),JSDwZ=+1.3(q=0.259),JSDaZ=+1.1(q=0.214) | k=7:ICwZ=+0.9(q=0.216),JSDwZ=+0.5(q=0.341),JSDaZ=+2.1(q=0.066) | k=8:ICwZ=+3.4(q=0.010),JSDwZ=+0.2(q=0.411),JSDaZ=-0.5(q=0.692)
+  v101_H3_StarB      [line_local_body  ] k=2:ICwZ=-0.6(q=0.726),JSDwZ=-1.7(q=0.966),JSDaZ=-0.4(q=0.637) | k=3:ICwZ=+2.0(q=0.055),JSDwZ=+1.2(q=0.619),JSDaZ=+1.3(q=0.240) | k=4:ICwZ=+2.5(q=0.033),JSDwZ=-0.1(q=0.619),JSDaZ=+0.5(q=0.341) | k=5:ICwZ=+1.9(q=0.055),JSDwZ=-0.1(q=0.619),JSDaZ=+0.5(q=0.341) | k=6:ICwZ=+0.6(q=0.307),JSDwZ=+0.3(q=0.619),JSDaZ=+1.0(q=0.264) | k=7:ICwZ=+2.8(q=0.028),JSDwZ=+0.5(q=0.619),JSDaZ=+1.3(q=0.240) | k=8:ICwZ=+2.7(q=0.028),JSDwZ=+0.6(q=0.619),JSDaZ=+1.3(q=0.240)
+  v101_CurrierB_full [continuous_stream] k=2:ICwZ=+1.3(q=0.134),JSDwZ=+0.7(q=0.601),JSDaZ=-0.8(q=0.801) | k=3:ICwZ=-0.4(q=0.642),JSDwZ=-0.4(q=0.740),JSDaZ=+0.0(q=0.692) | k=4:ICwZ=+2.0(q=0.134),JSDwZ=+0.7(q=0.601),JSDaZ=+0.7(q=0.692) | k=5:ICwZ=+1.5(q=0.134),JSDwZ=+1.7(q=0.385),JSDaZ=+2.3(q=0.077) | k=6:ICwZ=+1.0(q=0.186),JSDwZ=+0.0(q=0.699),JSDaZ=-0.0(q=0.692) | k=7:ICwZ=+1.3(q=0.134),JSDwZ=+0.1(q=0.699),JSDaZ=+0.1(q=0.692) | k=8:ICwZ=+1.5(q=0.134),JSDwZ=-1.1(q=0.882),JSDaZ=-0.4(q=0.766)
+  v101_CurrierB_full [line_local_body  ] k=2:ICwZ=+1.9(q=0.034),JSDwZ=-0.5(q=0.700),JSDaZ=+0.3(q=0.353) | k=3:ICwZ=+3.0(q=0.009),JSDwZ=+2.0(q=0.065),JSDaZ=+1.4(q=0.136) | k=4:ICwZ=+3.3(q=0.007),JSDwZ=+1.3(q=0.149),JSDaZ=+1.6(q=0.126) | k=5:ICwZ=+2.5(q=0.010),JSDwZ=-0.1(q=0.628),JSDaZ=+1.0(q=0.199) | k=6:ICwZ=+1.8(q=0.046),JSDwZ=+1.0(q=0.228),JSDaZ=+1.0(q=0.199) | k=7:ICwZ=+3.7(q=0.007),JSDwZ=+1.9(q=0.065),JSDaZ=+3.0(q=0.017) | k=8:ICwZ=+3.5(q=0.007),JSDwZ=+2.3(q=0.056),JSDaZ=+3.1(q=0.007)
+  CTRL_Celsus_V_Latin [continuous_stream] k=2:ICwZ=+1.1(q=0.877),JSDwZ=+0.8(q=0.636),JSDaZ=-0.8(q=0.963) | k=3:ICwZ=-0.4(q=0.877),JSDwZ=+1.0(q=0.636),JSDaZ=+1.2(q=0.741) | k=4:ICwZ=-0.4(q=0.877),JSDwZ=+0.3(q=0.636),JSDaZ=-1.0(q=0.963) | k=5:ICwZ=-1.1(q=0.877),JSDwZ=-0.7(q=0.746),JSDaZ=-1.7(q=0.963) | k=6:ICwZ=-0.0(q=0.877),JSDwZ=+0.6(q=0.636),JSDaZ=+0.5(q=0.963) | k=7:ICwZ=+0.6(q=0.877),JSDwZ=-0.6(q=0.746),JSDaZ=-1.5(q=0.963) | k=8:ICwZ=-1.0(q=0.877),JSDwZ=-0.1(q=0.746),JSDaZ=-0.7(q=0.963)
+  CTRL_Celsus_V_Latin [line_local_body  ] k=2:ICwZ=-0.3(q=0.893),JSDwZ=-0.4(q=0.921),JSDaZ=-1.4(q=0.913) | k=3:ICwZ=-0.7(q=0.893),JSDwZ=-1.0(q=0.921),JSDaZ=-0.7(q=0.913) | k=4:ICwZ=+0.2(q=0.893),JSDwZ=+0.1(q=0.921),JSDaZ=-0.5(q=0.913) | k=5:ICwZ=-0.6(q=0.893),JSDwZ=-0.8(q=0.921),JSDaZ=-0.0(q=0.913) | k=6:ICwZ=-0.6(q=0.893),JSDwZ=-1.4(q=0.921),JSDaZ=-0.3(q=0.913) | k=7:ICwZ=-0.3(q=0.893),JSDwZ=-0.4(q=0.921),JSDaZ=-0.1(q=0.913) | k=8:ICwZ=-2.1(q=0.989),JSDwZ=-0.8(q=0.921),JSDaZ=-0.3(q=0.913)
+
+--- PART 2: CALIBRATED 2-KEY ALTERNATING SOLVER & VERBATIM FIRST-5 HELD-OUT LINES ---
+  Cal Pass=False | Pooled chAcc=0.666 -> Even chAcc=0.977, Odd chAcc=0.985 | Neg S6 FP=0/2 | Voynich Escalated=0/32
+  [cal_pos_pooled ] ModeA_mdl_v4 | Pos_Alt2_S2_Latin_Pooled                   | latin_celsus_v | dKey=+4.545(Z=+7.96) cov4=0.113(Z=+396.79, NA) dShf=+0.004(Z=+0.39) chAcc=0.666 gate=False
+    L0: CT=chpo erydyrotamafaary nafapadasaicthoty ckhsaery i -> DEC=et rinatas calidum gtr si pipctui cum vauuiseo in ectti | GT=et linatur calidum vel si bibatur cum castoreo in aceto
+    L1: CT=toory kasaeeyeeysa lochsaifaory ckhlosheeycfhdaiok -> DEC=et ntiit sedat gsiuiainrs a oamua cum srciue cucumeris ru | GT=et melle sedat vertigines a partu cum semine cucumeris et
+    L2: CT=padykaida tetaeeoke otytokaiarycthkofa eykosheotsh -> DEC=lini pami mensura urinun digitorut gini albi umipau cxatfis iiuceuit | GT=lini pari mensura ternum digitorum vini albi tribus cyathis discutit
+    L3: CT=oryokfealaroktoeeeyin qokda taicthdaiolpoolykaitaa -> DEC=tlepolemus ei quartanas triuis digitis uecinis anesi ru ieniculi | GT=tlepolemus ad quartanas ternis digitis seminis anesi et feniculi
+    L4: CT=olyelyshely aininpo soot daiodyainoryar peey maain -> DEC=asus est in aceto eu tellis ctatee uno irnit articularios | GT=usus est in aceto et mellis cyatho uno lenit articularios
+  [cal_pos_even   ] ModeA_mdl_v4 | Pos_Alt2_S2_Latin_Even                     | latin_celsus_v | dKey=+7.078(Z=+13.66) cov4=0.361(Z=+1628.44, NA) dShf=+0.002(Z=+0.14) chAcc=0.977 gate=True
+    L0: CT=erydyrotamafaary ckhsaery aldyalramashshe keetycph -> DEC=linatur vel bibatur castoreo aceto | GT=linatur vel bibatur castoreo aceto
+    L1: CT=kasaeeyeeysa ckhlosheeycfhdaiokeotkoely lataeeeyfa -> DEC=melle vertigines partu semine et | GT=melle vertigines partu semine et
+    L2: CT=tetaeeoke eykosheotshka ckhdyotoke eyeedyalfacph d -> DEC=pari ternum vini tribus discutit | GT=pari ternum vini tribus discutit
+    L3: CT=qokda makoshecthsoely cphpeodycfhotcfhedy koey -> DEC=ad ternis seminis et | GT=ad ternis seminis et
+    L4: CT=olyelyshely soot peey napoetyekyfeain eeykorodyeky -> DEC=usus in et cyyatho lenit | GT=usus in et cyatho lenit
+  [cal_pos_odd    ] ModeA_mdl_v4 | Pos_Alt2_S2_Latin_Odd                      | latin_celsus_v | dKey=+7.015(Z=+13.39) cov4=0.414(Z=+1027.67, NA) dShf=-0.008(Z=-0.65) chAcc=0.985 gate=True
+    L0: CT=chpo nafapadasaicthoty inda odycthoty daka -> DEC=et calidum si cum i | GT=et calidum si cum in
+    L1: CT=toory lochsaifaory oly odyfooty nafonacthotyfeeryd -> DEC=et sedat a cum cucumeris | GT=et sedat a cum cucumeris
+    L2: CT=padykaida otytokaiarycthkofa saisheckheeyorylaoley -> DEC=lini mensura digitorum albi cyathis | GT=lini mensura digitorum albi cyathis
+    L3: CT=oryokfealaroktoeeeyin taicthdaiolpoolykaitaary sai -> DEC=tlepolemus quartanas digitis anesi feniculi | GT=tlepolemus quartanas digitis anesi feniculi
+    L4: CT=aininpo daiodyainoryar maainokokdyin cphkala faery -> DEC=est aceto mellis uno articularios | GT=est aceto mellis uno articularios
+  [cal_neg_s6_even] ModeA_mdl_v4 | Neg_S6_Markov_continuous_stream_Even       | latin_celsus_v | dKey=+5.077(Z=+6.89) cov4=0.033(Z=+45.32, NA) dShf=-0.015(Z=-1.00) chAcc=nan gate=False
+    L0: CT=ol ain oii oin -> DEC=am elo all alo
+    L1: CT=eotdy chedy or ar -> DEC=iadus erius at et
+    L2: CT=s oin eoy okeedy -> DEC=p alo ias aniius
+    L3: CT=keey qokdy am qoked cheoin -> DEC=niis canus eb caniu erialo
+    L4: CT=daiin qokedy otey qodal ykeey -> DEC=uello canius adis cauem sniis
+  [cal_neg_s6_odd ] ModeA_mdl_v4 | Neg_S6_Markov_continuous_stream_Odd        | latin_celsus_v | dKey=+4.757(Z=+6.55) cov4=0.029(Z=+64.45, NA) dShf=-0.015(Z=-0.79) chAcc=nan gate=False
+    L0: CT=kain or chedy y -> DEC=ralo em quint t
+    L1: CT=chey ddy qoaiin ain -> DEC=quit nnt peallo alo
+    L2: CT=qokdy key chedy ltol -> DEC=pernt rit quint sdes
+    L3: CT=shchedy lkey or eo aiin an -> DEC=cuquint srit em ie allo ao
+    L4: CT=sheedy qockhedy qoedy acheedy or -> DEC=cuiint peqruint peint aquiint em
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_continuous_stream_Even | latin_celsus_v | dKey=+4.887(Z=+8.76) cov4=0.013(Z=+22.58, NA) dShf=+0.007(Z=+0.79) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=priacerins prbishabiullo habiis erbum
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=npriiaciis m ciut haculo mbiiins habiers
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=p ut biis erinu biianum erans nm
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=ambiia mbiiis ut habulo habiian ciinut
+    L4: CT=chedl aiin dam -> DEC=erinm ullo nud
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_continuous_stream_Even | latin_celsus_v | dKey=+3.664(Z=+6.54) cov4=0.053(Z=+11.88, NA) dShf=+0.171(Z=+4.63) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=p s m at is r a e
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=i a u n m u r a e
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=i a r i ter ea u l u
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=id c o a e c i u n t
+    L4: CT=chedl aiin dam -> DEC=si i u
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_continuous_stream_Even | it14_tail      | dKey=+4.917(Z=+7.81) cov4=0.035(Z=+175.56, NA) dShf=+0.029(Z=+3.22) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=funavbundo furnocarnessi carnno burel
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=dfunnavnno l vnet cavesi lrnnndo carnbuo
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=f et rnno bunde rnnadel buado dl
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=alrnna lrnnno et caresi carnnad vnndet
+    L4: CT=chedl aiin dam -> DEC=bundl essi dem
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_continuous_stream_Even | it14_tail      | dKey=+3.914(Z=+5.80) cov4=0.042(Z=+27.33, NA) dShf=+0.090(Z=+2.73) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=m e o l n i a ne o
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=et n o o l t a i
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=tale e el r o e p
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=c e tu il i e d o g
+    L4: CT=chedl aiin dam -> DEC=o e i d
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_continuous_stream_Odd | latin_celsus_v | dKey=+4.910(Z=+7.88) cov4=0.032(Z=+51.32, NA) dShf=+0.041(Z=+4.14) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=prunilo prcuant facuunt eruedrt
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=facuua cuut faduut era seruernt
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=fauuua ilo as scilm ercis uuup facuunt
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=dua is asilo icuax is scunscut
+    L4: CT=y ar aiy -> DEC=t im ilt
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_continuous_stream_Odd | latin_celsus_v | dKey=+3.791(Z=+6.82) cov4=0.053(Z=+16.02, NA) dShf=+0.151(Z=+4.64) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=m n u u i a
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=a et in u a e c s
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=t o t r a vini p i
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=aes e n s r q si i
+    L4: CT=y ar aiy -> DEC=o m m i
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_continuous_stream_Odd | it14_tail      | dKey=+4.576(Z=+6.62) cov4=0.031(Z=+44.33, NA) dShf=+0.023(Z=+2.47) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=descotu dersaci garssci pespbei
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=garssa rssi gabssi pea lpespeci
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=gasssa otu al lrotn perol sssd garssci
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=bsa ol alotu orsav ol lrsclrsi
+    L4: CT=y ar aiy -> DEC=i on oti
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_continuous_stream_Odd | it14_tail      | dKey=+4.065(Z=+5.73) cov4=0.042(Z=+24.84, NA) dShf=+0.118(Z=+3.49) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=a e a or t
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=lo ne r e e e n u
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=t o t o a nei el r
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=t e a e in i ma a e
+    L4: CT=y ar aiy -> DEC=po e a
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_continuous_stream_Even | latin_celsus_v | dKey=+4.905(Z=+6.44) cov4=0.007(Z=+3.80, NA) dShf=+0.007(Z=+0.62) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=nciielia s liur pelum scicda
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=peie um estiia cinu tienus iieda ds
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=estie stia ur petum petiien lida
+    L3: CT=91c7e Em 8ap -> DEC=acids em num
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=cidus pexcina ciixa eocinus ocus
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_continuous_stream_Even | latin_celsus_v | dKey=+3.708(Z=+6.15) cov4=0.057(Z=+13.23, NA) dShf=+0.098(Z=+2.82) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=li r t n c e r t t
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=e s a r i et d u i ei i a
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=is se ei is r u
+    L3: CT=91c7e Em 8ap -> DEC=n s a s u
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=i ti s a i r e b t
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_continuous_stream_Even | it14_tail      | dKey=+5.264(Z=+6.07) cov4=0.038(Z=+112.02, NA) dShf=+0.028(Z=+2.28) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=iprrcone i orla scola itrtde
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=scvc la ciorre tril oncili rrcde di
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=cionc iove la scola scorrci onde
+    L3: CT=91c7e Em 8ap -> DEC=etrdi ta ila
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=prdli scotrie trroe cotrili otli
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_continuous_stream_Even | it14_tail      | dKey=+3.800(Z=+5.29) cov4=0.034(Z=+17.54, NA) dShf=+0.059(Z=+2.06) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=n c t il l et o
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=a se le e o t o e e e co
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=e s s t e i il l t
+    L3: CT=91c7e Em 8ap -> DEC=i co co
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=se n o o a a e v c
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_continuous_stream_Odd | latin_celsus_v | dKey=+5.166(Z=+6.49) cov4=0.008(Z=+6.35, NA) dShf=+0.021(Z=+1.88) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=petiie tio peria cestida petica
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=s um stum ctus is petiida
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=rie es esum utium us stitstia m
+    L3: CT=ay ai9 -> DEC=um uoa
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=vesus vcida vatiom pevcia sxina
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_continuous_stream_Odd | latin_celsus_v | dKey=+3.834(Z=+6.57) cov4=0.049(Z=+11.12, NA) dShf=+0.089(Z=+2.90) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=e me n t a a s r c i r
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=r is li et u
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=m m i se se u cera n i t
+    L3: CT=ay ai9 -> DEC=r q i
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=xl u cui e ut r ita
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_continuous_stream_Odd | it14_tail      | dKey=+5.044(Z=+5.81) cov4=0.005(Z=+15.16, NA) dShf=-0.007(Z=-0.50) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=pociio cue porue tonchme pocite
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=n al ncal tcan hl pociime
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=rio on onal acial an ncisncie l
+    L3: CT=ay ai9 -> DEC=al age
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=sonan stime secial postie nzire
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_continuous_stream_Odd | it14_tail      | dKey=+3.799(Z=+5.57) cov4=0.035(Z=+22.24, NA) dShf=+0.115(Z=+3.96) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=ti ne s o a e e p e e
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=e p a r e de t
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=di l in esce t o le lo
+    L3: CT=ay ai9 -> DEC=e q a
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=u r e a g a s s t e r lo
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_line_local_body_Even | latin_celsus_v | dKey=+4.888(Z=+8.35) cov4=0.030(Z=+77.41, NA) dShf=+0.060(Z=+6.23) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=pruaberunt prcutfacuillo facuut ercis
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=npruuabuut s buim fabilo scuuunt facuert
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=fauuua ilo as scilm ercis uuup facuunt
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=bua is asilo icuad is scunscut
+    L4: CT=y ar aiy -> DEC=t im ilt
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_line_local_body_Even | latin_celsus_v | dKey=+3.883(Z=+6.95) cov4=0.062(Z=+15.57, NA) dShf=+0.191(Z=+5.81) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=s h os s r me a f
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=i e si r e nisi i
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=c u s t in a f ima
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=i eas n s n m a i h t s
+    L4: CT=y ar aiy -> DEC=n usi
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_line_local_body_Even | it14_tail      | dKey=+4.603(Z=+7.46) cov4=0.000(Z=-0.14, NA) dShf=+0.028(Z=+3.27) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=dutambutre dustecastiggo castte busil
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=rduttamtte l mtin camigo lstttre castbue
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=cattta igo al lsign busil tttd casttre
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=mta il aligo istav il lstrlste
+    L4: CT=y ar aiy -> DEC=e in ige
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_line_local_body_Even | it14_tail      | dKey=+4.156(Z=+6.14) cov4=0.039(Z=+21.93, NA) dShf=+0.173(Z=+6.25) chAcc=nan gate=False
+    L0: CT=sheotchedy shkeyqokeaiin qokeey chkal -> DEC=e po e o l s li e r
+    L1: CT=dsheeoteey l tear qotain lkeeedy qokechy -> DEC=et t el s et o e
+    L2: CT=qoeeeo ain ol lkair chkal eees qokeedy -> DEC=t o e a e ne r e ne
+    L3: CT=teo al olain akeom al lkedlkey -> DEC=a o i e s la q i e p i o
+    L4: CT=y ar aiy -> DEC=n a t e
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_line_local_body_Odd | latin_celsus_v | dKey=+4.751(Z=+7.03) cov4=0.016(Z=+45.10, NA) dShf=+0.035(Z=+3.54) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=priuelo prniaus caniius eriedrs
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=caniia niis cadiis era merierus
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=p et niis eriue niiauem eraus um
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=amniia mniiis et canelo caniiau diiuet
+    L4: CT=chedl aiin dam -> DEC=erium ello ueb
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_line_local_body_Odd | latin_celsus_v | dKey=+3.668(Z=+6.98) cov4=0.055(Z=+15.87, NA) dShf=+0.059(Z=+1.93) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=is s a in s
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=c r a si et s t
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=e m t a i ori ori
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=r f l a m i li ti
+    L4: CT=chedl aiin dam -> DEC=is m u
+  [voy_demux      ] ModeA_mdl_v4 | Voy_ZL3b_CurrierB_full_line_local_body_Odd | it14_tail      | dKey=+5.259(Z=+6.65) cov4=0.006(Z=+43.62, NA) dShf=+0.017(Z=+1.54) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=ditralo distore posttre citcrie
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=postto stte portte cio ncitcire
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=d al stte citra sttoran ciore rn
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=onstto nsttte al posalo posttor rttral
+    L4: CT=chedl aiin dam -> DEC=citrn allo ram
+  [voy_demux      ] B3_v4        | Voy_ZL3b_CurrierB_full_line_local_body_Odd | it14_tail      | dKey=+3.846(Z=+5.78) cov4=0.029(Z=+17.30, NA) dShf=-0.029(Z=-0.92) chAcc=nan gate=False
+    L0: CT=shedain shkeody qokeedy checthy -> DEC=o al o il e
+    L1: CT=qokeeo keey qoteey cho lchechdy -> DEC=i o e ne c e o
+    L2: CT=s ar keey cheda keeodal chody dl -> DEC=oro et e se p r e
+    L3: CT=olkeeo lkeeey ar qokain qokeeod teedar -> DEC=r g li r a t e li
+    L4: CT=chedl aiin dam -> DEC=ti t e c
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_line_local_body_Even | latin_celsus_v | dKey=+5.177(Z=+6.53) cov4=0.007(Z=+9.33, NA) dShf=+0.022(Z=+1.80) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=tciienia s nium penum scicda
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=peie um esriia citu rietus iieda ds
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=nie es esum urium us srigsria m
+    L3: CT=91c7e Em 8ap -> DEC=acids am tum
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=oesus ocida oarium peocia ssita
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_line_local_body_Even | latin_celsus_v | dKey=+3.825(Z=+6.04) cov4=0.060(Z=+13.01, NA) dShf=+0.254(Z=+7.56) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=t ne mens t ei
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=et iiii m c a e c e h p e
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=m s ima s a u in
+    L3: CT=91c7e Em 8ap -> DEC=d s q
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=d o ii dia ut u e at
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_line_local_body_Even | it14_tail      | dKey=+4.927(Z=+5.48) cov4=0.003(Z=+10.58, NA) dShf=-0.035(Z=-2.79) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=tdiieruo l rial peran lsisco
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=peie an elriio sita ruetal iieco cl
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=rie el elan arial al lrinlrio l
+    L3: CT=91c7e Em 8ap -> DEC=osicl al tal
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=selal ssico sorial pessio lnito
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_line_local_body_Even | it14_tail      | dKey=+3.917(Z=+5.67) cov4=0.034(Z=+19.85, NA) dShf=+0.153(Z=+5.33) chAcc=nan gate=False
+    L0: CT=82ccokC9 e kcay 4okan e1c179 -> DEC=t m et o p c a li e
+    L1: CT=4odo an oehcc9 1c8a hCo8ae cco79 7e -> DEC=a il t e o il s a p e in f
+    L2: CT=kco oe oean ahcap ae ehc6ehc9 y -> DEC=p li alla a a r
+    L3: CT=91c7e Em 8ap -> DEC=u e r a
+    L4: CT=goeae g1c79 g9hcAy 4og1c9 efc89 -> DEC=p u t e p e a i al o s o
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_line_local_body_Odd | latin_celsus_v | dKey=+4.980(Z=+6.08) cov4=0.025(Z=+27.98, NA) dShf=+0.040(Z=+3.45) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=cituui tao cinae pisthle citupe
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=m as stae ptas he cituule
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=istai sthe as citae cituuir nale
+    L3: CT=ay ai9 -> DEC=as abe
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=dulas ciopure puuoe inpuras npas
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_line_local_body_Odd | latin_celsus_v | dKey=+3.723(Z=+6.23) cov4=0.059(Z=+14.71, NA) dShf=+0.033(Z=+1.05) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=i c iis iiis p
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=r s t a r o n ti
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=o c r i r iis n r
+    L3: CT=ay ai9 -> DEC=r b i
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=d c o n i r a iv s at
+  [voy_demux      ] ModeA_mdl_v4 | Voy_v101_CurrierB_full_line_local_body_Odd | it14_tail      | dKey=+5.078(Z=+5.87) cov4=0.041(Z=+100.23, NA) dShf=+0.027(Z=+2.47) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=cotrro tue cosue aoithle cotrae
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=i ti itto atti hl cotrrle
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=oituo ithe ti cotto cotrron sule
+    L3: CT=ay ai9 -> DEC=ti tze
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=prlti codarne arrde ovarnti vati
+  [voy_demux      ] B3_v4        | Voy_v101_CurrierB_full_line_local_body_Odd | it14_tail      | dKey=+3.916(Z=+5.33) cov4=0.026(Z=+13.82, NA) dShf=+0.000(Z=+0.01) chAcc=nan gate=False
+    L0: CT=4ohcco hC( 4okC9 1oehd79 4ohc19 -> DEC=e si e e a ti e a
+    L1: CT=T ay ehan 1hae ds 4ohcc79 -> DEC=r ti a t o c r o
+    L2: CT=oehCo ehd9 ay 4ohan 4ohcco8 kC79 -> DEC=ti la r i el p l
+    L3: CT=ay ai9 -> DEC=r g a
+    L4: CT=2c7ae 4of1c89 1ccf9 og1c8ae g1ae -> DEC=le o l et e a o li e

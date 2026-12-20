@@ -1,0 +1,130 @@
+==========================================================================================================================================
+HUNTER SPRINT 3 — TRACK 3.2: FORENSIC SCRIBAL ERROR CONFUSION MATRIX & ADJACENT d=1 STUTTER AUDIT
+N_perms=1000 | Seed=42 | Core EVA Alphabet (17 glyphs): acdefiklmnopqrsty | Runtime: 18.5s
+VERDICT: Channel A ([a:b]) shows mixed/weak visual vs slot signal | Channel B (d=1 live stutters) is driven by VISUAL COPYING similarity (independent of Slot-FSA) | Naibbe plaintext-letter cipher-table slip hypothesis NOT_SUPPORTED after controlling for S_vis + S_fsa
+==========================================================================================================================================
+
+--- 1. RAW ZL3b-n.txt MARKER INVENTORY (STRICT SEPARATION OF CHANNELS) ---
+  Channel A ([alt1:alt2] transcriber ambiguity / possible overwrites): total=784, colon=784, single-char=476, multi/illegible=310
+    Top 10 single-char [a:b] (sym): [(('a', 'o'), 158), (('r', 's'), 116), (('o', 'y'), 48), (('a', 'y'), 24), (('g', 'm'), 22), (('k', 't'), 18), (('d', 'g'), 13), (('e', 'o'), 11), (('q', 'y'), 10), (('n', 'r'), 10)]
+    Top 8 multi-char/illegible:     [(('ch', 'ee'), 16), (('a', '?'), 12), (('ee', 'ch'), 11), (('ee', 'a'), 10), (('y', '?'), 9), (('o', '?'), 8), (('s', '?'), 7), (('?', 'o'), 7)]
+  Channel B (<!corr?> editorial scribal correction notes): total=24 -> {'<!corr?>': 20, '<!bar over o>': 1, '<!bar interrupted>': 1, '<!nymph stands on barrel>': 1, '<!erased?>': 1}
+  Channel C (<-> physical illustration-gap markers, SEPARATED): total=754, flanking pairs=754, d=1 rate across gap=1.459% (11 total: 4 sub + 7 indel)
+
+--- 2. ADJACENT d=1 WORD STUTTER RATES (len >= 3) VS 1,000 WITHIN-LINE SHUFFLES ---
+  Corpus                   | AdjPairs | d=1 Tot |  Rate% |  Null% |  Fold |      Z | p_perm      |    q_BH | Sub% / Indel%
+  ----------------------------------------------------------------------------------------------------------------------------
+  Voy_ZL3b_All             |    32956 |     872 |  2.646 |  2.377 |  1.11 |  +3.65 | p < 1/1001 (0.000999001) |  0.0040 | 1.062% (350) / 1.584% (522)
+  Voy_ZL3b_CurrierB        |    20797 |     535 |  2.572 |  2.440 |  1.05 |  +1.41 | p = 0.0949051 (k=94/1000) |  0.1898 | 0.976% (203) / 1.596% (332)
+  Voy_ZL3b_CurrierA        |     9737 |     302 |  3.102 |  2.544 |  1.22 |  +4.47 | p < 1/1001 (0.000999001) |  0.0040 | 1.356% (132) / 1.746% (170)
+  Voy_ZL3b_H1              |     9235 |     293 |  3.173 |  2.568 |  1.24 |  +4.64 | p < 1/1001 (0.000999001) |  0.0040 | 1.364% (126) / 1.808% (167)
+  Voy_ZL3b_H2              |     9778 |     256 |  2.618 |  2.713 |  0.96 |  -0.67 | p = 0.773227 (k=773/1000) |  1.0000 | 0.972% (95) / 1.647% (161)
+  Voy_ZL3b_H3              |    10534 |     262 |  2.487 |  2.171 |  1.15 |  +2.54 | p = 0.00799201 (k=7/1000) |  0.0213 | 0.959% (101) / 1.528% (161)
+  Voy_ZL3b_H4              |     2213 |      34 |  1.536 |  1.229 |  1.25 |  +1.51 | p = 0.0849151 (k=84/1000) |  0.1898 | 0.678% (15) / 0.859% (19)
+  Voy_ZL3b_H5              |      780 |      17 |  2.179 |  1.902 |  1.15 |  +0.65 | p = 0.300699 (k=300/1000) |  0.4811 | 1.026% (8) / 1.154% (9)
+  Voy_v101_All             |    34729 |     873 |  2.514 |  2.316 |  1.09 |  +2.93 | p = 0.004995 (k=4/1000) |  0.0160 | 1.710% (594) / 0.803% (279)
+  Voy_v101_CurrierB        |    22254 |     515 |  2.314 |  2.260 |  1.02 |  +0.64 | p = 0.288711 (k=288/1000) |  0.4811 | 1.469% (327) / 0.845% (188)
+  Voy_v101_CurrierA        |     9983 |     322 |  3.225 |  2.706 |  1.19 |  +3.88 | p < 1/1001 (0.000999001) |  0.0040 | 2.474% (247) / 0.751% (75)
+  Ctrl_Celsus_V_Latin      |    15716 |       6 |  0.038 |  0.087 |  0.44 |  -2.37 | p = 0.998002 (k=998/1000) |  1.0000 | 0.025% (4) / 0.013% (2)
+  Ctrl_S3_naibbe_Pliny     |    13338 |     155 |  1.162 |  1.196 |  0.97 |  -0.42 | p = 0.699301 (k=699/1000) |  1.0000 | 0.585% (78) / 0.577% (77)
+  Ctrl_S4_cardan_slot      |    13338 |     282 |  2.114 |  2.238 |  0.94 |  -1.10 | p = 0.882118 (k=882/1000) |  1.0000 | 1.140% (152) / 0.975% (130)
+  Ctrl_S6_markov_drift     |    13410 |     172 |  1.283 |  1.689 |  0.76 |  -4.10 | p = 1 (k=1000/1000) |  1.0000 | 0.708% (95) / 0.574% (77)
+  Ctrl_Sloane_MS3188       |     3538 |      10 |  0.283 |  0.561 |  0.50 |  -2.63 | p = 1 (k=1000/1000) |  1.0000 | 0.141% (5) / 0.141% (5)
+
+  Top 12 d=1 Substitution Stutter Pairs (ZL3b All): [(('k', 't'), 69), (('l', 'r'), 50), (('c', 's'), 44), (('o', 'y'), 27), (('d', 'e'), 18), (('d', 'k'), 15), (('a', 'o'), 13), (('e', 'o'), 9), (('l', 'o'), 9), (('n', 'r'), 8), (('l', 'm'), 7), (('l', 't'), 6)]
+  Top 12 d=1 Substitution Stutter Pairs (v101 All): [(('h', 'k'), 56), (('e', 'y'), 42), (('7', '8'), 30), (('1', '2'), 28), (('C', 'c'), 27), (('9', 'o'), 24), (('e', 'm'), 23), (('1', 'K'), 18), (('m', 'y'), 17), (('a', 'o'), 16), (('m', 'n'), 16), (('1', 'h'), 14)]
+
+--- 3. PREDICTOR INTER-CORRELATIONS & CHANNEL A vs CHANNEL B CORRELATION ---
+  r(S_vis, S_fsa_fitted)=+0.433 | r(S_vis, S_fsa_schema)=+0.340 | r(S_vis, S_naibbe_sub)=+0.388 | r(S_fsa, S_naibbe_sub)=+0.312
+  r(ChannelA_[a:b], ChannelB_d1): log1p=+0.405, pmi_err=+0.294
+
+--- 4. MANTEL CORRELATIONS (N_perms = 1,000; RAW log1p & FREQUENCY-ADJUSTED PMI) ---
+  Channel                | Matrix   | Predictor         | r_Pears |      Z | p_perm      |    q_BH | rho_Spr
+  ------------------------------------------------------------------------------------------------------------
+  ChA_brackets_ab        | log1p    | S_vis             |  +0.243 |  +2.77 | p = 0.014985 (k=14/1000) |  0.0244 |  +0.301
+  ChA_brackets_ab        | log1p    | S_fsa_fitted      |  +0.115 |  +1.23 | p = 0.107892 (k=107/1000) |  0.1395 |  +0.167
+  ChA_brackets_ab        | log1p    | S_naibbe_hom_sub  |  +0.328 |  +3.92 | p = 0.001998 (k=1/1000) |  0.0045 |  +0.202
+  ChA_brackets_ab        | log1p    | S_naibbe_prof     |  +0.164 |  +1.65 | p = 0.037962 (k=37/1000) |  0.0558 |  +0.132
+  ChA_brackets_ab        | pmi_err  | S_vis             |  +0.130 |  +2.97 | p = 0.00899101 (k=8/1000) |  0.0157 |  +0.162
+  ChA_brackets_ab        | pmi_err  | S_fsa_fitted      |  +0.317 |  +2.80 | p = 0.004995 (k=4/1000) |  0.0099 |  +0.292
+  ChA_brackets_ab        | pmi_err  | S_naibbe_hom_sub  |  +0.021 |  +0.22 | p = 0.410589 (k=410/1000) |  0.5048 |  -0.046
+  ChA_brackets_ab        | pmi_err  | S_naibbe_prof     |  -0.498 |  -2.32 | p = 0.991009 (k=991/1000) |  1.0000 |  -0.482
+  ChB_stutters_d1_all    | log1p    | S_vis             |  +0.295 |  +3.79 | p = 0.001998 (k=1/1000) |  0.0045 |  +0.287
+  ChB_stutters_d1_all    | log1p    | S_fsa_fitted      |  +0.386 |  +4.25 | p < 1/1001 (0.000999001) |  0.0028 |  +0.432
+  ChB_stutters_d1_all    | log1p    | S_naibbe_hom_sub  |  +0.648 |  +7.29 | p < 1/1001 (0.000999001) |  0.0028 |  +0.531
+  ChB_stutters_d1_all    | log1p    | S_naibbe_prof     |  +0.289 |  +2.33 | p = 0.00699301 (k=6/1000) |  0.0125 |  +0.342
+  ChB_stutters_d1_all    | pmi_err  | S_vis             |  +0.254 |  +4.21 | p < 1/1001 (0.000999001) |  0.0028 |  +0.279
+  ChB_stutters_d1_all    | pmi_err  | S_fsa_fitted      |  +0.165 |  +1.57 | p = 0.0609391 (k=60/1000) |  0.0831 |  +0.030
+  ChB_stutters_d1_all    | pmi_err  | S_naibbe_hom_sub  |  +0.161 |  +1.69 | p = 0.04995 (k=49/1000) |  0.0694 |  +0.122
+  ChB_stutters_d1_all    | pmi_err  | S_naibbe_prof     |  -0.334 |  -1.93 | p = 0.964036 (k=964/1000) |  1.0000 |  -0.339
+  ChB_stutters_d1_CurB   | log1p    | S_vis             |  +0.308 |  +3.85 | p < 1/1001 (0.000999001) |  0.0028 |  +0.330
+  ChB_stutters_d1_CurB   | log1p    | S_fsa_fitted      |  +0.386 |  +4.22 | p < 1/1001 (0.000999001) |  0.0028 |  +0.435
+  ChB_stutters_d1_CurB   | log1p    | S_naibbe_hom_sub  |  +0.664 |  +7.51 | p < 1/1001 (0.000999001) |  0.0028 |  +0.526
+  ChB_stutters_d1_CurB   | log1p    | S_naibbe_prof     |  +0.248 |  +2.16 | p = 0.00699301 (k=6/1000) |  0.0125 |  +0.256
+  ChB_stutters_d1_CurB   | pmi_err  | S_vis             |  +0.265 |  +4.25 | p < 1/1001 (0.000999001) |  0.0028 |  +0.279
+  ChB_stutters_d1_CurB   | pmi_err  | S_fsa_fitted      |  +0.151 |  +1.48 | p = 0.0789211 (k=78/1000) |  0.1038 |  +0.019
+  ChB_stutters_d1_CurB   | pmi_err  | S_naibbe_hom_sub  |  +0.146 |  +1.52 | p = 0.0629371 (k=62/1000) |  0.0843 |  +0.111
+  ChB_stutters_d1_CurB   | pmi_err  | S_naibbe_prof     |  -0.349 |  -2.03 | p = 0.972028 (k=972/1000) |  1.0000 |  -0.362
+  ChB_stutters_d1_CurA   | log1p    | S_vis             |  +0.230 |  +2.73 | p = 0.00699301 (k=6/1000) |  0.0125 |  +0.223
+  ChB_stutters_d1_CurA   | log1p    | S_fsa_fitted      |  +0.371 |  +4.11 | p < 1/1001 (0.000999001) |  0.0028 |  +0.338
+  ChB_stutters_d1_CurA   | log1p    | S_naibbe_hom_sub  |  +0.526 |  +5.89 | p < 1/1001 (0.000999001) |  0.0028 |  +0.307
+  ChB_stutters_d1_CurA   | log1p    | S_naibbe_prof     |  +0.210 |  +2.02 | p = 0.024975 (k=24/1000) |  0.0382 |  +0.264
+  ChB_stutters_d1_CurA   | pmi_err  | S_vis             |  +0.100 |  +2.41 | p = 0.015984 (k=15/1000) |  0.0250 |  +0.112
+  ChB_stutters_d1_CurA   | pmi_err  | S_fsa_fitted      |  +0.046 |  +0.37 | p = 0.352647 (k=352/1000) |  0.4408 |  -0.140
+  ChB_stutters_d1_CurA   | pmi_err  | S_naibbe_hom_sub  |  -0.067 |  -0.70 | p = 0.746254 (k=746/1000) |  0.8745 |  -0.148
+  ChB_stutters_d1_CurA   | pmi_err  | S_naibbe_prof     |  -0.441 |  -1.95 | p = 0.962038 (k=962/1000) |  1.0000 |  -0.421
+  Combined_ab_plus_d1    | log1p    | S_vis             |  +0.312 |  +3.74 | p = 0.002997 (k=2/1000) |  0.0066 |  +0.332
+  Combined_ab_plus_d1    | log1p    | S_fsa_fitted      |  +0.328 |  +3.59 | p < 1/1001 (0.000999001) |  0.0028 |  +0.414
+  Combined_ab_plus_d1    | log1p    | S_naibbe_hom_sub  |  +0.553 |  +6.07 | p < 1/1001 (0.000999001) |  0.0028 |  +0.465
+  Combined_ab_plus_d1    | log1p    | S_naibbe_prof     |  +0.270 |  +2.33 | p = 0.010989 (k=10/1000) |  0.0183 |  +0.298
+  Combined_ab_plus_d1    | pmi_err  | S_vis             |  +0.287 |  +4.25 | p < 1/1001 (0.000999001) |  0.0028 |  +0.286
+  Combined_ab_plus_d1    | pmi_err  | S_fsa_fitted      |  +0.343 |  +3.51 | p < 1/1001 (0.000999001) |  0.0028 |  +0.279
+  Combined_ab_plus_d1    | pmi_err  | S_naibbe_hom_sub  |  +0.208 |  +2.22 | p = 0.00999001 (k=9/1000) |  0.0170 |  +0.152
+  Combined_ab_plus_d1    | pmi_err  | S_naibbe_prof     |  -0.435 |  -2.76 | p = 0.999001 (k=999/1000) |  1.0000 |  -0.405
+
+--- 5. PARTIAL MANTEL CORRELATIONS (DISENTANGLING VISUAL vs SLOT-FSA vs NAIBBE) ---
+  Channel                | Matrix   | Partial Test               |  r_part |      Z | p_perm      |    q_BH
+  --------------------------------------------------------------------------------------------------------
+  ChA_brackets_ab        | log1p    | S_vis|S_fsa                |  +0.216 |  +2.55 | p = 0.010989 (k=10/1000) |  0.0330
+  ChA_brackets_ab        | log1p    | S_fsa|S_vis                |  +0.011 |  +0.14 | p = 0.410589 (k=410/1000) |  0.5776
+  ChA_brackets_ab        | log1p    | S_naibbe_sub|S_vis+S_fsa   |  +0.263 |  +3.04 | p = 0.010989 (k=10/1000) |  0.0330
+  ChA_brackets_ab        | pmi_err  | S_vis|S_fsa                |  -0.008 |  -0.09 | p = 0.566434 (k=566/1000) |  0.7231
+  ChA_brackets_ab        | pmi_err  | S_fsa|S_vis                |  +0.291 |  +2.30 | p = 0.014985 (k=14/1000) |  0.0375
+  ChA_brackets_ab        | pmi_err  | S_naibbe_sub|S_vis+S_fsa   |  -0.088 |  -0.82 | p = 0.773227 (k=773/1000) |  0.9529
+  ChB_stutters_d1_all    | log1p    | S_vis|S_fsa                |  +0.153 |  +1.86 | p = 0.03996 (k=39/1000) |  0.0799
+  ChB_stutters_d1_all    | log1p    | S_fsa|S_vis                |  +0.300 |  +3.06 | p = 0.004995 (k=4/1000) |  0.0187
+  ChB_stutters_d1_all    | log1p    | S_naibbe_sub|S_vis+S_fsa   |  +0.590 |  +6.66 | p < 1/1001 (0.000999001) |  0.0067
+  ChB_stutters_d1_all    | pmi_err  | S_vis|S_fsa                |  +0.205 |  +2.73 | p = 0.003996 (k=3/1000) |  0.0160
+  ChB_stutters_d1_all    | pmi_err  | S_fsa|S_vis                |  +0.063 |  +0.55 | p = 0.284715 (k=284/1000) |  0.4442
+  ChB_stutters_d1_all    | pmi_err  | S_naibbe_sub|S_vis+S_fsa   |  +0.061 |  +0.57 | p = 0.288711 (k=288/1000) |  0.4442
+  ChB_stutters_d1_CurB   | log1p    | S_vis|S_fsa                |  +0.169 |  +1.91 | p = 0.032967 (k=32/1000) |  0.0682
+  ChB_stutters_d1_CurB   | log1p    | S_fsa|S_vis                |  +0.295 |  +3.28 | p = 0.002997 (k=2/1000) |  0.0150
+  ChB_stutters_d1_CurB   | log1p    | S_naibbe_sub|S_vis+S_fsa   |  +0.606 |  +6.96 | p < 1/1001 (0.000999001) |  0.0067
+  ChB_stutters_d1_CurB   | pmi_err  | S_vis|S_fsa                |  +0.223 |  +2.84 | p = 0.002997 (k=2/1000) |  0.0150
+  ChB_stutters_d1_CurB   | pmi_err  | S_fsa|S_vis                |  +0.042 |  +0.38 | p = 0.33966 (k=339/1000) |  0.5058
+  ChB_stutters_d1_CurB   | pmi_err  | S_naibbe_sub|S_vis+S_fsa   |  +0.042 |  +0.37 | p = 0.345654 (k=345/1000) |  0.5058
+  ChB_stutters_d1_CurA   | log1p    | S_vis|S_fsa                |  +0.083 |  +0.92 | p = 0.172827 (k=172/1000) |  0.3050
+  ChB_stutters_d1_CurA   | log1p    | S_fsa|S_vis                |  +0.309 |  +3.27 | p = 0.003996 (k=3/1000) |  0.0160
+  ChB_stutters_d1_CurA   | log1p    | S_naibbe_sub|S_vis+S_fsa   |  +0.463 |  +4.94 | p < 1/1001 (0.000999001) |  0.0067
+  ChB_stutters_d1_CurA   | pmi_err  | S_vis|S_fsa                |  +0.089 |  +1.18 | p = 0.123876 (k=123/1000) |  0.2323
+  ChB_stutters_d1_CurA   | pmi_err  | S_fsa|S_vis                |  +0.003 |  -0.01 | p = 0.497502 (k=497/1000) |  0.6489
+  ChB_stutters_d1_CurA   | pmi_err  | S_naibbe_sub|S_vis+S_fsa   |  -0.118 |  -1.03 | p = 0.854146 (k=854/1000) |  1.0000
+
+--- 6. DIRECTED ASYMMETRY CHECK (TOP PAIRS WITH n >= 10) ---
+  ChA [a:b]:
+    a->o     60 vs  98 (tot=158, frac=0.380, p = 0.0031, q_BH=0.0125)
+    r->s     41 vs  75 (tot=116, frac=0.353, p = 0.0020, q_BH=0.0125)
+    o->y     24 vs  24 (tot= 48, frac=0.500, p = 1.0000, q_BH=1.0000)
+    a->y     16 vs   8 (tot= 24, frac=0.667, p = 0.1516, q_BH=0.4042)
+    k->t      9 vs   9 (tot= 18, frac=0.500, p = 1.0000, q_BH=1.0000)
+    e->o      4 vs   7 (tot= 11, frac=0.364, p = 0.5488, q_BH=0.7318)
+    n->r      3 vs   7 (tot= 10, frac=0.300, p = 0.3438, q_BH=0.5500)
+    q->y      3 vs   7 (tot= 10, frac=0.300, p = 0.3438, q_BH=0.5500)
+  ChB d=1 sub:
+    k->t     35 vs  34 (tot= 69, frac=0.507, p = 1.0000, q_BH=1.0000)
+    l->r     26 vs  24 (tot= 50, frac=0.520, p = 0.8877, q_BH=1.0000)
+    c->s     23 vs  21 (tot= 44, frac=0.523, p = 0.8804, q_BH=1.0000)
+    o->y     11 vs  16 (tot= 27, frac=0.407, p = 0.4421, q_BH=1.0000)
+    d->e      8 vs  10 (tot= 18, frac=0.444, p = 0.8145, q_BH=1.0000)
+    d->k      7 vs   8 (tot= 15, frac=0.467, p = 1.0000, q_BH=1.0000)
+    a->o      5 vs   8 (tot= 13, frac=0.385, p = 0.5811, q_BH=1.0000)

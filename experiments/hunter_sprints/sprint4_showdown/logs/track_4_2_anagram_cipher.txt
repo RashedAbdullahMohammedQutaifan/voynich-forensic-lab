@@ -1,0 +1,215 @@
+=== TRACK 4.2 — WITHIN-WORD ANAGRAM / SORTED-LETTER CRYPTANALYSIS ===
+Runtime: 646.1s | Dual-Zobrist Parity: {'bij_False_score_diff': np.float64(1.6115109247039072e-11), 'bij_False_hash_mismatches': 0, 'bij_True_score_diff': np.float64(1.8189894035458565e-11), 'bij_True_hash_mismatches': 0, 'all_passed': True}
+Neg FP: 0/150 | Voynich Escalated (cov4 + cross-word bigram guard): 0/84
+
+--- POSITIVE CONTROL 10-SEED CALIBRATION ---
+  pos_mono_latin     | power=1.00 | bagAcc=1.000±0.000 | cov4=0.381(Z=+136.49) | bi_dBpt=+0.218(Z=+11.03)
+  pos_homo_latin     | power=1.00 | bagAcc=0.947±0.009 | cov4=0.330(Z=+124.37) | bi_dBpt=+0.166(Z=+9.03)
+  pos_mono_it14      | power=1.00 | bagAcc=1.000±0.000 | cov4=0.566(Z=+233.97) | bi_dBpt=+0.980(Z=+29.13)
+
+--- NEGATIVE CONTROL CEILINGS ---
+  arabic_qanun_lm|anagram_glyph       | n= 5 FP=0 | max_cov4=0.494(Z=+27.56) | max_bi_dBpt=+0.018(Z=+2.22)
+  arabic_qanun_lm|anagram_mdl         | n= 5 FP=0 | max_cov4=0.057(Z=+21.93) | max_bi_dBpt=+0.007(Z=+1.94)
+  de_enhg_1490|anagram_glyph          | n=30 FP=0 | max_cov4=0.616(Z=+46.84) | max_bi_dBpt=+0.028(Z=+2.28)
+  de_enhg_1490|anagram_mdl            | n=10 FP=0 | max_cov4=0.105(Z=+25.90) | max_bi_dBpt=+0.008(Z=+4.30)
+  hebrew_moreh_tail_lm|anagram_glyph  | n= 5 FP=0 | max_cov4=0.483(Z=+15.44) | max_bi_dBpt=+0.025(Z=+2.31)
+  hebrew_moreh_tail_lm|anagram_mdl    | n= 5 FP=0 | max_cov4=0.061(Z=+14.24) | max_bi_dBpt=+0.001(Z=+0.90)
+  it14_tail|anagram_glyph             | n=30 FP=0 | max_cov4=0.325(Z=+46.84) | max_bi_dBpt=+0.027(Z=+2.92)
+  it14_tail|anagram_mdl               | n=10 FP=0 | max_cov4=0.082(Z=+41.60) | max_bi_dBpt=+0.008(Z=+2.05)
+  latin_celsus_v|anagram_glyph        | n=30 FP=0 | max_cov4=0.527(Z=+36.41) | max_bi_dBpt=+0.019(Z=+1.72)
+  latin_celsus_v|anagram_mdl          | n=10 FP=0 | max_cov4=0.086(Z=+21.45) | max_bi_dBpt=+0.002(Z=+1.91)
+  turkish_boun_lm|anagram_glyph       | n= 5 FP=0 | max_cov4=0.439(Z=+25.07) | max_bi_dBpt=+0.005(Z=+0.78)
+  turkish_boun_lm|anagram_mdl         | n= 5 FP=0 | max_cov4=0.059(Z=+12.76) | max_bi_dBpt=+0.000(Z=+0.75)
+
+--- BLIND VOYNICH STRIKE ---
+  Voy_ZL3b_CurrierB_full   | anagram_glyph | latin_celsus_v       | cov4=0.214(Z=+25.32, q=0.005) | bi_dBpt=+0.001(Z=+0.34, q=0.763) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_mdl   | latin_celsus_v       | cov4=0.183(Z=+24.43, q=0.005) | bi_dBpt=-0.001(Z=-0.53, q=1.000) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_glyph | it14_tail            | cov4=0.178(Z=+34.76, q=0.005) | bi_dBpt=-0.002(Z=-0.40, q=0.990) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_mdl   | it14_tail            | cov4=0.093(Z=+21.82, q=0.005) | bi_dBpt=+0.010(Z=+3.44, q=0.104) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_glyph | de_enhg_1490         | cov4=0.287(Z=+39.76, q=0.005) | bi_dBpt=-0.012(Z=-3.54, q=1.000) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_mdl   | de_enhg_1490         | cov4=0.161(Z=+18.29, q=0.005) | bi_dBpt=-0.005(Z=-1.91, q=1.000) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_glyph | latin_celsus_v       | cov4=0.223(Z=+21.17, q=0.005) | bi_dBpt=-0.008(Z=-2.34, q=1.000) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_mdl   | latin_celsus_v       | cov4=0.154(Z=+13.06, q=0.005) | bi_dBpt=-0.001(Z=-0.58, q=1.000) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_glyph | it14_tail            | cov4=0.167(Z=+29.09, q=0.005) | bi_dBpt=+0.000(Z=+0.12, q=0.854) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_mdl   | it14_tail            | cov4=0.051(Z=+8.23, q=0.010) | bi_dBpt=+0.003(Z=+0.96, q=0.552) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_glyph | de_enhg_1490         | cov4=0.283(Z=+23.26, q=0.005) | bi_dBpt=-0.002(Z=-0.52, q=1.000) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_mdl   | de_enhg_1490         | cov4=0.153(Z=+13.78, q=0.005) | bi_dBpt=+0.006(Z=+1.21, q=0.418) | esc=False
+  Voy_ZL3b_H2_B            | anagram_glyph | latin_celsus_v       | cov4=0.229(Z=+41.00, q=0.005) | bi_dBpt=+0.000(Z=+0.04, q=0.887) | esc=False
+  Voy_ZL3b_H2_B            | anagram_mdl   | latin_celsus_v       | cov4=0.110(Z=+10.93, q=0.005) | bi_dBpt=+0.001(Z=+0.68, q=0.674) | esc=False
+  Voy_ZL3b_H2_B            | anagram_glyph | it14_tail            | cov4=0.184(Z=+36.50, q=0.005) | bi_dBpt=+0.001(Z=+0.30, q=0.795) | esc=False
+  Voy_ZL3b_H2_B            | anagram_mdl   | it14_tail            | cov4=0.050(Z=+20.12, q=0.005) | bi_dBpt=+0.004(Z=+1.53, q=0.318) | esc=False
+  Voy_ZL3b_H2_B            | anagram_glyph | de_enhg_1490         | cov4=0.337(Z=+38.29, q=0.005) | bi_dBpt=-0.009(Z=-2.06, q=1.000) | esc=False
+  Voy_ZL3b_H2_B            | anagram_mdl   | de_enhg_1490         | cov4=0.171(Z=+26.18, q=0.005) | bi_dBpt=+0.003(Z=+0.46, q=0.713) | esc=False
+  Voy_ZL3b_H3_B            | anagram_glyph | latin_celsus_v       | cov4=0.263(Z=+39.44, q=0.005) | bi_dBpt=-0.011(Z=-2.15, q=1.000) | esc=False
+  Voy_ZL3b_H3_B            | anagram_mdl   | latin_celsus_v       | cov4=0.157(Z=+19.04, q=0.005) | bi_dBpt=-0.002(Z=-0.42, q=0.978) | esc=False
+  Voy_ZL3b_H3_B            | anagram_glyph | it14_tail            | cov4=0.183(Z=+48.23, q=0.005) | bi_dBpt=-0.004(Z=-1.44, q=1.000) | esc=False
+  Voy_ZL3b_H3_B            | anagram_mdl   | it14_tail            | cov4=0.071(Z=+40.59, q=0.005) | bi_dBpt=-0.001(Z=-0.24, q=0.978) | esc=False
+  Voy_ZL3b_H3_B            | anagram_glyph | de_enhg_1490         | cov4=0.292(Z=+19.07, q=0.005) | bi_dBpt=+0.010(Z=+1.39, q=0.323) | esc=False
+  Voy_ZL3b_H3_B            | anagram_mdl   | de_enhg_1490         | cov4=0.157(Z=+22.09, q=0.005) | bi_dBpt=-0.005(Z=-0.76, q=1.000) | esc=False
+  Voy_ZL3b_H1_A            | anagram_glyph | latin_celsus_v       | cov4=0.204(Z=+26.39, q=0.005) | bi_dBpt=-0.005(Z=-2.05, q=1.000) | esc=False
+  Voy_ZL3b_H1_A            | anagram_mdl   | latin_celsus_v       | cov4=0.161(Z=+16.85, q=0.005) | bi_dBpt=+0.005(Z=+1.07, q=0.505) | esc=False
+  Voy_ZL3b_H1_A            | anagram_glyph | it14_tail            | cov4=0.242(Z=+75.41, q=0.005) | bi_dBpt=+0.003(Z=+1.05, q=0.552) | esc=False
+  Voy_ZL3b_H1_A            | anagram_mdl   | it14_tail            | cov4=0.069(Z=+20.87, q=0.005) | bi_dBpt=+0.008(Z=+2.13, q=0.152) | esc=False
+  Voy_ZL3b_H1_A            | anagram_glyph | de_enhg_1490         | cov4=0.376(Z=+31.60, q=0.005) | bi_dBpt=+0.007(Z=+1.48, q=0.318) | esc=False
+  Voy_ZL3b_H1_A            | anagram_mdl   | de_enhg_1490         | cov4=0.153(Z=+19.96, q=0.005) | bi_dBpt=+0.001(Z=+0.82, q=0.613) | esc=False
+  Voy_v101_CurrierB_full   | anagram_glyph | latin_celsus_v       | cov4=0.271(Z=+20.11, q=0.005) | bi_dBpt=-0.001(Z=-0.17, q=0.959) | esc=False
+  Voy_v101_CurrierB_full   | anagram_mdl   | latin_celsus_v       | cov4=0.271(Z=+20.11, q=0.005) | bi_dBpt=-0.001(Z=-0.17, q=0.959) | esc=False
+  Voy_v101_CurrierB_full   | anagram_glyph | it14_tail            | cov4=0.229(Z=+71.37, q=0.005) | bi_dBpt=-0.012(Z=-4.27, q=1.000) | esc=False
+  Voy_v101_CurrierB_full   | anagram_mdl   | it14_tail            | cov4=0.229(Z=+71.37, q=0.005) | bi_dBpt=-0.012(Z=-4.27, q=1.000) | esc=False
+  Voy_v101_CurrierB_full   | anagram_glyph | de_enhg_1490         | cov4=0.449(Z=+33.36, q=0.005) | bi_dBpt=-0.003(Z=-0.33, q=0.978) | esc=False
+  Voy_v101_CurrierB_full   | anagram_mdl   | de_enhg_1490         | cov4=0.449(Z=+33.36, q=0.005) | bi_dBpt=-0.003(Z=-0.33, q=0.978) | esc=False
+  Voy_v101_CurrierA_full   | anagram_glyph | latin_celsus_v       | cov4=0.256(Z=+24.31, q=0.005) | bi_dBpt=-0.000(Z=-0.01, q=0.854) | esc=False
+  Voy_v101_CurrierA_full   | anagram_mdl   | latin_celsus_v       | cov4=0.256(Z=+24.31, q=0.005) | bi_dBpt=-0.000(Z=-0.01, q=0.854) | esc=False
+  Voy_v101_CurrierA_full   | anagram_glyph | it14_tail            | cov4=0.101(Z=+18.04, q=0.005) | bi_dBpt=-0.006(Z=-1.73, q=1.000) | esc=False
+  Voy_v101_CurrierA_full   | anagram_mdl   | it14_tail            | cov4=0.101(Z=+18.04, q=0.005) | bi_dBpt=-0.006(Z=-1.73, q=1.000) | esc=False
+  Voy_v101_CurrierA_full   | anagram_glyph | de_enhg_1490         | cov4=0.354(Z=+26.73, q=0.005) | bi_dBpt=+0.004(Z=+0.38, q=0.763) | esc=False
+  Voy_v101_CurrierA_full   | anagram_mdl   | de_enhg_1490         | cov4=0.354(Z=+26.73, q=0.005) | bi_dBpt=+0.004(Z=+0.38, q=0.763) | esc=False
+  Voy_v101_H2_B            | anagram_glyph | latin_celsus_v       | cov4=0.325(Z=+31.86, q=0.005) | bi_dBpt=+0.008(Z=+1.67, q=0.257) | esc=False
+  Voy_v101_H2_B            | anagram_mdl   | latin_celsus_v       | cov4=0.325(Z=+31.86, q=0.005) | bi_dBpt=+0.008(Z=+1.67, q=0.257) | esc=False
+  Voy_v101_H2_B            | anagram_glyph | it14_tail            | cov4=0.206(Z=+52.46, q=0.005) | bi_dBpt=-0.010(Z=-2.03, q=1.000) | esc=False
+  Voy_v101_H2_B            | anagram_mdl   | it14_tail            | cov4=0.206(Z=+52.46, q=0.005) | bi_dBpt=-0.010(Z=-2.03, q=1.000) | esc=False
+  Voy_v101_H2_B            | anagram_glyph | de_enhg_1490         | cov4=0.389(Z=+28.17, q=0.005) | bi_dBpt=+0.022(Z=+2.00, q=0.152) | esc=False
+  Voy_v101_H2_B            | anagram_mdl   | de_enhg_1490         | cov4=0.389(Z=+28.17, q=0.005) | bi_dBpt=+0.022(Z=+2.00, q=0.152) | esc=False
+  Voy_v101_H3_B            | anagram_glyph | latin_celsus_v       | cov4=0.261(Z=+21.33, q=0.005) | bi_dBpt=+0.003(Z=+1.49, q=0.318) | esc=False
+  Voy_v101_H3_B            | anagram_mdl   | latin_celsus_v       | cov4=0.261(Z=+21.33, q=0.005) | bi_dBpt=+0.003(Z=+1.49, q=0.318) | esc=False
+  Voy_v101_H3_B            | anagram_glyph | it14_tail            | cov4=0.228(Z=+39.14, q=0.005) | bi_dBpt=-0.002(Z=-0.60, q=1.000) | esc=False
+  Voy_v101_H3_B            | anagram_mdl   | it14_tail            | cov4=0.228(Z=+39.14, q=0.005) | bi_dBpt=-0.002(Z=-0.60, q=1.000) | esc=False
+  Voy_v101_H3_B            | anagram_glyph | de_enhg_1490         | cov4=0.434(Z=+36.42, q=0.005) | bi_dBpt=+0.015(Z=+1.60, q=0.318) | esc=False
+  Voy_v101_H3_B            | anagram_mdl   | de_enhg_1490         | cov4=0.434(Z=+36.42, q=0.005) | bi_dBpt=+0.015(Z=+1.60, q=0.318) | esc=False
+  Voy_v101_H1_A            | anagram_glyph | latin_celsus_v       | cov4=0.161(Z=+17.14, q=0.005) | bi_dBpt=+0.003(Z=+0.59, q=0.709) | esc=False
+  Voy_v101_H1_A            | anagram_mdl   | latin_celsus_v       | cov4=0.161(Z=+17.14, q=0.005) | bi_dBpt=+0.003(Z=+0.59, q=0.709) | esc=False
+  Voy_v101_H1_A            | anagram_glyph | it14_tail            | cov4=0.145(Z=+47.91, q=0.005) | bi_dBpt=+0.005(Z=+0.99, q=0.552) | esc=False
+  Voy_v101_H1_A            | anagram_mdl   | it14_tail            | cov4=0.145(Z=+47.91, q=0.005) | bi_dBpt=+0.005(Z=+0.99, q=0.552) | esc=False
+  Voy_v101_H1_A            | anagram_glyph | de_enhg_1490         | cov4=0.334(Z=+28.08, q=0.005) | bi_dBpt=+0.002(Z=+0.28, q=0.826) | esc=False
+  Voy_v101_H1_A            | anagram_mdl   | de_enhg_1490         | cov4=0.334(Z=+28.08, q=0.005) | bi_dBpt=+0.002(Z=+0.28, q=0.826) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_glyph | arabic_qanun_lm      | cov4=0.384(Z=+29.01, q=0.005) | bi_dBpt=-0.012(Z=-3.17, q=1.000) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_mdl   | arabic_qanun_lm      | cov4=0.183(Z=+18.61, q=0.005) | bi_dBpt=+0.001(Z=+0.33, q=0.763) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_glyph | hebrew_moreh_tail_lm | cov4=0.400(Z=+16.69, q=0.005) | bi_dBpt=-0.000(Z=-0.11, q=0.887) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_mdl   | hebrew_moreh_tail_lm | cov4=0.190(Z=+9.66, q=0.005) | bi_dBpt=-0.003(Z=-0.84, q=1.000) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_glyph | turkish_boun_lm      | cov4=0.362(Z=+21.45, q=0.005) | bi_dBpt=-0.001(Z=-0.28, q=0.978) | esc=False
+  Voy_ZL3b_CurrierB_full   | anagram_mdl   | turkish_boun_lm      | cov4=0.171(Z=+9.84, q=0.005) | bi_dBpt=+0.004(Z=+4.11, q=0.104) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_glyph | arabic_qanun_lm      | cov4=0.339(Z=+28.45, q=0.005) | bi_dBpt=-0.002(Z=-1.63, q=1.000) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_mdl   | arabic_qanun_lm      | cov4=0.160(Z=+17.54, q=0.005) | bi_dBpt=-0.006(Z=-1.69, q=1.000) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_glyph | hebrew_moreh_tail_lm | cov4=0.391(Z=+14.72, q=0.005) | bi_dBpt=+0.007(Z=+1.49, q=0.318) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_mdl   | hebrew_moreh_tail_lm | cov4=0.164(Z=+9.92, q=0.005) | bi_dBpt=-0.000(Z=-0.01, q=0.887) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_glyph | turkish_boun_lm      | cov4=0.423(Z=+20.01, q=0.005) | bi_dBpt=+0.003(Z=+0.81, q=0.605) | esc=False
+  Voy_ZL3b_CurrierA_full   | anagram_mdl   | turkish_boun_lm      | cov4=0.179(Z=+10.96, q=0.005) | bi_dBpt=+0.004(Z=+1.48, q=0.318) | esc=False
+  Voy_v101_CurrierB_full   | anagram_glyph | arabic_qanun_lm      | cov4=0.449(Z=+25.80, q=0.005) | bi_dBpt=+0.013(Z=+2.98, q=0.139) | esc=False
+  Voy_v101_CurrierB_full   | anagram_mdl   | arabic_qanun_lm      | cov4=0.449(Z=+25.80, q=0.005) | bi_dBpt=+0.013(Z=+2.98, q=0.139) | esc=False
+  Voy_v101_CurrierB_full   | anagram_glyph | hebrew_moreh_tail_lm | cov4=0.479(Z=+12.60, q=0.005) | bi_dBpt=+0.012(Z=+2.43, q=0.104) | esc=False
+  Voy_v101_CurrierB_full   | anagram_mdl   | hebrew_moreh_tail_lm | cov4=0.479(Z=+12.60, q=0.005) | bi_dBpt=+0.012(Z=+2.43, q=0.104) | esc=False
+  Voy_v101_CurrierB_full   | anagram_glyph | turkish_boun_lm      | cov4=0.434(Z=+14.46, q=0.005) | bi_dBpt=-0.002(Z=-1.03, q=1.000) | esc=False
+  Voy_v101_CurrierB_full   | anagram_mdl   | turkish_boun_lm      | cov4=0.434(Z=+14.46, q=0.005) | bi_dBpt=-0.002(Z=-1.03, q=1.000) | esc=False
+  Voy_v101_CurrierA_full   | anagram_glyph | arabic_qanun_lm      | cov4=0.330(Z=+17.25, q=0.005) | bi_dBpt=-0.007(Z=-0.99, q=1.000) | esc=False
+  Voy_v101_CurrierA_full   | anagram_mdl   | arabic_qanun_lm      | cov4=0.330(Z=+17.25, q=0.005) | bi_dBpt=-0.007(Z=-0.99, q=1.000) | esc=False
+  Voy_v101_CurrierA_full   | anagram_glyph | hebrew_moreh_tail_lm | cov4=0.349(Z=+10.82, q=0.005) | bi_dBpt=+0.002(Z=+0.38, q=0.763) | esc=False
+  Voy_v101_CurrierA_full   | anagram_mdl   | hebrew_moreh_tail_lm | cov4=0.349(Z=+10.82, q=0.005) | bi_dBpt=+0.002(Z=+0.38, q=0.763) | esc=False
+  Voy_v101_CurrierA_full   | anagram_glyph | turkish_boun_lm      | cov4=0.324(Z=+15.26, q=0.005) | bi_dBpt=+0.010(Z=+2.42, q=0.152) | esc=False
+  Voy_v101_CurrierA_full   | anagram_mdl   | turkish_boun_lm      | cov4=0.324(Z=+15.26, q=0.005) | bi_dBpt=+0.010(Z=+2.42, q=0.152) | esc=False
+
+--- VERBATIM FIRST-5 HELD-OUT DECODED LINES (WITH ANAGRAM CANDIDATES) ---
+
+[Pos_Anagram_Mono_Latin|anagram_glyph|latin_celsus_v] cov4=0.381 Z_hit4=+161.37 Z_bi=+9.61
+  L0: CT=ghipv glmnnpry by lpuy ntvxz bgiirvy prvvyz b -> ANA=[eflor] coquitur in cibo alvum leniter [illmot] [aaimnr] [aabcirss] [e | GT=flore coquitur in cibo alvum leniter mollit marina brassica 
+  L1: CT=ai bdnpuyz ntvxz ilry glmnnpry ffggipr bglptt -> ANA=ex omnibus alvum [ceit] coquitur propter [aaciimmnor] cum | GT=ex omnibus alvum ciet coquitur propter acrimoniam cum
+  L2: CT=bcfnyy bgilt dlopprtz bddltyyyyyzz dglntvvyz  -> ANA=pingui carne stomacho [aciiiiimmnss] [acillmrsu] in medicina albae et | GT=pingui carne stomacho inimicissima scillarum in medicina alb
+  L3: CT=bhiityz bcgity imnt bddeelttyyyz ghinry ddnrt -> ANA=[aeefimn] nigrae quae [aacddiiimnss] fuerit [aiiilmsstu] erit huic | GT=feminae nigrae quae candidissima fuerit utilissima erit huic
+  L4: CT=degtyy bdlnryy defgiryy emnp gilnvyz i pxxy d -> ANA=aridis [ciinstu] [deiiprst] quod [ceilmru] e vivo est | GT=aridis tunicis direptis quod relicum e vivo est
+
+[Pos_Anagram_Homo_Latin|anagram_mdl|latin_celsus_v] cov4=0.328 Z_hit4=+147.48 Z_bi=+8.66
+  L0: CT=posora paorydeorkeeeiinpataiin okpaorchsaidai -> ANA=ipsi [acdeoqrtuu] [acdeinrtu] inter/terni [eeilrssstv] [aabcirsss] et  | GT=his decoquatur abscedunt inter silvestres brassicas et lapsa
+  L1: CT=oryraiininainorpepaetyely orotaryalpepetoeny  -> ANA=altitudine [iirssstuu] foliis sinapi similis nisi [acddiinor] esset | GT=altitudine hirsutis foliis sinapi similis nisi candidior ess
+  L2: CT=otaieryalyody cphcphdypeokorodyke saiote kaic -> ANA=[eflor] coquitur in cibo alvum leniter [illmot] [aaimnr] [aabcirss] | GT=flore coquitur in cibo alvum leniter mollit marina brassica
+  L3: CT=elyaryaiokeqotsaalsoaietyrakopech nach faarya -> ANA=[eeeeiimmnssstuv] eis omnibus alvum [ceit] coquitur propter [aaciimmno | GT=vehementissime ex omnibus alvum ciet coquitur propter acrimo
+  L4: CT=fakama otefasheolyetyra otcfharchka okeodypoo -> ANA=cum pingui carne composita [aciiiiimmnss] [acillmrsu] in medicina | GT=cum pingui carne stomacho inimicissima scillarum in medicina
+
+[Pos_Anagram_It14|anagram_glyph|it14_tail] cov4=0.565 Z_hit4=+259.45 Z_bi=+28.52
+  L0: CT=chirty grryy i dfiry biv gpprtyz i defgiirtyz -> ANA=[aefgit] [iirtt] e pesti nel mortaio e distempera con aceto | GT=fegati triti e pesti nel mortaio e distempera con aceto
+  L1: CT=p bpxy i egnppu efgiiprr i hptvv eilpv -> ANA=o vino e bruodo predetto e fallo dolce | GT=o vino e bruodo predetto e fallo dolce
+  L2: CT=p dilpprt ilpz nr npvxy i irtv fgiirttx dy -> ANA=o [aceoost] come tu vuoli e tale [aaeeprtv] si | GT=o acetoso come tu vuoli e tale peverata si
+  L3: CT=fnp egit blp bgilt deilprtyz dlrtttvxy i blp -> ANA=[opu] [ader] con carne [acdeimost] [aaacilstv] e con | GT=puo dare con carne domestica salvatica e con
+  L4: CT=dfiil ei gilxyy ey fgiipv i girtv bglty -> ANA=pesce de [ceiirv] di [eelopr] e altre carni | GT=pesce de civeri di lepore e altre carni
+
+[Neg_S6_markov|anagram_glyph|latin_celsus_v] cov4=0.328 Z_hit4=+21.16 Z_bi=-0.72
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> ANA=[iill] [aaaeilv] levi [aaiilss] [aaill] [aai] levi levi
+  L1: CT=dar or lty al dey okdy chal ar eol -> ANA=sil li [lsu] li tus suis levi li [ilt]
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> ANA=li [eiuv] vetus vetus alia li li sil alvi li
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol s -> ANA=alis [esttuv] [eisstuv] [aaail] levi tus [isssu] li lvi li ustis
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin ol -> ANA=[ilt] li [essuv] [eisttuv] levi [essttuv] [aaeiilsv] [eiilsttuv] alia
+
+[Neg_S6_markov|anagram_glyph|it14_tail] cov4=0.254 Z_hit4=+39.77 Z_bi=+1.43
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> ANA=[bbii] [ailooor] bria [eiilnoo] [iloot] [ioo] tria bria
+  L1: CT=dar or lty al dey okdy chal ar eol -> ANA=[cit] ti [bno] [bi] [cco] noci bria ti [bci]
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> ANA=[bi] [aior] rocca rocca olio ti [bi] [bii] [ilor] [bi]
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol s -> ANA=[cilo] [acccor] [acceior] [ilooo] bria con [cceio] [bi] [irt] ti [ccei
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin ol -> ANA=[cit] [bi] corna [acceior] bria [acccnor] [aeiiloor] [abcciinor] olio
+
+[Neg_S6_markov|anagram_glyph|de_enhg_1490] cov4=0.453 Z_hit4=+36.14 Z_bi=+1.26
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> ANA=esse [aensttt] seen [adesstt] [aistt] [stt] sein/eins seen
+  L1: CT=dar or lty al dey okdy chal ar eol -> ANA=sie/sei [is] ein/nie es ein/nie sied/seid seen [is] sen
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> ANA=es sein/eins einen einen stat [is] es ser [anst] es
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol s -> ANA=[aest] einenn [eeeinns] statt seen [din] [eeeis] es [ins] [is] eines
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin ol -> ANA=[ins] es deine [eeinnns] seen [deeinnn] [aeensstt] [eeinnnnss] stat
+
+[Neg_S6_markov|anagram_glyph|arabic_qanun_lm] cov4=0.465 Z_hit4=+24.77 Z_bi=+2.22
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> ANA=amam [ablllqw] qwam [aablllt] [ablly] [all] aqwy/qwya qwam
+  L1: CT=dar or lty al dey okdy chal ar eol -> ANA=[ahy] ay ytm ma [hly] thya qwam ay lma/mal
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> ANA=ma aqwy/qwya yqwlh yqwlh albl ay ma amn qabl/aqbl ma
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol s -> ANA=balh wqlylh llwqayh [ablll] qwam tly [ahhly] ma [aqy] ay [ahlly]
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin ol -> ANA=aly ma [hqtwy] [alllqwy] qwam [hllqtwy] [aablllqw] [aallmqtwy] albl
+
+[Neg_S6_markov|anagram_glyph|hebrew_moreh_tail_lm] cov4=0.470 Z_hit4=+15.44 Z_bi=-0.75
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> ANA=[hhww] [amrwyyy] rwah/wrah [bmnwwyy] [Cmwyy] [wyy] wCar rwah/wrah
+  L1: CT=dar or lty al dey okdy chal ar eol -> ANA=wCh wC Chn/Cnh wh [Chy] Cwnh/wChn rwah/wrah wC hyw
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> ANA=wh wCar Cyrah Cyrah ymyw wC wh whn [amwy] wh
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol s -> ANA=hywm Cyyrah [Cabhrwy] [mwyyy] rwah/wrah Cny [Cbhhw] wh [Caw] wC hywCb
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin ol -> ANA=wyC wh Cnrah [Cabrwyy] rwah/wrah [Cahnryy] [abmrwwyy] [Cahnrwwyy] ymyw
+
+[Neg_S6_markov|anagram_glyph|turkish_boun_lm] cov4=0.432 Z_hit4=+16.44 Z_bi=+0.78
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> ANA=[iitt] [ailnttt] atan [ailnstt] [illtt] [itt] alin/ilan atin/inta
+  L1: CT=dar or lty al dey okdy chal ar eol -> ANA=ilk al [rst] ti [ikr] [akrs] atin/inta li/il ait/ati
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> ANA=ta iran inkar/karin inkar/karin [altt] al ta [ast] [alnt] ta
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol s -> ANA=[iklt] irakin karnina [alttt] atin/inta [irs] [akknr] ta [iln] li/il i
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin ol -> ANA=ali ta [aknrs] [aaiinnr] atin/inta [aiiknrs] [aailnntt] [aaiiinrst] [a
+
+[TOP_VOY|Voy_ZL3b_CurrierB_full|anagram_glyph|arabic_qanun_lm] cov4=0.384 Z_hit4=+29.01 Z_bi=-3.17
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al  -> ANA=[aaahlwwy] [aaahwy] [qqwwwy] [wyy] aqwy/qwya alawl qwy la [ly] alwqayh
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lka -> ANA=[ahlqqwwy] [aalqqwwy] [alqqwwy] [lqwwy] [ly] [aaqwwy] waly/awly aSla w
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qoke -> ANA=[aahlqqwwwy] walSaqh [Saaaallqqwwwy] [ahlqwwy] walqya/alwaqy alwqayh/a
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain c -> ANA=[aaaahlqwwy] [aallqw] [a] [aawy] waly/awly walqya/alwaqy [Sallqw] qwl 
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal kee -> ANA=[aaallq] [w] aSl [ly] la [aawy] awayl alqwh/lqwah waqwl [aaahllw] [aaa
+
+[TOP_VOY|Voy_ZL3b_CurrierB_full|anagram_glyph|de_enhg_1490] cov4=0.287 Z_hit4=+39.76 Z_bi=-3.54
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al  -> ANA=[adeennst] [eennst] [ddstuu] [nst] seud [eeeet] und/dun an an gesteen 
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lka -> ANA=[deegnstu] geseuedt [deegstu] [adntu] an seuedt [annt] hacc seund gese
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qoke -> ANA=[ddeeenstuu] [acdehnu] [accdeeeghsttu] [deenstu] geseet/gestee gesteen
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain c -> ANA=[deeeeenstu] [eeeegt] [n] [eest] [aent] geseet/gestee gehact [deu] [ee
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal kee -> ANA=[eeeeeg] [d] [ach] an en [eest] [acnnt] [adenu] [adntu] [aeeennt] [dee
+
+[TOP_VOY|Voy_ZL3b_CurrierB_full|anagram_glyph|hebrew_moreh_tail_lm] cov4=0.400 Z_hit4=+16.69 Z_bi=-0.11
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al  -> ANA=[ammrtwww] [ammtww] [arrtyy] [aty] rawy/wyra [hhtww] [ryy] mw/wm yw [a
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lka -> ANA=[ahmrtwwy] wtyarwhw whraywt [rtwyy] yw wtaryw/wtwary ywmt/ymwt kllw/wl
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qoke -> ANA=[ahmrrtwwyy] [klmrwwy] [ahkllrttwwwwy] hamyrwt/whtarym [ahtwww] [ahmtw
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain c -> ANA=[ahmrtwwwwy] [hhtwww] m awtw/watw [twwy] [ahtwww] hwlkwt hry [ammtwww]
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal kee -> ANA=[hhwwww] r wkl/klw yw mh/hm awtw/watw [lmtwy] [mrwwy] [mrtwy] [hmmtwww
+
+[TOP_VOY|Voy_ZL3b_H1_A|anagram_glyph|it14_tail] cov4=0.242 Z_hit4=+75.41 Z_bi=+1.05
+  L0: CT=ykeey sheor tos checkhy dain cheos cheockhy s -> ANA=[oottt] stato [ost] [aaosstt] [deip] [aosst] [aaoosstt] [deost]
+  L1: CT=saiin choky cheor shy -> ANA=[eiips] [aoost] stato [aos]
+  L2: CT=qoar shar qopcholy qokod chepy dar sheey okor -> ANA=[deot] [aest] [adooostt] [ddoot] stato [det] stato otto [aosstt] [deio
+  L3: CT=dshody qocthy chockhy dal chedy qokeody dalda -> ANA=[addoos] [adoost] [aaoosst] [det] [adost] [ddooott] [ddeeiipt] [adeiio
+  L4: CT=qokeol chol qodaiin chol cheody qokechy daiin -> ANA=[doottt] taso [ddeiiop] taso [adoost] [adoostt] piedi [adoostt] [det]
+
+[TOP_VOY|Voy_ZL3b_H2_B|anagram_glyph|latin_celsus_v] cov4=0.229 Z_hit4=+41.00 Z_bi=+0.04
+  L0: CT=dshedy sheedy qokedy chedy teedy qokeedy -> ANA=sensit [eiinst] [imnstu] inest [iinst] minutis
+  L1: CT=qokeedy dkedy olshedy qokal shckhy olkeedy -> ANA=minutis [insst] ruentis murti tentet [iinrstu]
+  L2: CT=dsheedy oteedy qotar chekar orshedy saiin -> ANA=[eiinsst] [iinstu] ictum [ceiitt] [ceinstu] potio
+  L3: CT=okaiin otchdy qokain shedy qokeey qotedy -> ANA=[iooptu] [ensttu] optumi inest minuti [imnstu]
+  L4: CT=qokain otchedy skeey rcheky dal okeedy -> ANA=optumi [einsttu] [iintt] citent [irs] [iinstu]
+
+[TOP_VOY|Voy_ZL3b_CurrierB_full|anagram_glyph|turkish_boun_lm] cov4=0.362 Z_hit4=+21.45 Z_bi=-0.28
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al  -> ANA=[aaaklnrs] kaslar [iiklnn] [dkl] ikna [aaiil] din sa/as da markali kra
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lka -> ANA=[aiiklmnr] [aaiiklmn] aklimin [adiln] da kanali [adls] inan inkar/kari
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qoke -> ANA=[aaiiiklnnr] [aaiinnr] [aaaiiikllmnnn] [aiiklnr] aklima markali nasil 
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain c -> ANA=[aaaaiiklnr] [aaiilm] [s] akla [aadl] aklima imanli/milani [iin] [aaak
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal kee -> ANA=[aaaiim] [n] ani da is akla [adlns] [aainr] nasil [aaailrs] [aaan] [ii

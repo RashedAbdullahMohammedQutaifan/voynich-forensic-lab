@@ -17,10 +17,19 @@ data/processed/e3_blind_visual/*.png
 data/processed/e3_cv_qa/*.png
 data/processed/e4_cv_qa/*.png
 
-# Local untracked forensic audit reports
+# Local untracked forensic & release audit reports
 VOYNICH_BOOTSTRAP_E1_REPORT.md
 *_FORENSIC_REPORT.md
 *_HARDENING_REPORT.md
+HUNTER_SPRINT_*_REPORT.md
+RELEASE_PACKAGING_REPORT.md
+
+# Re-fetchable Sprint 4 non-European raw corpora & derived caches (see sprint4_showdown/logs/sources_manifest.json)
+experiments/hunter_sprints/sprint4_showdown/data/
+
+# Stray temporary logs
+*.log
+*.tmp
 
 # OS & editor artifacts
 .DS_Store

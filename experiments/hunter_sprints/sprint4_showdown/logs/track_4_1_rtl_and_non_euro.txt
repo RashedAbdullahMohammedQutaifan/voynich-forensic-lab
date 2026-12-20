@@ -1,0 +1,515 @@
+=== TRACK 4.1 — RTL DIRECTIONALITY & NON-EUROPEAN LANGUAGES (ARABIC / HEBREW / TURKISH) ===
+Total runtime: 766.7s | GPU: NVIDIA GeForce GTX 1660 Ti
+4.1A GWOT Escalated: 0/36 | 4.1B Char Escalated: 0/80 | Abjad cov3 flags: 36
+
+--- 4.1A GWOT CALIBRATION POSITIVES (alpha_freq=0.02 & 0.00) ---
+  Pos_Nom_Reversed_It14_WrongLTR   | it14_tail            | LTR_on_RTL | af=0.02 | s=42 | top1=0.041 top5=0.163 | dP=+0.691(Z=+5.19) dS=+0.355(Z=+11.94) dGW=+0.187(Z=+4.52) gate=True
+  Pos_Nom_Reversed_It14_FixedRTL   | it14_tail            | RTL        | af=0.02 | s=42 | top1=0.520 top5=0.663 | dP=+1.138(Z=+8.01) dS=+0.703(Z=+22.16) dGW=+0.332(Z=+7.91) gate=True
+  Pos_Nom_Reversed_It14_WrongLTR   | it14_tail            | LTR_on_RTL | af=0.00 | s=42 | top1=0.051 top5=0.112 | dP=+0.735(Z=+5.39) dS=+0.394(Z=+12.12) dGW=+0.197(Z=+4.78) gate=True
+  Pos_Nom_Reversed_It14_FixedRTL   | it14_tail            | RTL        | af=0.00 | s=42 | top1=0.531 top5=0.663 | dP=+1.123(Z=+7.90) dS=+0.686(Z=+21.72) dGW=+0.328(Z=+7.80) gate=True
+  Pos_Nom_arabic_abjad_1Key        | arabic_qanun_lm      | LTR        | af=0.02 | s=42 | top1=0.077 top5=0.231 | dP=+0.278(Z=+7.15) dS=+0.200(Z=+12.29) dGW=+0.304(Z=+8.78) gate=True
+  Pos_Nom_arabic_abjad_1Key        | arabic_qanun_lm      | LTR        | af=0.02 | s=43 | top1=0.077 top5=0.185 | dP=+0.300(Z=+7.32) dS=+0.206(Z=+13.31) dGW=+0.281(Z=+7.66) gate=True
+  Pos_Nom_arabic_abjad_1Key        | arabic_qanun_lm      | LTR        | af=0.02 | s=44 | top1=0.092 top5=0.215 | dP=+0.294(Z=+7.76) dS=+0.205(Z=+13.82) dGW=+0.293(Z=+8.99) gate=True
+  Pos_Nom_arabic_abjad_1Key        | arabic_qanun_lm      | LTR        | af=0.02 | s=45 | top1=0.077 top5=0.200 | dP=+0.296(Z=+7.27) dS=+0.209(Z=+13.67) dGW=+0.285(Z=+9.01) gate=True
+  Pos_Nom_arabic_abjad_1Key        | arabic_qanun_lm      | LTR        | af=0.02 | s=46 | top1=0.077 top5=0.215 | dP=+0.293(Z=+7.10) dS=+0.191(Z=+12.90) dGW=+0.291(Z=+8.47) gate=True
+  Pos_Nom_arabic_abjad_1Key        | arabic_qanun_lm      | LTR        | af=0.00 | s=42 | top1=0.077 top5=0.215 | dP=+0.310(Z=+7.53) dS=+0.216(Z=+13.79) dGW=+0.305(Z=+9.20) gate=True
+  Pos_Nom_hebrew_abjad_1Key        | hebrew_moreh_tail_lm | LTR        | af=0.02 | s=42 | top1=0.089 top5=0.222 | dP=+0.140(Z=+6.22) dS=+0.098(Z=+7.30) dGW=+0.147(Z=+6.55) gate=True
+  Pos_Nom_hebrew_abjad_1Key        | hebrew_moreh_tail_lm | LTR        | af=0.02 | s=43 | top1=0.089 top5=0.200 | dP=+0.144(Z=+6.54) dS=+0.100(Z=+6.94) dGW=+0.148(Z=+5.34) gate=True
+  Pos_Nom_hebrew_abjad_1Key        | hebrew_moreh_tail_lm | LTR        | af=0.02 | s=44 | top1=0.089 top5=0.200 | dP=+0.124(Z=+5.57) dS=+0.089(Z=+5.92) dGW=+0.147(Z=+5.96) gate=True
+  Pos_Nom_hebrew_abjad_1Key        | hebrew_moreh_tail_lm | LTR        | af=0.02 | s=45 | top1=0.089 top5=0.211 | dP=+0.135(Z=+6.34) dS=+0.099(Z=+6.33) dGW=+0.145(Z=+5.85) gate=True
+  Pos_Nom_hebrew_abjad_1Key        | hebrew_moreh_tail_lm | LTR        | af=0.02 | s=46 | top1=0.089 top5=0.189 | dP=+0.142(Z=+6.86) dS=+0.100(Z=+6.72) dGW=+0.151(Z=+5.79) gate=True
+  Pos_Nom_hebrew_abjad_1Key        | hebrew_moreh_tail_lm | LTR        | af=0.00 | s=42 | top1=0.133 top5=0.311 | dP=+0.130(Z=+5.72) dS=+0.118(Z=+7.80) dGW=+0.153(Z=+6.63) gate=True
+  Pos_Nom_turkish_aggl_1Key        | turkish_boun_lm      | LTR        | af=0.02 | s=42 | top1=0.134 top5=0.289 | dP=+0.133(Z=+4.82) dS=+0.093(Z=+7.78) dGW=+0.129(Z=+3.08) gate=True
+  Pos_Nom_turkish_aggl_1Key        | turkish_boun_lm      | LTR        | af=0.02 | s=43 | top1=0.113 top5=0.299 | dP=+0.110(Z=+4.41) dS=+0.067(Z=+6.27) dGW=+0.122(Z=+3.16) gate=True
+  Pos_Nom_turkish_aggl_1Key        | turkish_boun_lm      | LTR        | af=0.02 | s=44 | top1=0.144 top5=0.309 | dP=+0.132(Z=+4.80) dS=+0.096(Z=+7.69) dGW=+0.127(Z=+3.52) gate=True
+  Pos_Nom_turkish_aggl_1Key        | turkish_boun_lm      | LTR        | af=0.02 | s=45 | top1=0.113 top5=0.299 | dP=+0.110(Z=+4.53) dS=+0.069(Z=+5.87) dGW=+0.131(Z=+3.40) gate=True
+  Pos_Nom_turkish_aggl_1Key        | turkish_boun_lm      | LTR        | af=0.02 | s=46 | top1=0.155 top5=0.278 | dP=+0.150(Z=+5.43) dS=+0.103(Z=+8.48) dGW=+0.132(Z=+3.40) gate=True
+  Pos_Nom_turkish_aggl_1Key        | turkish_boun_lm      | LTR        | af=0.00 | s=42 | top1=0.134 top5=0.340 | dP=+0.130(Z=+4.77) dS=+0.086(Z=+7.51) dGW=+0.112(Z=+2.82) gate=False
+
+--- 4.1A GWOT NEGATIVE CEILINGS ---
+  arabic_qanun_lm        | max_dP=+0.192 (Z=+3.32) | max_dS=+0.069 (Z=+3.78) | max_dGW=+0.097
+  hebrew_moreh_tail_lm   | max_dP=+0.121 (Z=+3.94) | max_dS=+0.054 (Z=+3.09) | max_dGW=+0.093
+  turkish_boun_lm        | max_dP=+0.186 (Z=+3.73) | max_dS=+0.042 (Z=+2.51) | max_dGW=+0.096
+
+--- 4.1A GWOT BLIND VOYNICH STRIKE (seed=42, alpha_freq=0.02 & 0.00) ---
+  Voy_ZL3b_CurrierB_full   | latin_celsus_v       | RTL | af=0.02 | dP=+0.162(Z=+4.10) dS=+0.037(Z=+2.94) dGW=+0.191(Z=+6.30) esc=False
+  Voy_ZL3b_CurrierB_full   | latin_celsus_v       | RTL | af=0.00 | dP=+0.152(Z=+4.04) dS=+0.028(Z=+2.19) dGW=+0.215(Z=+6.82) esc=False
+  Voy_ZL3b_CurrierB_full   | it14_tail            | RTL | af=0.02 | dP=+0.132(Z=+3.18) dS=+0.053(Z=+5.09) dGW=+0.209(Z=+5.67) esc=False
+  Voy_ZL3b_CurrierB_full   | it14_tail            | RTL | af=0.00 | dP=+0.056(Z=+1.32) dS=+0.017(Z=+1.59) dGW=+0.243(Z=+6.26) esc=False
+  Voy_ZL3b_CurrierB_full   | de_enhg_1490         | RTL | af=0.02 | dP=+0.109(Z=+3.07) dS=+0.015(Z=+1.23) dGW=+0.175(Z=+6.50) esc=False
+  Voy_ZL3b_CurrierB_full   | de_enhg_1490         | RTL | af=0.00 | dP=+0.104(Z=+2.76) dS=+0.007(Z=+0.51) dGW=+0.193(Z=+6.62) esc=False
+  Voy_ZL3b_CurrierA_full   | latin_celsus_v       | RTL | af=0.02 | dP=+0.127(Z=+2.56) dS=+0.015(Z=+0.99) dGW=+0.010(Z=+0.21) esc=False
+  Voy_ZL3b_CurrierA_full   | it14_tail            | RTL | af=0.02 | dP=+0.212(Z=+2.85) dS=+0.010(Z=+0.70) dGW=+0.140(Z=+2.96) esc=False
+  Voy_ZL3b_CurrierA_full   | de_enhg_1490         | RTL | af=0.02 | dP=+0.159(Z=+3.94) dS=+0.017(Z=+1.15) dGW=+0.102(Z=+3.38) esc=False
+  Voy_v101_CurrierB_full   | latin_celsus_v       | RTL | af=0.02 | dP=+0.075(Z=+1.94) dS=+0.071(Z=+5.94) dGW=+0.159(Z=+5.08) esc=False
+  Voy_v101_CurrierB_full   | it14_tail            | RTL | af=0.02 | dP=+0.103(Z=+2.07) dS=+0.062(Z=+5.41) dGW=+0.141(Z=+3.63) esc=False
+  Voy_v101_CurrierB_full   | de_enhg_1490         | RTL | af=0.02 | dP=+0.121(Z=+3.91) dS=+0.066(Z=+6.00) dGW=+0.137(Z=+5.10) esc=False
+  Voy_ZL3b_Q20_Starred_B   | latin_celsus_v       | RTL | af=0.02 | dP=+0.125(Z=+4.47) dS=-0.003(Z=-0.17) dGW=+0.101(Z=+2.54) esc=False
+  Voy_ZL3b_Q20_Starred_B   | it14_tail            | RTL | af=0.02 | dP=+0.111(Z=+3.05) dS=+0.045(Z=+2.67) dGW=+0.129(Z=+2.90) esc=False
+  Voy_ZL3b_Q20_Starred_B   | de_enhg_1490         | RTL | af=0.02 | dP=+0.096(Z=+3.02) dS=-0.001(Z=-0.06) dGW=+0.120(Z=+4.69) esc=False
+  Voy_ZL3b_CurrierB_full   | arabic_qanun_lm      | LTR | af=0.02 | dP=+0.124(Z=+4.13) dS=+0.025(Z=+2.21) dGW=+0.183(Z=+6.02) esc=False
+  Voy_ZL3b_CurrierB_full   | arabic_qanun_lm      | LTR | af=0.00 | dP=+0.088(Z=+2.48) dS=+0.011(Z=+0.90) dGW=+0.214(Z=+7.01) esc=False
+  Voy_ZL3b_CurrierB_full   | arabic_qanun_lm      | RTL | af=0.02 | dP=+0.149(Z=+4.89) dS=+0.023(Z=+1.68) dGW=+0.192(Z=+6.30) esc=False
+  Voy_ZL3b_CurrierB_full   | arabic_qanun_lm      | RTL | af=0.00 | dP=+0.153(Z=+5.00) dS=+0.028(Z=+2.21) dGW=+0.198(Z=+6.29) esc=False
+  Voy_ZL3b_CurrierB_full   | hebrew_moreh_tail_lm | LTR | af=0.02 | dP=+0.124(Z=+5.62) dS=+0.031(Z=+2.56) dGW=+0.183(Z=+6.88) esc=False
+  Voy_ZL3b_CurrierB_full   | hebrew_moreh_tail_lm | LTR | af=0.00 | dP=+0.162(Z=+7.44) dS=+0.052(Z=+4.60) dGW=+0.156(Z=+6.16) esc=False
+  Voy_ZL3b_CurrierB_full   | hebrew_moreh_tail_lm | RTL | af=0.02 | dP=+0.069(Z=+2.94) dS=-0.019(Z=-1.74) dGW=+0.157(Z=+7.07) esc=False
+  Voy_ZL3b_CurrierB_full   | hebrew_moreh_tail_lm | RTL | af=0.00 | dP=+0.097(Z=+4.11) dS=+0.006(Z=+0.50) dGW=+0.169(Z=+7.40) esc=False
+  Voy_ZL3b_CurrierB_full   | turkish_boun_lm      | LTR | af=0.02 | dP=+0.117(Z=+3.56) dS=+0.006(Z=+0.48) dGW=+0.167(Z=+5.01) esc=False
+  Voy_ZL3b_CurrierB_full   | turkish_boun_lm      | LTR | af=0.00 | dP=+0.135(Z=+4.05) dS=+0.000(Z=+0.00) dGW=+0.191(Z=+5.85) esc=False
+  Voy_ZL3b_CurrierB_full   | turkish_boun_lm      | RTL | af=0.02 | dP=+0.099(Z=+3.50) dS=-0.002(Z=-0.13) dGW=+0.165(Z=+5.53) esc=False
+  Voy_ZL3b_CurrierB_full   | turkish_boun_lm      | RTL | af=0.00 | dP=+0.129(Z=+3.69) dS=+0.015(Z=+1.37) dGW=+0.177(Z=+5.49) esc=False
+  Voy_ZL3b_CurrierA_full   | arabic_qanun_lm      | LTR | af=0.02 | dP=+0.144(Z=+2.96) dS=+0.040(Z=+2.74) dGW=+0.092(Z=+2.47) esc=False
+  Voy_ZL3b_CurrierA_full   | arabic_qanun_lm      | RTL | af=0.02 | dP=+0.078(Z=+1.65) dS=-0.019(Z=-1.21) dGW=+0.125(Z=+3.48) esc=False
+  Voy_ZL3b_CurrierA_full   | hebrew_moreh_tail_lm | LTR | af=0.02 | dP=+0.091(Z=+2.79) dS=+0.019(Z=+1.22) dGW=+0.082(Z=+3.35) esc=False
+  Voy_ZL3b_CurrierA_full   | hebrew_moreh_tail_lm | RTL | af=0.02 | dP=+0.080(Z=+2.44) dS=-0.005(Z=-0.36) dGW=+0.082(Z=+3.15) esc=False
+  Voy_ZL3b_CurrierA_full   | turkish_boun_lm      | LTR | af=0.02 | dP=+0.131(Z=+3.51) dS=+0.004(Z=+0.27) dGW=+0.141(Z=+4.16) esc=False
+  Voy_ZL3b_CurrierA_full   | turkish_boun_lm      | RTL | af=0.02 | dP=+0.116(Z=+2.50) dS=+0.019(Z=+1.29) dGW=+0.119(Z=+3.07) esc=False
+  Voy_v101_CurrierB_full   | arabic_qanun_lm      | LTR | af=0.02 | dP=+0.148(Z=+5.16) dS=+0.056(Z=+4.64) dGW=+0.153(Z=+4.78) esc=False
+  Voy_v101_CurrierB_full   | arabic_qanun_lm      | RTL | af=0.02 | dP=+0.180(Z=+5.10) dS=+0.052(Z=+4.34) dGW=+0.172(Z=+5.81) esc=False
+  Voy_v101_CurrierB_full   | hebrew_moreh_tail_lm | LTR | af=0.02 | dP=+0.126(Z=+5.69) dS=+0.051(Z=+4.63) dGW=+0.144(Z=+5.99) esc=False
+  Voy_v101_CurrierB_full   | hebrew_moreh_tail_lm | RTL | af=0.02 | dP=+0.115(Z=+4.77) dS=+0.052(Z=+4.57) dGW=+0.182(Z=+7.40) esc=False
+  Voy_v101_CurrierB_full   | turkish_boun_lm      | LTR | af=0.02 | dP=+0.082(Z=+2.76) dS=+0.037(Z=+3.11) dGW=+0.108(Z=+3.84) esc=False
+  Voy_v101_CurrierB_full   | turkish_boun_lm      | RTL | af=0.02 | dP=+0.127(Z=+3.91) dS=+0.039(Z=+3.44) dGW=+0.139(Z=+4.38) esc=False
+  Voy_v101_CurrierA_full   | arabic_qanun_lm      | LTR | af=0.02 | dP=+0.147(Z=+3.04) dS=-0.003(Z=-0.18) dGW=+0.097(Z=+2.75) esc=False
+  Voy_v101_CurrierA_full   | arabic_qanun_lm      | RTL | af=0.02 | dP=+0.122(Z=+2.68) dS=+0.002(Z=+0.12) dGW=+0.141(Z=+3.99) esc=False
+  Voy_v101_CurrierA_full   | hebrew_moreh_tail_lm | LTR | af=0.02 | dP=+0.107(Z=+3.18) dS=+0.032(Z=+2.10) dGW=+0.040(Z=+1.78) esc=False
+  Voy_v101_CurrierA_full   | hebrew_moreh_tail_lm | RTL | af=0.02 | dP=+0.086(Z=+2.31) dS=+0.028(Z=+2.09) dGW=+0.027(Z=+1.11) esc=False
+  Voy_v101_CurrierA_full   | turkish_boun_lm      | LTR | af=0.02 | dP=+0.060(Z=+1.42) dS=-0.002(Z=-0.14) dGW=+0.125(Z=+3.62) esc=False
+  Voy_v101_CurrierA_full   | turkish_boun_lm      | RTL | af=0.02 | dP=+0.103(Z=+2.27) dS=+0.050(Z=+3.62) dGW=+0.093(Z=+2.64) esc=False
+
+--- 4.1A VERBATIM TOP-25 PAIRS & FIRST-5 HELD-OUT LINES ---
+
+[Pos_Nom_Reversed_It14_FixedRTL|it14_tail] Z_P=+8.01 Z_S=+22.16 Z_GW=+7.91
+  PAIRS: 1:faaian->e*(gt=e) | 2:kachean->con*(gt=con) | 3:okkor->di*(gt=di) | 4:oteeey->a*(gt=a) | 5:taaiar->togli*(gt=togli)
+  PAIRS: 6:lktoor->in*(gt=in) | 7:orar->o*(gt=o) | 8:kakeky->poi*(gt=poi) | 9:ckhaial->la*(gt=la) | 10:kaay->carne*(gt=carne)
+  PAIRS: 11:oraiam->metti(gt=poni) | 12:ckhcheeey->bene*(gt=bene) | 13:aroiin->per(gt=et) | 14:oteein->spezie*(gt=spezie) | 15:taoan->che*(gt=che)
+  PAIRS: 16:shker->il(gt=ova) | 17:tacheshy->de*(gt=de) | 18:lkeaiin->le*(gt=le) | 19:fateam->uno(gt=acqua) | 20:oktes->lardo(gt=oglio)
+  PAIRS: 21:areeky->poco*(gt=poco) | 22:paeeiin->ova(gt=sale) | 23:sakoshy->del*(gt=del) | 24:dashes->si*(gt=si) | 25:aliin->zaffarano*(gt=zaffarano)
+  L0: CT=faaian kaaior faaian oteeey lkeaiin kaaiaiin dashes ore -> DEC=e [kaaior] e a le [kaaiaiin] si [oreey] nella detto | GT=e simili e a le quali si conviene il detto
+  L1: CT=ckhchedy faaian oroeeor okkor taaior kachean oteein sho -> DEC=[ckhchedy] e [oroeeor] di [taaior] con spezie se tu | GT=savore e succhio di melangole con spezie se tu
+  L2: CT=otaiey taaiar pachey orkey ytteaiin areeky okkor aliin  -> DEC=vuoli togli pane [orkey] un poco di zaffarano che | GT=vuoli togli pane abbrusticato un poco di zaffarano che
+  L3: CT=dateaiin saaieey oteein faaian qody arol faaian ckhoeer -> DEC=non [saaieey] spezie e [qody] [arol] e [ckhoeer] per quantita | GT=non colori spezie e fegati triti e pesti nel mortaio
+  L4: CT=faaian paoeel kachean taoeeol orar daaiiin faaian tatei -> DEC=e distempera con pepe o pentola e [tateiin] [cthaal] | GT=e distempera con aceto o vino e bruodo predetto
+
+[Pos_Nom_arabic_abjad_1Key|arabic_qanun_lm] Z_P=+7.15 Z_S=+12.29 Z_GW=+8.78
+  PAIRS: 1:faaian->fy(gt=mn) | 2:kachean->mn(gt=fy) | 3:okkor->aly(gt=aVa) | 4:oteeey->Ely(gt=mnh) | 5:lktoor->an(gt=whw)
+  PAIRS: 6:taaiar->an(gt=hw) | 7:orar->mnha(gt=an) | 8:ckhaial->mE(gt=waVa) | 9:kakeky->wama(gt=Ely) | 10:oteein->Vlk(gt=bh)
+  PAIRS: 11:kaay->ma*(gt=ma) | 12:ckhcheeey->la(gt=ayDa) | 13:taoan->wan(gt=hVa) | 14:tacheshy->fan(gt=aly) | 15:oraiam->lh*(gt=lh)
+  PAIRS: 16:ytcheol->alVy(gt=anh) | 17:sakoshy->byn(gt=kan) | 18:lkeaiin->wla(gt=alty) | 19:aroiin->whw(gt=fyh) | 20:okaiy->ama(gt=wlh)
+  PAIRS: 21:areeky->kan(gt=alnbat) | 22:dashes->En(gt=wqd) | 23:oktes->bl(gt=abn) | 24:shker->ayDa(gt=dysqwrydws) | 25:aliin->hw(gt=ala)
+  L0: CT=dakor kakeky ytkool lkar sakoshy lkeear faeein dashes c -> DEC=[dakor] wama alawl [lkar] byn [lkeear] mma En [ckhkoal] [olcheol] | GT=wVr Ely alqrwH alEtyqh kan SalHa lha wqd yqTE nzf
+  L1: CT=sashein dashes arees arechy faoeey qoeeol alair faeoiin -> DEC=alHrkh En [arees] [arechy] [faoeey] [qoeeol] bma [faeoiin] an tkwn | GT=aldm wqd yEsr dqh lSlabth as abw Hnyfh hw kvyr
+  L2: CT=chaiam kateal ckheam otkeol dakool kaal chkoshy faeety  -> DEC=[chaiam] [kateal] [ckheam] [otkeol] [dakool] [kaal] [chkoshy] lykwn hy [yte | GT=barD alErb balshl waljbl wxDrth daymh wysmw Hty ykwn Cjra
+  L3: CT=areoam okaiy oteky olchey faein saeeey choeeol sakoty o -> DEC=[areoam] ama [oteky] [olchey] [faein] fhy [choeeol] [sakoty] aly | GT=EZyma wlh zhrh byDaa Tybh alrayHh wvmrh swdaa aVa
+  L4: CT=tasheey oltoky qoeeiin qotoin kaeor orchear far oktoar -> DEC=[tasheey] [oltoky] [qoeeiin] End hVh [orchear] [far] [oktoar] | GT=aynEt tHlw wfyha mE Vlk Elqmh wtsmy alqnTs
+
+[Pos_Nom_hebrew_abjad_1Key|hebrew_moreh_tail_lm] Z_P=+6.22 Z_S=+7.30 Z_GW=+6.55
+  PAIRS: 1:faaian->hwa(gt=h) | 2:kachean->at(gt=El) | 3:okkor->ky(gt=at) | 4:taaiar->kmw(gt=la) | 5:lktoor->Cl*(gt=Cl)
+  PAIRS: 6:oteeey->El(gt=hwa) | 7:orar->la(gt=zh) | 8:oteein->ala(gt=ky) | 9:ckhaial->Chm(gt=Cm) | 10:taoan->Chwa(gt=a)
+  PAIRS: 11:kakeky->aw(gt=al) | 12:oraiam->hya(gt=namr) | 13:tacheshy->h(gt=aw) | 14:ckhcheeey->ytElh(gt=b) | 15:sakoshy->mh(gt=braCyt)
+  PAIRS: 16:kaay->kl*(gt=kl) | 17:lkeaiin->lw(gt=w) | 18:yktein->a(gt=aCr) | 19:aroiin->aHd(gt=ytElh) | 20:fateam->yC(gt=lw)
+  PAIRS: 21:dashes->bw(gt=klwmr) | 22:alshein->ayn(gt=Cmwt) | 23:qotoin->zh(gt=dbr) | 24:shker->kpy(gt=wla) | 25:cthtoty->mn(gt=kmw)
+  L0: CT=lkoeey shaky sachety areein dakety kaaan satoan taoeech -> DEC=[lkoeey] [shaky] [sachety] [areein] Caynw bly aynm aHt | GT=knHC ylk yrmyhw mw kb wkywSa bzh dbryw
+  L1: CT=aloeeam okkor oloor faaian chshy okoiin arel sakoshy yt -> DEC=[aloeeam] ky yHs hwa ywdE [okoiin] [arel] mh CyC bEl | GT=wyCmEw at qwl h alhym mthlk bgn braCyt g H
+  L2: CT=choeety oteeey alaal aleeiin qokoey okoiin paeeiin okke -> DEC=[choeety] El kll [aleeiin] [qokoey] [okoiin] twar [okker] | GT=hqwl hwa Cnamr lgbyw Chyh mthlk mCmEwt hlykh
+  L3: CT=lkeoam ckhkor dateaiin otety fakol oktes kaay kaaiin -> DEC=[lkeoam] hry Cmwt [otety] zw whwa kl hdbrym | GT=bzyqh lh lpy hCalh zw hya kl lCwn
+  L4: CT=okker ottoty kachean faaian aroiin dashes sael ytsheol -> DEC=[okker] [ottoty] at hwa aHd bw al [ytsheol] | GT=hlykh Cnamrh El h ytElh klwmr Chya hwCalh
+
+[Pos_Nom_turkish_aggl_1Key|turkish_boun_lm] Z_P=+4.82 Z_S=+7.78 Z_GW=+3.08
+  PAIRS: 1:faaian->bir*(gt=bir) | 2:kachean->bu*(gt=bu) | 3:okkor->de*(gt=de) | 4:oteeey->da*(gt=da) | 5:lktoor->ve(gt=ki)
+  PAIRS: 6:orar->ki(gt=o) | 7:taaiar->olarak(gt=ve) | 8:ckhaial->ve(gt=gibi) | 9:kaay->ti(gt=dir) | 10:oraiam->sonra*(gt=sonra)
+  PAIRS: 11:taoan->du(gt=dedi) | 12:oteein->gibi(gt=olan) | 13:kakeky->di(gt=ama) | 14:tacheshy->daha*(gt=daha) | 15:lkeaiin->cok*(gt=cok)
+  PAIRS: 16:dashes->ama(gt=li) | 17:yktein->ne*(gt=ne) | 18:aroiin->icin(gt=var) | 19:ckhcheeey->ti(gt=icin) | 20:sakoshy->ben*(gt=ben)
+  PAIRS: 21:shker->icinde(gt=mi) | 22:ytcheol->mi(gt=her) | 23:aliin->buyuk(gt=yeni) | 24:paeeiin->ilk(gt=bilim) | 25:fateam->o(gt=ya)
+  L0: CT=ckhkos oleool lkedy faaian ckhkel lkoees okeoal lkeeshy -> DEC=[ckhkos] [oleool] [lkedy] bir [ckhkel] [lkoees] [okeoal] [lkeeshy] [qocheol | GT=eroin bagimlisi genc bir delikanliyla ozlemini cektigi ana ogul iliski
+  L1: CT=ckhean daaiar oloeeaiin ckhchey artol qocheol lksheky o -> DEC=[ckhean] [daaiar] [oloeeaiin] [ckhchey] [artol] [qocheol] [lksheky] [otshes | GT=yasadigini soyluyor anne parayi oduyor ogul mali getiriyor
+  L2: CT=ykeeal faaiar aleos okaiy kakoey daais daeoiin aroiin l -> DEC=ken [faaiar] [aleos] ise [kakoey] [daais] [daeoiin] icin ve | GT=hic korkmuyor musunuz diye soruyorum kaybedecek neyim var ki
+  L3: CT=olkody ckheoan oloor arkes ckhkor kaaior taaan faaian f -> DEC=sa [ckheoan] [oloor] [arkes] ydi [kaaior] [taaan] bir [faeoiin] | GT=diyor yasli kadin zenginlik icinde gecen mutsuz bir hayatin
+  L4: CT=kaochy orkoy ckhkos otaiey ytashy alteal kachean okety  -> DEC=kisi [orkoy] [ckhkos] olan [ytashy] [alteal] bu [okety] sahip [shkey] | GT=son demlerinde eroin bana mutluluk veriyor bu mutlulugun gercek olmadi
+
+[S6_markov|arabic_qanun_lm] Z_P=+2.21 Z_S=+1.80 Z_GW=+2.20
+  PAIRS: 1:or->mn(1.00) | 2:ol->an(0.75) | 3:chedy->fy(1.00) | 4:oiin->mnha(0.61) | 5:ar->la(0.71)
+  PAIRS: 6:al->aly(0.56) | 7:chey->wama(1.00) | 8:aiin->aly(1.00) | 9:shedy->ma(1.00) | 10:shey->ayDa(0.62)
+  PAIRS: 11:cheedy->aVa(0.77) | 12:ain->whw(0.87) | 13:oin->ama(0.67) | 14:dy->alty(0.99) | 15:cheey->En(0.83)
+  PAIRS: 16:char->Vlk(0.88) | 17:r->hw(1.00) | 18:chal->bEd(0.46) | 19:l->lh(0.89) | 20:okedy->hVh(0.84)
+  PAIRS: 21:chor->alVy(1.00) | 22:sheedy->bl(0.84) | 23:sheey->mnh(0.94) | 24:chol->vm(0.97) | 25:qokdy->kan(1.00)
+  L0: CT=ar key deor shkey rar chkedy qolor shaky qoshedy qoly -> DEC=la EZm [deor] [shkey] [rar] [chkedy] [qolor] [shaky] sayr lys
+  L1: CT=or oin shey ol cheey shol aiin ol toin -> DEC=mn ama ayDa an En whVa aly an [toin]
+  L2: CT=qoshey lr qoshey qotam tor chey shoin -> DEC=[qoshey] [lr] [qoshey] [qotam] [tor] wama alHrarh
+  L3: CT=or aktedy dal qopdy om kar y qooiinr -> DEC=mn [aktedy] [dal] [qopdy] Hty [kar] wla [qooiinr]
+  L4: CT=otedy qodar oly lr oiin chedy qotedy sey ser eor ar -> DEC=alwHCy [qodar] qdam [lr] mnha fy xlf kma [ser] alansan la
+
+[S6_markov|hebrew_moreh_tail_lm] Z_P=+1.53 Z_S=+0.65 Z_GW=+2.49
+  PAIRS: 1:or->at(0.72) | 2:ol->hwa(0.72) | 3:chedy->El(1.00) | 4:oiin->ala(0.78) | 5:ar->la(0.83)
+  PAIRS: 6:al->kl(0.82) | 7:chey->mh(0.86) | 8:aiin->Cl(1.00) | 9:shedy->lw(1.00) | 10:shey->zh(0.99)
+  PAIRS: 11:cheedy->aw(1.00) | 12:ain->h(1.00) | 13:oin->kpy(0.82) | 14:dy->hya(1.00) | 15:cheey->Chwa(1.00)
+  PAIRS: 16:char->dbr(0.88) | 17:r->b(1.00) | 18:chal->wla(0.99) | 19:l->ytElh(1.00) | 20:okedy->awtw(0.95)
+  PAIRS: 21:chor->a(1.00) | 22:sheedy->gm(0.80) | 23:sheey->kmw(1.00) | 24:chol->aHd(1.00) | 25:qokdy->bw(1.00)
+  L0: CT=ar key deor shkey rar chkedy qolor shaky qoshedy qoly -> DEC=la lh [deor] [shkey] [rar] [chkedy] [qolor] [shaky] wkk bkk
+  L1: CT=or oin shey ol cheey shol aiin ol toin -> DEC=at kpy zh hwa Chwa mmnw Cl hwa [toin]
+  L2: CT=qoshey lr qoshey qotam tor chey shoin -> DEC=[qoshey] [lr] [qoshey] [qotam] [tor] mh wkn
+  L3: CT=or aktedy dal qopdy om kar y qooiinr -> DEC=at [aktedy] [dal] [qopdy] wayn [kar] hm [qooiinr]
+  L4: CT=otedy qodar oly lr oiin chedy qotedy sey ser eor ar -> DEC=byn [qodar] hal [lr] ala El bEl abl [ser] w la
+
+[S6_markov|turkish_boun_lm] Z_P=+3.07 Z_S=+0.98 Z_GW=+2.46
+  PAIRS: 1:or->ve(1.00) | 2:ol->bir(1.00) | 3:chedy->bu(1.00) | 4:oiin->da(1.00) | 5:ar->ki(1.00)
+  PAIRS: 6:al->de(1.00) | 7:chey->icin(1.00) | 8:aiin->di(0.80) | 9:shedy->o(0.90) | 10:shey->gibi(1.00)
+  PAIRS: 11:cheedy->bir(0.46) | 12:ain->cok(1.00) | 13:oin->olarak(1.00) | 14:dy->her(1.00) | 15:cheey->du(0.95)
+  PAIRS: 16:char->sonra(1.00) | 17:r->ise(0.77) | 18:chal->daha(1.00) | 19:l->ken(0.71) | 20:okedy->ile(1.00)
+  PAIRS: 21:chor->iyi(0.67) | 22:sheedy->ti(0.97) | 23:sheey->ama(1.00) | 24:chol->diye(0.52) | 25:qokdy->var(1.00)
+  L0: CT=ar key deor shkey rar chkedy qolor shaky qoshedy qoly -> DEC=ki butun [deor] [shkey] [rar] [chkedy] [qolor] [shaky] oyle kucuk
+  L1: CT=or oin shey ol cheey shol aiin ol toin -> DEC=ve olarak gibi bir du once di bir [toin]
+  L2: CT=qoshey lr qoshey qotam tor chey shoin -> DEC=[qoshey] [lr] [qoshey] [qotam] [tor] icin onu
+  L3: CT=or aktedy dal qopdy om kar y qooiinr -> DEC=ve [aktedy] [dal] [qopdy] dedi [kar] turk [qooiinr]
+  L4: CT=otedy qodar oly lr oiin chedy qotedy sey ser eor ar -> DEC=eden [qodar] fakat [lr] da bu gecen boyle [ser] kendi ki
+
+[TOP_VOY_RTL_Euro_RTL::Voy_v101_CurrierB_full|de_enhg_1490|RTL] Z_P=+3.91 Z_S=+6.00 Z_GW=+5.10
+  PAIRS: 1:oe->ein(1.00) | 2:am->mit(1.00) | 3:1c89->und(1.00) | 4:oy->der(0.81) | 5:ay->uon(1.00)
+  PAIRS: 6:8am->das(0.53) | 7:1c9->und(1.00) | 8:4ohan->so(1.00) | 9:2c89->in(1.00) | 10:4oham->die(0.62)
+  PAIRS: 11:ae->oder(0.36) | 12:4ohC9->uuol(1.00) | 13:4ohc89->sie(1.00) | 14:8ay->also(0.88) | 15:9->oder(1.00)
+  PAIRS: 16:4ohae->dz(1.00) | 17:e->uuein(0.90) | 18:1c79->auch(0.28) | 19:4oe->thu(0.84) | 20:89->die(1.00)
+  PAIRS: 21:s->dem(0.78) | 22:y->einem(1.00) | 23:2c9->mach(0.95) | 24:4ohC89->es(1.00) | 25:oham->gut(0.80)
+  L0: CT=4o8 4okC79 4ohc79 4ohcc79 ay ae 1y ohCo 1c9 h9 y 1H9 eh -> DEC=[4o8] [4okC79] sie [4ohcc79] uon oder [1y] [ohCo] und [h9] einem nit [ehcc8
+  L1: CT=an 4oz 4ohcc9 1c89 am ehay 1hcc9 ay 1kaY 4ok1c9 4ohC19  -> DEC=zu [4oz] brot und mit [ehay] [1hcc9] uon [1kaY] [4ok1c9] [4ohC19] [4oHc79]
+  L2: CT=1cK9 1hae 4ohcc79 4ohC9 2kco79 4ohccM 2hc9 an 2c8 2cok1 -> DEC=uuirt [1hae] [4ohcc79] uuol [2kco79] [4ohccM] [2hc9] zu [2c8] [2cok1c8(]
+  L3: CT=4ohc19 e1c179 1oehd79 4okan 4okC9 kcay hC( e 4ohcco 82c -> DEC=[4ohc19] [e1c179] [1oehd79] umb [4okC9] [kcay] [hC(] uuein [4ohcco] [82ccok
+  L4: CT=7e 4ohcc79 cco79 ds hCo8ae 1hae 1c8a ehan oehcc9 ay an  -> DEC=[7e] [4ohcc79] [cco79] [ds] [hCo8ae] [1hae] [1c8a] [ehan] [oehcc9] uon zu [
+
+[TOP_VOY_arabic_qanun_lm_LTR::Voy_v101_CurrierB_full|arabic_qanun_lm|LTR] Z_P=+5.16 Z_S=+4.64 Z_GW=+4.78
+  PAIRS: 1:oe->fy(1.00) | 2:am->mn(1.00) | 3:1c89->an(0.41) | 4:oy->aly(0.53) | 5:ay->aly(1.00)
+  PAIRS: 6:8am->Ely(1.00) | 7:1c9->ma(0.40) | 8:4ohan->lh(0.66) | 9:2c89->an(1.00) | 10:4oham->bh(0.64)
+  PAIRS: 11:ae->fwq(0.66) | 12:4ohC9->aVa(0.66) | 13:4ohc89->alVy(0.90) | 14:8ay->mnh(0.69) | 15:9->mn(1.00)
+  PAIRS: 16:4ohae->la(1.00) | 17:e->hy(0.80) | 18:1c79->whw(0.91) | 19:4oe->ayDa(0.50) | 20:89->wama(1.00)
+  PAIRS: 21:s->kl(0.66) | 22:y->kan(1.00) | 23:2c9->ma(1.00) | 24:4ohC89->hw(1.00) | 25:oham->mE(0.88)
+  L0: CT=saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc7 -> DEC=[saehC89] [ehcc89] aw kan [h9] ma [ohCo] [1y] fwq aly [4ohcc79] almzaj [4ok
+  L1: CT=4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9  -> DEC=[4oHc79] [4ohC19] [4ok1c9] [1kaY] aly [1hcc9] [ehay] mn an lma [4oz] mnha
+  L2: CT=2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1 -> DEC=[2cok1c8(] [2c8] mnha [2hc9] [4ohccM] [2kco79] aVa [4ohcc79] [1hae] wlys
+  L3: CT=82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4 -> DEC=[82ccokC9] [4ohcco] hy [hC(] [kcay] [4okC9] bl [1oehd79] [e1c179] [4ohc19]
+  L4: CT=4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohc -> DEC=[4odo] [T] mnha aly [oehcc9] [ehan] [1c8a] [1hae] [hCo8ae] [ds] [cco79] [4o
+
+[TOP_VOY_arabic_qanun_lm_RTL::Voy_v101_CurrierB_full|arabic_qanun_lm|RTL] Z_P=+5.10 Z_S=+4.34 Z_GW=+5.81
+  PAIRS: 1:oe->mn(1.00) | 2:am->aly(1.00) | 3:1c89->an(1.00) | 4:oy->qdam(0.38) | 5:ay->fwq(0.51)
+  PAIRS: 6:8am->Ely(1.00) | 7:1c9->fy(1.00) | 8:4ohan->gyr(0.56) | 9:2c89->la(0.87) | 10:4oham->fy(0.55)
+  PAIRS: 11:ae->mn(0.66) | 12:4ohC9->aVa(0.77) | 13:4ohc89->alVy(0.92) | 14:8ay->Vlk(0.83) | 15:9->mnha(0.97)
+  PAIRS: 16:4ohae->whw(0.86) | 17:e->alty(1.00) | 18:1c79->vm(0.95) | 19:4oe->ykwn(1.00) | 20:89->wama(1.00)
+  PAIRS: 21:s->why(0.67) | 22:y->ma(0.66) | 23:2c9->fyh(0.81) | 24:4ohC89->hw(1.00) | 25:oham->mE(0.89)
+  L0: CT=4o8 4okC79 4ohc79 4ohcc79 ay ae 1y ohCo 1c9 h9 y 1H9 eh -> DEC=[4o8] [4okC79] aldm [4ohcc79] fwq mn [1y] [ohCo] fy [h9] ma ama [ehcc89] [s
+  L1: CT=an 4oz 4ohcc9 1c89 am ehay 1hcc9 ay 1kaY 4ok1c9 4ohC19  -> DEC=hVh [4oz] lm an aly [ehay] [1hcc9] fwq [1kaY] [4ok1c9] [4ohC19] [4oHc79]
+  L2: CT=1cK9 1hae 4ohcc79 4ohC9 2kco79 4ohccM 2hc9 an 2c8 2cok1 -> DEC=mma [1hae] [4ohcc79] aVa [2kco79] [4ohccM] [2hc9] hVh [2c8] [2cok1c8(]
+  L3: CT=4ohc19 e1c179 1oehd79 4okan 4okC9 kcay hC( e 4ohcco 82c -> DEC=[4ohc19] [e1c179] [1oehd79] ala [4okC9] [kcay] [hC(] alty [4ohcco] [82ccokC
+  L4: CT=7e 4ohcc79 cco79 ds hCo8ae 1hae 1c8a ehan oehcc9 ay an  -> DEC=[7e] [4ohcc79] [cco79] [ds] [hCo8ae] [1hae] [1c8a] [ehan] [oehcc9] fwq hVh 
+
+[TOP_VOY_hebrew_moreh_tail_lm_LTR::Voy_v101_CurrierB_full|hebrew_moreh_tail_lm|LTR] Z_P=+5.69 Z_S=+4.63 Z_GW=+5.99
+  PAIRS: 1:oe->ala(0.64) | 2:am->hwa(1.00) | 3:1c89->El(1.00) | 4:oy->ayn(0.54) | 5:ay->lw(0.91)
+  PAIRS: 6:8am->zh(0.83) | 7:1c9->at(1.00) | 8:4ohan->kk(0.78) | 9:2c89->Cl(1.00) | 10:4oham->hzh(0.83)
+  PAIRS: 11:ae->ytElh(1.00) | 12:4ohC9->kl(1.00) | 13:4ohc89->h(1.00) | 14:8ay->ky(0.38) | 15:9->Chwa(1.00)
+  PAIRS: 16:4ohae->la(1.00) | 17:e->mh(1.00) | 18:1c79->mn(0.89) | 19:4oe->bhm(0.54) | 20:89->kmw(0.99)
+  PAIRS: 21:s->Cayn(0.83) | 22:y->am(0.91) | 23:2c9->hm(0.95) | 24:4ohC89->a(1.00) | 25:oham->awtw(0.74)
+  L0: CT=saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc7 -> DEC=[saehC89] [ehcc89] aw am [h9] at [ohCo] [1y] ytElh lw [4ohcc79] w [4okC79] 
+  L1: CT=4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9  -> DEC=[4oHc79] [4ohC19] [4ok1c9] [1kaY] lw [1hcc9] [ehay] hwa El kn [4oz] bw
+  L2: CT=2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1 -> DEC=[2cok1c8(] [2c8] bw [2hc9] [4ohccM] [2kco79] kl [4ohcc79] [1hae] wkk
+  L3: CT=82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4 -> DEC=[82ccokC9] [4ohcco] mh [hC(] [kcay] [4okC9] hn [1oehd79] [e1c179] [4ohc19]
+  L4: CT=4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohc -> DEC=[4odo] [T] bw lw [oehcc9] [ehan] [1c8a] [1hae] [hCo8ae] [ds] [cco79] [4ohcc
+
+[TOP_VOY_hebrew_moreh_tail_lm_RTL::Voy_v101_CurrierB_full|hebrew_moreh_tail_lm|RTL] Z_P=+4.77 Z_S=+4.57 Z_GW=+7.40
+  PAIRS: 1:oe->hwa(1.00) | 2:am->kl(0.69) | 3:1c89->El(1.00) | 4:oy->zh(0.81) | 5:ay->mh(0.72)
+  PAIRS: 6:8am->hzh(0.72) | 7:1c9->at(1.00) | 8:4ohan->ala(1.00) | 9:2c89->ky(1.00) | 10:4oham->mn(0.82)
+  PAIRS: 11:ae->mmnw(0.57) | 12:4ohC9->la(1.00) | 13:4ohc89->h(1.00) | 14:8ay->hm(0.88) | 15:9->Cl(1.00)
+  PAIRS: 16:4ohae->wla(0.89) | 17:e->lw(1.00) | 18:1c79->kmw(0.93) | 19:4oe->hadm(0.70) | 20:89->aw(0.96)
+  PAIRS: 21:s->aHd(0.90) | 22:y->ytElh(1.00) | 23:2c9->hya(0.66) | 24:4ohC89->a(0.92) | 25:oham->ayn(1.00)
+  L0: CT=4o8 4okC79 4ohc79 4ohcc79 ay ae 1y ohCo 1c9 h9 y 1H9 eh -> DEC=[4o8] [4okC79] braCyt [4ohcc79] mh mmnw [1y] [ohCo] at [h9] ytElh am [ehcc8
+  L1: CT=an 4oz 4ohcc9 1c89 am ehay 1hcc9 ay 1kaY 4ok1c9 4ohC19  -> DEC=Chwa [4oz] amr El kl [ehay] [1hcc9] mh [1kaY] [4ok1c9] [4ohC19] [4oHc79]
+  L2: CT=1cK9 1hae 4ohcc79 4ohC9 2kco79 4ohccM 2hc9 an 2c8 2cok1 -> DEC=aynm [1hae] [4ohcc79] la [2kco79] [4ohccM] [2hc9] Chwa [2c8] [2cok1c8(]
+  L3: CT=4ohc19 e1c179 1oehd79 4okan 4okC9 kcay hC( e 4ohcco 82c -> DEC=[4ohc19] [e1c179] [1oehd79] zat [4okC9] [kcay] [hC(] lw [4ohcco] [82ccokC9]
+  L4: CT=7e 4ohcc79 cco79 ds hCo8ae 1hae 1c8a ehan oehcc9 ay an  -> DEC=[7e] [4ohcc79] [cco79] [ds] [hCo8ae] [1hae] [1c8a] [ehan] [oehcc9] mh Chwa 
+
+[TOP_VOY_turkish_boun_lm_LTR::Voy_v101_CurrierB_full|turkish_boun_lm|LTR] Z_P=+2.76 Z_S=+3.11 Z_GW=+3.84
+  PAIRS: 1:oe->bir(1.00) | 2:am->sonra(0.62) | 3:1c89->ve(1.00) | 4:oy->daha(0.99) | 5:ay->cok(1.00)
+  PAIRS: 6:8am->da(1.00) | 7:1c9->bu(0.75) | 8:4ohan->ki(1.00) | 9:2c89->o(0.97) | 10:4oham->ve(1.00)
+  PAIRS: 11:ae->ama(0.90) | 12:4ohC9->bu(1.00) | 13:4ohc89->mi(0.61) | 14:8ay->du(0.99) | 15:9->bir(1.00)
+  PAIRS: 16:4ohae->di(1.00) | 17:e->icin(1.00) | 18:1c79->ile(1.00) | 19:4oe->bunu(0.56) | 20:89->de(1.00)
+  PAIRS: 21:s->en(1.00) | 22:y->icin(0.35) | 23:2c9->olan(0.97) | 24:4ohC89->var(1.00) | 25:oham->ise(0.79)
+  L0: CT=saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc7 -> DEC=[saehC89] [ehcc89] olarak icin [h9] bu [ohCo] [1y] ama cok [4ohcc79] ne [4o
+  L1: CT=4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9  -> DEC=[4oHc79] [4ohC19] [4ok1c9] [1kaY] cok [1hcc9] [ehay] sonra ve nasil [4oz] b
+  L2: CT=2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1 -> DEC=[2cok1c8(] [2c8] buyuk [2hc9] [4ohccM] [2kco79] bu [4ohcc79] [1hae] hicbir
+  L3: CT=82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4 -> DEC=[82ccokC9] [4ohcco] icin [hC(] [kcay] [4okC9] butun [1oehd79] [e1c179] [4oh
+  L4: CT=4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohc -> DEC=[4odo] [T] buyuk cok [oehcc9] [ehan] [1c8a] [1hae] [hCo8ae] [ds] [cco79] [4
+
+[TOP_VOY_turkish_boun_lm_RTL::Voy_v101_CurrierA_full|turkish_boun_lm|RTL] Z_P=+2.27 Z_S=+3.62 Z_GW=+2.64
+  PAIRS: 1:8am->bir(1.00) | 2:1oe->bu(1.00) | 3:1oy->ve(1.00) | 4:s->de(1.00) | 5:19->ki(1.00)
+  PAIRS: 6:89->da(1.00) | 7:K9->gibi(0.51) | 8:am->ne(0.79) | 9:2oe->ve(1.00) | 10:2o->sonra(0.92)
+  PAIRS: 11:8an->en(0.94) | 12:8ay->ti(0.60) | 13:oe->ama(0.93) | 14:1c9->cok(1.00) | 15:oy->o(1.00)
+  PAIRS: 16:1o->di(1.00) | 17:9->icin(0.51) | 18:y->daha(1.00) | 19:8ae->her(1.00) | 20:ay->ken(0.70)
+  PAIRS: 21:4ok19->ise(0.37) | 22:Koe->olan(1.00) | 23:8->var(1.00) | 24:Koy->buyuk(0.92) | 25:2oy->ilk(0.79)
+  L0: CT=1cop 4ochcoy 8oe 1oe 1cay 8ay -> DEC=[1cop] [4ochcoy] bunu bu gun ti
+  L1: CT=sae7am 1cohae am 59 soy so2H9 1coy ehco kco8ae -> DEC=[sae7am] [1cohae] ne [59] acik [so2H9] degil [ehco] [kco8ae]
+  L2: CT=4ohcop 7am 4ohcc9 1hcoy e1c9 4ohco 4ohco89 2oy 82oy -> DEC=[4ohcop] se [4ohcc9] [1hcoy] [e1c9] [4ohco] [4ohco89] ilk [82oy]
+  L3: CT=1cohap hc9 4oC9 1H9 1o 4ochcoe 1co89 oe 1co9 4oam -> DEC=[1cohap] [hc9] [4oC9] kucuk di [4ochcoe] [1co89] ama [1co9] [4oam]
+  L4: CT=yazae 1C9 ay 1coe ohcay 1o89 am s 9 hcco7 1oC9 -> DEC=[yazae] kez ken ayni [ohcay] bana ne de icin [hcco7] [1oC9]
+
+--- 4.1B CHARACTER-LEVEL ModeA_mdl_v4 & B3_v4 SUMMARY ---
+  euro_rev_cal | ModeA_mdl_v4   | Pos_RevWord_S2_Latin             | latin_celsus_v       | dKey=+7.03(Z=+13.6) cov4=0.359(Z=+1564.1) dShf=+0.037(Z=+3.1) chAcc=0.964 gate=True
+  euro_rev_cal | B3_v4          | Pos_RevFull_S3_Latin             | latin_celsus_v       | dKey=+4.27(Z=+7.0) cov4=0.086(Z=+15.2) dShf=+0.692(Z=+12.6) chAcc=0.476 gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierB_full_rev_word  | latin_celsus_v       | dKey=+4.88(Z=+6.2) cov4=0.017(Z=+17.9) dShf=+0.001(Z=+0.1) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierB_full_rev_word  | latin_celsus_v       | dKey=+4.40(Z=+7.1) cov4=0.097(Z=+16.4) dShf=+0.113(Z=+4.3) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierB_full_rev_word  | it14_tail            | dKey=+4.92(Z=+5.9) cov4=0.001(Z=+3.6) dShf=+0.012(Z=+1.7) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierB_full_rev_word  | it14_tail            | dKey=+4.29(Z=+5.9) cov4=0.054(Z=+24.8) dShf=+0.106(Z=+4.2) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierB_full_rev_full  | latin_celsus_v       | dKey=+4.88(Z=+6.2) cov4=0.017(Z=+17.9) dShf=+0.091(Z=+11.4) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierB_full_rev_full  | latin_celsus_v       | dKey=+4.28(Z=+7.1) cov4=0.081(Z=+16.1) dShf=+0.197(Z=+7.0) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierB_full_rev_full  | it14_tail            | dKey=+4.92(Z=+5.9) cov4=0.001(Z=+3.6) dShf=+0.068(Z=+8.5) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierB_full_rev_full  | it14_tail            | dKey=+4.33(Z=+6.2) cov4=0.045(Z=+22.1) dShf=+0.210(Z=+8.1) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierA_full_rev_word  | latin_celsus_v       | dKey=+4.44(Z=+5.6) cov4=0.022(Z=+26.1) dShf=+0.001(Z=+0.1) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierA_full_rev_word  | latin_celsus_v       | dKey=+4.04(Z=+6.5) cov4=0.093(Z=+12.7) dShf=+0.026(Z=+0.9) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierA_full_rev_word  | it14_tail            | dKey=+4.68(Z=+6.0) cov4=0.005(Z=+14.3) dShf=+0.008(Z=+0.9) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierA_full_rev_word  | it14_tail            | dKey=+4.16(Z=+5.8) cov4=0.025(Z=+12.4) dShf=-0.000(Z=-0.0) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierA_full_rev_full  | latin_celsus_v       | dKey=+4.44(Z=+5.6) cov4=0.022(Z=+26.1) dShf=+0.027(Z=+3.0) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierA_full_rev_full  | latin_celsus_v       | dKey=+4.04(Z=+6.4) cov4=0.081(Z=+11.8) dShf=+0.106(Z=+3.6) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_ZL3b_CurrierA_full_rev_full  | it14_tail            | dKey=+4.68(Z=+6.0) cov4=0.005(Z=+14.3) dShf=+0.076(Z=+9.2) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_ZL3b_CurrierA_full_rev_full  | it14_tail            | dKey=+4.10(Z=+5.7) cov4=0.028(Z=+11.8) dShf=+0.099(Z=+3.3) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierB_full_rev_word  | latin_celsus_v       | dKey=+4.96(Z=+6.1) cov4=0.031(Z=+25.9) dShf=+0.003(Z=+0.4) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierB_full_rev_word  | latin_celsus_v       | dKey=+4.05(Z=+6.4) cov4=0.065(Z=+11.2) dShf=+0.143(Z=+5.2) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierB_full_rev_word  | it14_tail            | dKey=+5.27(Z=+5.9) cov4=0.007(Z=+25.9) dShf=+0.009(Z=+0.9) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierB_full_rev_word  | it14_tail            | dKey=+4.21(Z=+6.0) cov4=0.046(Z=+21.2) dShf=+0.153(Z=+6.5) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierB_full_rev_full  | latin_celsus_v       | dKey=+4.96(Z=+6.1) cov4=0.031(Z=+25.9) dShf=+0.067(Z=+7.4) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierB_full_rev_full  | latin_celsus_v       | dKey=+4.28(Z=+6.7) cov4=0.090(Z=+18.1) dShf=+0.281(Z=+10.3) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierB_full_rev_full  | it14_tail            | dKey=+5.27(Z=+5.9) cov4=0.007(Z=+25.9) dShf=+0.139(Z=+14.4) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierB_full_rev_full  | it14_tail            | dKey=+4.21(Z=+5.9) cov4=0.036(Z=+17.0) dShf=+0.247(Z=+10.2) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierA_full_rev_word  | latin_celsus_v       | dKey=+5.17(Z=+5.6) cov4=0.040(Z=+29.1) dShf=+0.017(Z=+1.2) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierA_full_rev_word  | latin_celsus_v       | dKey=+3.86(Z=+6.2) cov4=0.062(Z=+11.3) dShf=+0.040(Z=+1.4) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierA_full_rev_word  | it14_tail            | dKey=+5.32(Z=+5.7) cov4=0.005(Z=+12.8) dShf=+0.013(Z=+1.1) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierA_full_rev_word  | it14_tail            | dKey=+3.83(Z=+5.7) cov4=0.032(Z=+15.7) dShf=-0.010(Z=-0.4) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierA_full_rev_full  | latin_celsus_v       | dKey=+5.17(Z=+5.6) cov4=0.040(Z=+29.1) dShf=+0.075(Z=+5.3) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierA_full_rev_full  | latin_celsus_v       | dKey=+3.93(Z=+6.6) cov4=0.063(Z=+13.4) dShf=+0.178(Z=+5.3) chAcc=nan gate=False
+  euro_rev_voy | ModeA_mdl_v4   | Voy_v101_CurrierA_full_rev_full  | it14_tail            | dKey=+5.32(Z=+5.7) cov4=0.005(Z=+12.8) dShf=+0.080(Z=+6.8) chAcc=nan gate=False
+  euro_rev_voy | B3_v4          | Voy_v101_CurrierA_full_rev_full  | it14_tail            | dKey=+3.87(Z=+5.4) cov4=0.030(Z=+13.3) dShf=+0.068(Z=+2.3) chAcc=nan gate=False
+  ne_cal_pos   | ModeA_mdl_v4_K | Pos_S2_arabic_abjad              | arabic_qanun_lm      | dKey=+4.60(Z=+9.5) cov4=0.228(Z=+297.9) cov3=0.330(Z=+91.4) dShf=+0.125(Z=+7.8) chAcc=0.853 gate=True
+  ne_cal_pos   | B3_v4_K        | Pos_S3_Lattice_arabic_abjad      | arabic_qanun_lm      | dKey=+3.67(Z=+4.6) cov4=0.097(Z=+10.5) cov3=0.338(Z=+7.0) dShf=+0.113(Z=+2.3) chAcc=0.138 gate=False
+  ne_cal_neg   | ModeA_mdl_v4_K | Neg_S6_Markov_arabic_abjad       | arabic_qanun_lm      | dKey=+4.10(Z=+5.6) cov4=0.018(Z=+11.7) cov3=0.042(Z=+14.1) dShf=+0.043(Z=+3.2) chAcc=nan gate=False
+  ne_cal_neg   | B3_v4_K        | Neg_S6_Markov_arabic_abjad       | arabic_qanun_lm      | dKey=+3.72(Z=+4.7) cov4=0.080(Z=+10.5) cov3=0.282(Z=+6.5) dShf=+0.050(Z=+1.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierB_full           | arabic_qanun_lm      | dKey=+3.57(Z=+5.9) cov4=0.016(Z=+26.7) cov3=0.023(Z=+16.5) dShf=+0.064(Z=+9.1) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierB_full           | arabic_qanun_lm      | dKey=+4.30(Z=+5.0) cov4=0.142(Z=+16.7) cov3=0.430(Z=+8.9) dShf=+0.231(Z=+11.5) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierB_full_rev_full  | arabic_qanun_lm      | dKey=+4.09(Z=+6.2) cov4=0.031(Z=+40.0) cov3=0.041(Z=+27.4) dShf=+0.040(Z=+7.2) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierB_full_rev_full  | arabic_qanun_lm      | dKey=+4.33(Z=+5.0) cov4=0.144(Z=+16.2) cov3=0.419(Z=+8.3) dShf=+0.239(Z=+10.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierA_full           | arabic_qanun_lm      | dKey=+3.75(Z=+5.3) cov4=0.013(Z=+7.6) cov3=0.026(Z=+8.4) dShf=+0.020(Z=+2.6) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierA_full           | arabic_qanun_lm      | dKey=+4.16(Z=+4.6) cov4=0.115(Z=+14.3) cov3=0.371(Z=+7.7) dShf=+0.058(Z=+2.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierA_full_rev_full  | arabic_qanun_lm      | dKey=+3.43(Z=+4.9) cov4=0.022(Z=+16.1) cov3=0.034(Z=+15.0) dShf=+0.023(Z=+3.0) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierA_full_rev_full  | arabic_qanun_lm      | dKey=+3.95(Z=+5.0) cov4=0.114(Z=+16.9) cov3=0.366(Z=+8.8) dShf=+0.052(Z=+2.1) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierB_full           | arabic_qanun_lm      | dKey=+4.21(Z=+4.8) cov4=0.065(Z=+25.7) cov3=0.102(Z=+21.4) dShf=+0.112(Z=+13.7) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierB_full           | arabic_qanun_lm      | dKey=+4.12(Z=+4.9) cov4=0.130(Z=+17.6) cov3=0.392(Z=+8.7) dShf=+0.212(Z=+9.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierB_full_rev_full  | arabic_qanun_lm      | dKey=+3.99(Z=+5.6) cov4=0.040(Z=+17.7) cov3=0.070(Z=+15.9) dShf=+0.069(Z=+8.3) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierB_full_rev_full  | arabic_qanun_lm      | dKey=+4.17(Z=+5.1) cov4=0.125(Z=+17.5) cov3=0.399(Z=+9.0) dShf=+0.234(Z=+10.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierA_full           | arabic_qanun_lm      | dKey=+4.18(Z=+5.2) cov4=0.040(Z=+24.6) cov3=0.116(Z=+19.9) dShf=+0.024(Z=+2.0) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierA_full           | arabic_qanun_lm      | dKey=+3.84(Z=+4.7) cov4=0.108(Z=+15.3) cov3=0.336(Z=+8.3) dShf=+0.118(Z=+4.6) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierA_full_rev_full  | arabic_qanun_lm      | dKey=+3.70(Z=+4.8) cov4=0.045(Z=+21.4) cov3=0.135(Z=+15.9) dShf=+0.048(Z=+5.0) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierA_full_rev_full  | arabic_qanun_lm      | dKey=+4.04(Z=+4.6) cov4=0.120(Z=+16.7) cov3=0.373(Z=+8.4) dShf=+0.052(Z=+2.0) chAcc=nan gate=False
+  ne_cal_pos   | ModeA_mdl_v4_K | Pos_S2_hebrew_abjad              | hebrew_moreh_tail_lm | dKey=+4.20(Z=+13.2) cov4=0.478(Z=+248.0) cov3=0.579(Z=+139.1) dShf=+0.178(Z=+10.7) chAcc=0.985 gate=True
+  ne_cal_pos   | B3_v4_K        | Pos_S3_Lattice_hebrew_abjad      | hebrew_moreh_tail_lm | dKey=+2.34(Z=+4.7) cov4=0.064(Z=+4.7) cov3=0.291(Z=+5.0) dShf=+0.032(Z=+0.7) chAcc=0.107 gate=False
+  ne_cal_neg   | ModeA_mdl_v4_K | Neg_S6_Markov_hebrew_abjad       | hebrew_moreh_tail_lm | dKey=+2.99(Z=+5.5) cov4=0.037(Z=+9.9) cov3=0.060(Z=+10.4) dShf=+0.014(Z=+1.1) chAcc=nan gate=False
+  ne_cal_neg   | B3_v4_K        | Neg_S6_Markov_hebrew_abjad       | hebrew_moreh_tail_lm | dKey=+2.69(Z=+5.1) cov4=0.111(Z=+8.8) cov3=0.343(Z=+5.9) dShf=+0.068(Z=+1.8) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierB_full           | hebrew_moreh_tail_lm | dKey=+3.07(Z=+6.7) cov4=0.048(Z=+33.3) cov3=0.056(Z=+24.1) dShf=+0.038(Z=+6.3) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierB_full           | hebrew_moreh_tail_lm | dKey=+3.05(Z=+5.8) cov4=0.164(Z=+15.1) cov3=0.378(Z=+6.8) dShf=+0.182(Z=+7.9) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierB_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.78(Z=+5.5) cov4=0.025(Z=+14.9) cov3=0.033(Z=+12.4) dShf=+0.008(Z=+1.4) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierB_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.97(Z=+5.8) cov4=0.156(Z=+13.8) cov3=0.380(Z=+6.7) dShf=+0.146(Z=+7.6) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierA_full           | hebrew_moreh_tail_lm | dKey=+2.58(Z=+4.8) cov4=0.038(Z=+15.2) cov3=0.056(Z=+11.8) dShf=+0.022(Z=+3.1) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierA_full           | hebrew_moreh_tail_lm | dKey=+2.93(Z=+5.9) cov4=0.140(Z=+12.5) cov3=0.384(Z=+7.4) dShf=+0.113(Z=+4.7) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierA_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.67(Z=+5.5) cov4=0.035(Z=+18.8) cov3=0.048(Z=+12.4) dShf=+0.012(Z=+1.6) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierA_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.84(Z=+5.3) cov4=0.155(Z=+13.6) cov3=0.368(Z=+6.2) dShf=+0.071(Z=+2.8) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierB_full           | hebrew_moreh_tail_lm | dKey=+2.67(Z=+5.4) cov4=0.035(Z=+11.1) cov3=0.064(Z=+8.6) dShf=-0.008(Z=-1.1) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierB_full           | hebrew_moreh_tail_lm | dKey=+2.97(Z=+5.6) cov4=0.155(Z=+13.3) cov3=0.383(Z=+6.7) dShf=+0.169(Z=+8.6) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierB_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.85(Z=+5.2) cov4=0.039(Z=+13.1) cov3=0.068(Z=+8.1) dShf=+0.055(Z=+7.3) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierB_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.82(Z=+5.8) cov4=0.146(Z=+14.5) cov3=0.369(Z=+7.2) dShf=+0.121(Z=+6.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierA_full           | hebrew_moreh_tail_lm | dKey=+2.86(Z=+4.8) cov4=0.040(Z=+12.8) cov3=0.119(Z=+9.7) dShf=+0.035(Z=+3.5) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierA_full           | hebrew_moreh_tail_lm | dKey=+2.75(Z=+5.5) cov4=0.136(Z=+12.5) cov3=0.359(Z=+6.8) dShf=+0.071(Z=+3.0) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierA_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.47(Z=+5.0) cov4=0.018(Z=+7.9) cov3=0.055(Z=+5.0) dShf=+0.017(Z=+1.8) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierA_full_rev_full  | hebrew_moreh_tail_lm | dKey=+2.80(Z=+5.8) cov4=0.140(Z=+12.8) cov3=0.364(Z=+6.8) dShf=+0.079(Z=+3.7) chAcc=nan gate=False
+  ne_cal_pos   | ModeA_mdl_v4_K | Pos_S2_turkish_aggl              | turkish_boun_lm      | dKey=+6.34(Z=+11.5) cov4=0.359(Z=+415.7) cov3=0.417(Z=+148.5) dShf=+0.075(Z=+7.6) chAcc=0.960 gate=True
+  ne_cal_pos   | B3_v4_K        | Pos_S3_Lattice_turkish_aggl      | turkish_boun_lm      | dKey=+3.54(Z=+5.4) cov4=0.090(Z=+8.6) cov3=0.285(Z=+7.6) dShf=+0.693(Z=+9.1) chAcc=0.166 gate=False
+  ne_cal_neg   | ModeA_mdl_v4_K | Neg_S6_Markov_turkish_aggl       | turkish_boun_lm      | dKey=+4.21(Z=+5.1) cov4=0.008(Z=+16.6) cov3=0.067(Z=+10.7) dShf=+0.017(Z=+0.5) chAcc=nan gate=False
+  ne_cal_neg   | B3_v4_K        | Neg_S6_Markov_turkish_aggl       | turkish_boun_lm      | dKey=+3.00(Z=+4.3) cov4=0.083(Z=+8.2) cov3=0.258(Z=+5.9) dShf=+0.134(Z=+2.4) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierB_full           | turkish_boun_lm      | dKey=+3.90(Z=+5.9) cov4=0.016(Z=+22.1) cov3=0.023(Z=+17.1) dShf=+0.020(Z=+2.8) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierB_full           | turkish_boun_lm      | dKey=+3.96(Z=+6.1) cov4=0.136(Z=+16.9) cov3=0.340(Z=+9.3) dShf=+0.407(Z=+12.2) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierB_full_rev_full  | turkish_boun_lm      | dKey=+4.15(Z=+5.3) cov4=0.033(Z=+27.0) cov3=0.042(Z=+22.7) dShf=+0.128(Z=+16.1) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierB_full_rev_full  | turkish_boun_lm      | dKey=+3.89(Z=+6.0) cov4=0.144(Z=+18.4) cov3=0.358(Z=+9.9) dShf=+0.334(Z=+10.4) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierA_full           | turkish_boun_lm      | dKey=+4.70(Z=+6.6) cov4=0.072(Z=+69.4) cov3=0.101(Z=+47.4) dShf=+0.086(Z=+9.3) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierA_full           | turkish_boun_lm      | dKey=+3.66(Z=+5.2) cov4=0.130(Z=+14.5) cov3=0.348(Z=+8.9) dShf=+0.198(Z=+5.7) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_ZL3b_CurrierA_full_rev_full  | turkish_boun_lm      | dKey=+4.03(Z=+5.4) cov4=0.018(Z=+15.3) cov3=0.043(Z=+18.7) dShf=+0.046(Z=+4.3) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_ZL3b_CurrierA_full_rev_full  | turkish_boun_lm      | dKey=+3.75(Z=+5.2) cov4=0.124(Z=+13.9) cov3=0.348(Z=+8.3) dShf=+0.149(Z=+4.1) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierB_full           | turkish_boun_lm      | dKey=+4.14(Z=+5.6) cov4=0.064(Z=+41.5) cov3=0.113(Z=+19.7) dShf=+0.147(Z=+14.1) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierB_full           | turkish_boun_lm      | dKey=+3.84(Z=+6.0) cov4=0.137(Z=+16.6) cov3=0.333(Z=+8.8) dShf=+0.395(Z=+13.3) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierB_full_rev_full  | turkish_boun_lm      | dKey=+4.33(Z=+5.9) cov4=0.053(Z=+37.3) cov3=0.082(Z=+17.0) dShf=+0.127(Z=+12.3) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierB_full_rev_full  | turkish_boun_lm      | dKey=+3.74(Z=+5.7) cov4=0.129(Z=+15.5) cov3=0.334(Z=+8.9) dShf=+0.401(Z=+12.7) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierA_full           | turkish_boun_lm      | dKey=+4.80(Z=+6.2) cov4=0.068(Z=+39.3) cov3=0.145(Z=+18.0) dShf=+0.076(Z=+5.5) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierA_full           | turkish_boun_lm      | dKey=+3.41(Z=+5.6) cov4=0.115(Z=+15.5) cov3=0.310(Z=+8.9) dShf=+0.137(Z=+3.5) chAcc=nan gate=False
+  ne_voy       | ModeA_mdl_v4_K | Voy_v101_CurrierA_full_rev_full  | turkish_boun_lm      | dKey=+4.33(Z=+5.0) cov4=0.039(Z=+19.6) cov3=0.121(Z=+14.4) dShf=+0.120(Z=+9.0) chAcc=nan gate=False
+  ne_voy       | B3_v4_K        | Voy_v101_CurrierA_full_rev_full  | turkish_boun_lm      | dKey=+3.26(Z=+5.2) cov4=0.085(Z=+10.3) cov3=0.283(Z=+7.2) dShf=+0.064(Z=+1.9) chAcc=nan gate=False
+
+--- 4.1B VERBATIM FIRST-5 HELD-OUT DECODED LINES ---
+
+[euro_rev_cal|ModeA_mdl_v4|Pos_RevWord_S2_Latin|latin_celsus_v] cov4=0.359 Z_key=+13.58
+  L0: CT=peedyelykoey iineryqoaryko kedeoryolydyeyshary okero -> DEC=esset flore coquitur in cibo alvum leniter mollit marina brassica | GT=esset flore coquitur in cibo alvum leniter mollit marina brassica
+  L1: CT=ckhsaokysakasacthekycfhedyedyokecheko kool deodyotcf -> DEC=vehementissime ex omnibus alvum ciet iquitur propter acrimoniam cum | GT=vehementissime ex omnibus alvum ciet coquitur propter acrimoniam 
+  L2: CT=teokeotkaichso keqoksheroko edyekyainodytanafeain so -> DEC=pingui carne stomacho inimicissima scillarum in medicina albae | GT=pingui carne stomacho inimicissima scillarum in medicina albae
+  L3: CT=peeky iinsaodysocthetysa cthokedaieeralo orychqokpe  -> DEC=et feminae nigrae quae candidissima fuerit utilissima erit huic | GT=et feminae nigrae quae candidissima fuerit utilissima erit huic
+  L4: CT=taaryokeqotdycph eyolyrookealyokecph qotokeeelolaeky -> DEC=aridis tunicis direptis quod relicum e vivo est | GT=aridis tunicis direptis quod relicum e vivo est
+
+[euro_rev_cal|B3_v4|Pos_RevFull_S3_Latin|latin_celsus_v] cov4=0.086 Z_key=+6.96
+  L0: CT=shey rs qokain shcthar kr otedain qain otal ykchain  -> DEC=a e r u r si r e r me e n l e e d | GT=i or u ms ic um me l le ed
+  L1: CT=sheain areeol tchols peody oaiinsain sheeeody qokche -> DEC=e e tum t u id a me d ii a e n d | GT=an tu rq ui dam ad h ae cc
+  L2: CT=am otol pey qopear qoeeedy lkes qokain odor -> DEC=a ea u i r a iii r ut e | GT=o q ue re eo sl u to
+  L3: CT=qoteain ockhdy qokaiin air orodychol ypcheey olyam l -> DEC=t e aetas ii a r in t sic | GT=in li t o sma lu nt si c
+  L4: CT=chckhyqokeam oledain otedy dain or sole qokain tg -> DEC=o i ter in a s o ut g | GT=etf em i n a sp u rg
+
+[ne_cal_pos|ModeA_mdl_v4_K|Pos_S2_arabic_abjad|arabic_qanun_lm] cov4=0.228 cov3=0.330 Z_key=+9.50
+  L0: CT=erycfhksln qncph maeeyery sheokytypstn preeypr shecp -> DEC=ywxV mn Ely alzjmr ala anh mty aHtrq akvr mn | GT=ywxV mn Ely aljmr ala anh mty aHtrq akvr mn
+  L1: CT=tdlnss prflkltltn pyssch dicy enyory sheeeychpyprpy  -> DEC=hVa lqdr Sar fy Hd alrSaS wqd yalsl mvl | GT=hVa alqdr Sar fy Hd alrSaS wqd ygsl mvl
+  L2: CT=qnshe cypiddoky sheokykleeycypslsshe sheqa sashoky p -> DEC=ma yalsl alqlymya aw mvl lnHas almHrq wmn | GT=ma ygsl alqlymya aw mvl alnHas almHrq wmn
+  L3: CT=sheeeysyshekd pssy cypikdokytd qlqnss erypiddfl ksoy -> DEC=alnas mn yalslh kma yalsl xbv alrSaS avwa dysqwrydws | GT=alnas mn ygslh kma ygsl xbv alrSaS avwa dysqwrydws
+  L4: CT=dicy prflshshecphlsqe tdqa pysydi pscph sheflotlstn  -> DEC=fy lvanyh hw Snf mn alTyr aVa mlH | GT=fy alvanyh hw Snf mn alTyr aVa mlH
+
+[ne_cal_pos|B3_v4_K|Pos_S3_Lattice_arabic_abjad|arabic_qanun_lm] cov4=0.097 cov3=0.338 Z_key=+4.55
+  L0: CT=raary maeedy cpokty qootly saiin shlaty chkmin lktta -> DEC=l hy a hw D a a l V | GT=l y wD Eh V aa ld wa
+  L1: CT=zaaiin ykttey ythiin cptary lkttdy yaody cpotky laee -> DEC=a m nwE a H n ala w | GT=a mn al yb ws h wa l H r
+  L2: CT=shilry ytacan gaoly shicol laiin oklrol naoly shicol -> DEC=y a s h aw alan y w | GT=ar hf y al d rj h al
+  L3: CT=paiin ythiin cfhdky vaaly saory gaoly shitey ytatky -> DEC=t ala y t la la | GT=v al vh E l y an ha
+  L4: CT=okhery shlcly cfotar laeey zaaiin otioly yaaly faiin -> DEC=lyla l lan a fy a l | GT=yD am na l a dw y h a l
+
+[ne_cal_neg|ModeA_mdl_v4_K|Neg_S6_Markov_arabic_abjad|arabic_qanun_lm] cov4=0.018 cov3=0.042 Z_key=+5.58
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> DEC=anan Eralllm Eran walallm allmn all Eran Eran
+  L1: CT=dar or lty al dey okdy chal ar eol -> DEC=ban an nfh an byh albh Eran an yan
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> DEC=an Erah trybh Erybh allm an an qan talm an
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol sar ar q -> DEC=balm Eryybh watrybh alllm Eran lyh wabbh an tan an waybh
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin olachetey -> DEC=yan an trlbh waEryyh Eran Erlyybh waErallm anaEryfyh allm
+
+[ne_cal_neg|B3_v4_K|Neg_S6_Markov_arabic_abjad|arabic_qanun_lm] cov4=0.080 cov3=0.282 Z_key=+4.67
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> DEC=wma Va l l la jzaa m
+  L1: CT=dar or lty al dey okdy chal ar eol -> DEC=y lan lm y anma m y E
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> DEC=njr h a a aw a l d lw bl
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol sar ar q -> DEC=y E aw ala mh aly lw lyla
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin olachetey -> DEC=H la m lha ma g l l k t y s w
+
+[ne_cal_pos|ModeA_mdl_v4_K|Pos_S2_hebrew_abjad|hebrew_moreh_tail_lm] cov4=0.478 cov3=0.579 Z_key=+13.24
+  L0: CT=tnqedishe dsqsqekneeyds pskl oycleeyoyprkn cthery ok -> DEC=Canw mbarym lk bHybwr zh at rbhmCmEywt Clw ayn hmTrh | GT=Canw mbarym lk bHybwr zh at rbhmCmEywt Clw ayn hmTrh
+  L1: CT=oyklpe pserykdeeykn ddps dsery chdicthpeokykn qsqess -> DEC=bkk lhEyr El mh Cnzkyr baww prq blbd ala | GT=bkk lhEyr El mh Cnzkyr bawtw prq blbd ala
+  L2: CT=okedishe qlprcphkeeeycfh qspekl tnkdma shedskdokykno -> DEC=anw pwtHym bkk CEr wmEyrym lk El mCmEwywt | GT=anw pwtHym bkk CEr wmEyrym lk El mCmEwywt
+  L3: CT=cydsssplcl erycthls lsqaprkdeeyqnshesy pselyoky qapy -> DEC=hmwnH hzh hmwEylwt lpy mTrtnw la lpy mTrwtyw Cl | GT=hmwnH hzh hmwEylwt lpy mTrtnw la lpy mTrwtyw Cl
+  L4: CT=cykdsheoteny tdpr cyqatloyma oychelysyds chqn qsddps -> DEC=hEwsq aw hmdbr bCptm Cl bEly lCwn mswymt | GT=hEwsq aw hmdbr bCptm Cl bEly lCwn mswymt
+
+[ne_cal_pos|B3_v4_K|Pos_S3_Lattice_hebrew_abjad|hebrew_moreh_tail_lm] cov4=0.064 cov3=0.291 Z_key=+4.73
+  L0: CT=zaiin vaary yktlal ytllal maeey ctlley cparar cfktey -> DEC=H t Ew hm wa q C nw | GT=a t lk wk a Cr gz rh
+  L1: CT=faory yktmry ytekal qofiin cfpiry yaody ytllry kaaii -> DEC=mb dy yC h t y m dt w | GT=a la tp ry dt n ww p n y
+  L2: CT=ctemry yktmry paaly qofcor yaody qokiry maary ytlkey -> DEC=h d bah w t a h hym | GT=ta la C rp n yt E wr
+  L3: CT=saory cpfsly cpooor kaaiin naeey raory oktlry ctekam -> DEC=w yw ydh w y y | GT=r wn yh p g y Cw th
+  L4: CT=qoholy chpody ytotey vaaly paoly cflkam daody vaody  -> DEC=w t l mw h y yw kh t y | GT=ll wa lh H l Th C k b r
+
+[ne_cal_neg|ModeA_mdl_v4_K|Neg_S6_Markov_hebrew_abjad|hebrew_moreh_tail_lm] cov4=0.037 cov3=0.060 Z_key=+5.49
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> DEC=arar Clayyyn Clwr Ewbayyn ayynt ayy Clat Clar
+  L1: CT=dar or lty al dey okdy chal ar eol -> DEC=hat wt rdm ar hym wbhm Clar at ywr
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> DEC=wr Clam klyhm Clyhm wyyn wt wr Hwr kwyn wr
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol sar ar q -> DEC=hayn Clyyhm Ewklyhm wyyyn Clar bym Ewhhm wr kat at Ewyhm
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin olachetey -> DEC=ywt wr klbhm EwClyym Clar Clbyyhm EwClayyn wraClydym wyyn
+
+[ne_cal_neg|B3_v4_K|Neg_S6_Markov_hebrew_abjad|hebrew_moreh_tail_lm] cov4=0.111 cov3=0.343 Z_key=+5.11
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> DEC=n lw a nH t h lnw wtw l
+  L1: CT=dar or lty al dey okdy chal ar eol -> DEC=yt y yh w yw lh wlw b
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> DEC=h t h hyw my h hn l r h
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol sar ar q -> DEC=y lw E yw t H r wtw h l t w t y
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin olachetey -> DEC=mh hhm C wlw hm b b ky T m
+
+[ne_cal_pos|ModeA_mdl_v4_K|Pos_S2_turkish_aggl|turkish_boun_lm] cov4=0.359 cov3=0.417 Z_key=+11.51
+  L0: CT=mass orypeotpscphplsaflokesheds macphqntlsyqe cthcy  -> DEC=ki toplumlarin kultur ve yasanti firkliliklari ortadan kalktikca yoreler | GT=ki toplumlarin kultur ve yasanti farkliliklari ortadan kalktikca 
+  L1: CT=ddokyotshe tlcymadsklqnpetasheoyss cllscfhlicyqstlsh -> DEC=yapi teknolojisi benzestikce ve yapi endustrisini durumu benzesip malzem | GT=yapi teknolojisi benzestikce ve yapi endustrisinin durumu benzesi
+  L2: CT=okyddcfhsssaeeyoytlprmaelyoky cycthqneryokesscfh pye -> DEC=aynilastikca evlerin firkliligi ortadan kalkabilir baslarda ev yapmak | GT=aynilastikca evlerin farkliligi ortadan kalkabilir baslarda ev ya
+  L3: CT=lneeykdokyorypr clssqlssplsaerydstnprtdplcyma tncypl -> DEC=hayati bicimlendirmek demek tir demistim giderek dogruluguna inandigim d | GT=hayati bicimlendirmek demek tir demistim giderek dogruluguna inan
+  L4: CT=qscph pepsdicphqstlsyqe kdeeyoyflqaoryss lneeyddokyo -> DEC=su olmustur yasanti hayat tarzi evi bicimlendirir ev | GT=su olmustur yasanti hayat tarzi evi bicimlendirir ev
+
+[ne_cal_pos|B3_v4_K|Pos_S3_Lattice_turkish_aggl|turkish_boun_lm] cov4=0.090 cov3=0.285 Z_key=+5.38
+  L0: CT=paaiin laody otetty okllar zaoly ottdty qolddy ytiil -> DEC=l a an n ii r asa | GT=s a be nz e rb ir se
+  L1: CT=yaaiin cpleky yktoan okeaor qoldor taeedy cfhear saa -> DEC=nu yi k ci bi is | GT=y ia nl at iy o rd u i n
+  L2: CT=otreky okldry faiin oterry laaiin chltor yaeedy okem -> DEC=ona sa ti li | GT=sa ni n bu d un y ay
+  L3: CT=daody chrily chhaly taiin naeey taeey okhity cpldey -> DEC=ara k t al da | GT=a ge li s i d eb ir
+  L4: CT=lkocam ottlly ykttly taiin paeey ykhlam naeey vaaly  -> DEC=l r i ani t bi i ac ki | GT=go ru nu s t uh i c l i
+
+[ne_cal_neg|ModeA_mdl_v4_K|Neg_S6_Markov_turkish_aggl|turkish_boun_lm] cov4=0.008 cov3=0.067 Z_key=+5.09
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> DEC=aa sannne sa di im ann o sa
+  L1: CT=dar or lty al dey okdy chal ar eol -> DEC=ki o ali a ki ti sa i ra
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> DEC=a pi du su i o a ga na a
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol sar ar q -> DEC=ki se ydu ennne sa li vi a ni i yu
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin olachetey -> DEC=ro a dli ke sa sle ki aahli i
+
+[ne_cal_neg|B3_v4_K|Neg_S6_Markov_turkish_aggl|turkish_boun_lm] cov4=0.083 cov3=0.258 Z_key=+4.33
+  L0: CT=alal chaiiin chol qokaiin aiinr aii char chal -> DEC=g u i b il r m ac e in i u
+  L1: CT=dar or lty al dey okdy chal ar eol -> DEC=en in ele ile b ye g
+  L2: CT=ol chay shedy chedy oiin or ol pol soin ol -> DEC=ab e a a in i a d l s ta
+  L3: CT=dain cheedy qoshedy oiiin chal key qoddy ol sar ar q -> DEC=e disari u s i a il y s ne u a
+  L4: CT=eor ol shkdy qocheey chal chkeedy qochaiin olachetey -> DEC=da i in s i u ek n m y n o s n
+
+[TOP_VOY|B3_v4_K|Voy_ZL3b_CurrierB_full_rev_full|arabic_qanun_lm] cov4=0.144 cov3=0.419 Z_key=+4.98
+  L0: CT=doq ydeetoq ydekoq ydeekoq ra la rhc oeeko yehc ykr  -> DEC=b ytm y a a a a ala x ma h r C
+  L1: CT=niarioq yeekoq ydehc niia rakl yeekhc ra rathc yehct -> DEC=l lna b a l mEa alHal m yma
+  L2: CT=yhtcehc lakhc ydeekoq yeekoq ydoekhs niiaekoqyekhs n -> DEC=allyn a aly la la a bl
+  L3: CT=yhcekoq ydhcehcl ydeeekl ohc niatoq yeetoq raet yeek -> DEC=a l q r a m wa l t l t alh h a l
+  L4: CT=ld ydeekoq ydohc seee ladoeek lakhc adehc riakl yeek -> DEC=k y a str q r a a almaq wa mn wa
+
+[TOP_VOY|ModeA_mdl_v4_K|Voy_v101_CurrierB_full|arabic_qanun_lm] cov4=0.065 cov3=0.102 Z_key=+4.83
+  L0: CT=saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4o -> DEC=Ealltma llyyma fha n la fya alta fn al an walyyha walyha waltha wam
+  L1: CT=4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohc -> DEC=wahyha waltfa walfya flaV an flyya llan an fyma walyya wad ar
+  L2: CT=2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1ha -> DEC=byalfymD bym ar blya walyyn blyaha walta walyyha flal fyqa
+  L3: CT=82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c17 -> DEC=mbyyalta walyya l ltD lyan walta walar fallvha lfyfha walyfa
+  L4: CT=4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4 -> DEC=wava s ar an allyya llar fyma flal ltamal vE yyaha walyyha hl
+
+[TOP_VOY|B3_v4_K|Voy_ZL3b_CurrierB_full|hebrew_moreh_tail_lm] cov4=0.164 cov3=0.378 Z_key=+5.79
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al ar qoke -> DEC=k C nw a S w y bw t my lw l awt
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lkar aiin  -> DEC=py hmw wm r yn yhyw hyh h
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qokeey qoke -> DEC=k Emy wtw h w wh lw bw
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain cho lkee -> DEC=g w br h w y r mynw bly klh w
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal keeodal ee -> DEC=wba my Ch wap r t wb hlm kwllt
+
+[TOP_VOY|ModeA_mdl_v4_K|Voy_ZL3b_CurrierB_full|hebrew_moreh_tail_lm] cov4=0.048 cov3=0.056 Z_key=+6.71
+  L0: CT=salkeedy lkeedy chckhy rky chey okeeo chr al ar qoke -> DEC=katCyyhm tCyyhm ElEClm rCm Elym wCyyw Elr at ar HwCyyhm HwCyhm Hwbyyhm H
+  L1: CT=qockhedy qokeechy qotchey chtar ar chkeey lkar aiin  -> DEC=HwEClyhm HwCyyElm HwbElym Elbar ar ElCyym tCar ayyn Elyhm HwCyym Hwyrayn
+  L2: CT=sheotchedy shedain shkeyqokeaiin shkeody qokeey qoke -> DEC=klywbElyhm klyhayn klCymHwCyayyn klCywhm HwCyym HwCyyhm ElCat ElyEblm
+  L3: CT=dsheeoteey qokeeo l keey tear qoteey qotain cho lkee -> DEC=hklyywbyym HwCyyw t Cyym byar Hwbyym Hwbayn Elw tCyyyhm tElyElhm HwCyElm
+  L4: CT=qoeeeo s ain ar ol keey lkair cheda chkal keeodal ee -> DEC=Hwyyyw k ayn ar wt Cyym tCayr Elyha ElCat Cyywhat yyyk Elwhm HwCyyhm ht
+
+[TOP_VOY|B3_v4|Voy_ZL3b_CurrierB_full_rev_word|it14_tail] cov4=0.054 Z_key=+5.94
+  L0: CT=ydeeklas ydeekl yhkchc ykr yehc oeeko rhc la ra ydee -> DEC=m m n o q t o e b o a i r e r ti
+  L1: CT=ydehkcoq yhceekoq yehctoq rathc ra yeekhc rakl niia  -> DEC=ti li r li o i f o m o a t e e
+  L2: CT=ydehctoehs niadehs niiaekoqyekhs ydoekhs yeekoq ydee -> DEC=a t a or s o t o t o t r t o o
+  L3: CT=yeetoeehsd oeekoq l yeek raet yeetoq niatoq ohc ydee -> DEC=e e il e a in e in o o di r o el
+  L4: CT=oeeeoq s nia ra lo yeek riakl adehc lakhc ladoeek se -> DEC=fa coi i e a la e et o la r r o or t
+
+[TOP_VOY|ModeA_mdl_v4|Voy_v101_CurrierB_full_rev_word|it14_tail] cov4=0.007 Z_key=+5.89
+  L0: CT=98Cheas 98cche 9H1 y 9h 9c1 oCho y1 ea ya 97ccho4 97 -> DEC=estrlol esttrl emi c er eti atra ci lo co esttran estran estran san
+  L1: CT=97cHo4 91Cho4 9c1ko4 Yak1 ya 9cch1 yahe ma 98c1 9cch -> DEC=estman eitran etiran dori co ettri corl po esti ettran ban co
+  L2: CT=(8c1koc2 8c2 na 9ch2 Mccho4 97ock2 9Cho4 97ccho4 eah -> DEC=estirati sti co etri dttran esatri etran esttran lori etti
+  L3: CT=9Ckocc28 occho4 e (Ch yack 9Cko4 nako4 97dheo1 971c1 -> DEC=etrattis attran l etr cotr etran coran esdrlai esitil eitran
+  L4: CT=odo4 T na ya 9ccheo nahe a8c1 eah1 ea8oCh sd 97occ 9 -> DEC=adan l co co ettrla corl osti lori losatr ld esatt esttran ls
+
+[TOP_VOY|B3_v4|Voy_ZL3b_CurrierB_full_rev_word|latin_celsus_v] cov4=0.097 Z_key=+7.08
+  L0: CT=ydeeklas ydeekl yhkchc ykr yehc oeeko rhc la ra ydee -> DEC=e d in c uri ani r ii cap
+  L1: CT=ydehkcoq yhceekoq yehctoq rathc ra yeekhc rakl niia  -> DEC=u e de i e m a r a m u r siti
+  L2: CT=ydehctoehs niadehs niiaekoqyekhs ydoekhs yeekoq ydee -> DEC=si i ante s ti t in eum n
+  L3: CT=yeetoeehsd oeekoq l yeek raet yeetoq niatoq ohc ydee -> DEC=e s a ab i m ti i e m i a r c i r
+  L4: CT=oeeeoq s nia ra lo yeek riakl adehc lakhc ladoeek se -> DEC=is u r r ab i l a e m u m o t u ei ne e
+
+[TOP_VOY|ModeA_mdl_v4|Voy_v101_CurrierA_full_rev_word|latin_celsus_v] cov4=0.040 Z_key=+5.64
+  L0: CT=ya8 yac1 eo1 eo8 yochco4 poc1 -> DEC=pum puna sia sim pintnis vina
+  L1: CT=ea8ock oche yoc1 9H2os yos 95 ma eahoc1 ma7eas -> DEC=sumint ints pina etoid pid el cu sutina cursud
+  L2: CT=yo28 yo2 98ocho4 ocho4 9c1e yoch1 9ccho4 ma7 pocho4 -> DEC=piom pio emintis intis enas pinta enntis cur vintis
+  L3: CT=mao4 9oc1 eo 98oc1 eochco4 o1 9H1 9Co4 9ch pahoc1 -> DEC=cuis eina si emina sintnis ia eta eris ent vutina
+  L4: CT=9Co1 7occh 9 s ma 98o1 yacho eoc1 ya 9C1 eazay -> DEC=eria rinnt e d cu emia punti sina pu era sugup
+
+[TOP_VOY|B3_v4_K|Voy_ZL3b_CurrierB_full_rev_full|turkish_boun_lm] cov4=0.144 cov3=0.358 Z_key=+6.02
+  L0: CT=doq ydeetoq ydekoq ydeekoq ra la rhc oeeko yehc ykr  -> DEC=k ilk a a en nin s ti l ta
+  L1: CT=niarioq yeekoq ydehc niia rakl yeekhc ra rathc yehct -> DEC=li as in en az ani ili r li
+  L2: CT=yhtcehc lakhc ydeekoq yeekoq ydoekhs niiaekoqyekhs n -> DEC=idil dal im r ii di iyi
+  L3: CT=yhcekoq ydhcehcl ydeeekl ohc niatoq yeetoq raet yeek -> DEC=er et in a i r i h k l ilk a dan
+  L4: CT=ld ydeekoq ydohc seee ladoeek lakhc adehc riakl yeek -> DEC=u ale ti aldi i an n aya a ara i
+
+[TOP_VOY|ModeA_mdl_v4_K|Voy_ZL3b_CurrierA_full|turkish_boun_lm] cov4=0.072 cov3=0.101 Z_key=+6.57
+  L0: CT=dar chear chol dol qoekeor cheom -> DEC=der almer alan dan bamsmar almao
+  L1: CT=teodal lkeo cheor roshckhy sorshy aiin cheokal salda -> DEC=ymaden nsma almar raklasli karkli etti almasen kendetti
+  L2: CT=dshor shor qokeody qokeo lchey chkeor qokeey daiin q -> DEC=dklar klar basmadi basma nalmi alsmar basmmi detti basmao
+  L3: CT=qoaiin cheoy olcheody qoekeol cho chckhy qoeey key c -> DEC=baetti almai analmadi bamsman ala alasli bammi smi almaseo
+  L4: CT=choeey keeod y s aiin chody okearcheol archeey saira -> DEC=alammi smmad i k etti aladi asmeralman eralmmi ketren

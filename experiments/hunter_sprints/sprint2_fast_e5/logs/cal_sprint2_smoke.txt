@@ -1,0 +1,69 @@
+==========================================================================================================================================
+HUNTER SPRINT 2 (FAST E5 TURBO) — STEP 2.1: 1-SEED (seed = 42) SMOKE, PARITY, CLUSTER PURITY & TIMING GATE
+Runtime: 108.39s | N_large (non-looped): 15000 | Null perms: 200
+Mode B kwargs: {'k_cluster': 28, 'lam_uni': 0.9, 'n_pt_groups': 16, 'stage1_steps': 30000, 'stage2_steps': 50000, 'temps_stage1': (0.3, 1.1, 4.0, 14.0), 'temps_stage2': (0.08, 0.28, 1.0, 3.5), 'top_k_polish': 12} | Mode A kwargs: None
+==========================================================================================================================================
+
+--- 0. NUMBA KERNEL EXACT PARITY (< 1e-9) & ZERO-LEAKAGE N_LARGE ---
+  SA single-chain vs solver_v3 : max|diff| = 5.002e-12 | exact_map = True
+  Per-namespace SymKL (n_ns=3) : max|diff| = 3.183e-12
+  4-gram KN polish vs solver_v3: max|diff| = 0.000e+00 | exact_map = True
+  Trie Viterbi vs Python ref   : max|diff| = 0.000e+00
+  ALL PARITY CHECKS PASS       : True
+  Non-looped S3 yields (42..51): Pliny=49742..49906, It14=16591..16724 (max_idx=5999 < 6500), Abbrev=28407..28569 -> N_large = 15000
+
+--- 1. SEED = 42 SMOKE & TIMING TABLE ---
+  Mode         |     N | LM                | Scheme                       |   Sec |  chAcc |  bgF1 |  cov4 | nGe4 | uGe4 | lenR | Z_dKey | Z_dShf |  Z_hit4 | Prim/3M
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S1_monoalphabetic            | 24.54 |  1.000 | 1.000 | 0.371 |  933 |  270 | 1.06 |  +13.8 |   +3.1 | +1622.8 | Y/N
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S2_verbose_homophonic        | 42.33 |  0.964 | 0.986 | 0.359 |  933 |  265 | 1.06 |  +13.6 |   +3.1 | +1564.1 | Y/N
+  ModeA_mdl_v4 |  6000 | latin_abbrev_cons | S2_latin_abbrev_cons         | 29.75 |  0.913 | 0.950 | 0.205 |  454 |  120 | 1.05 |   +6.3 |   +4.4 |  +118.4 | Y/Y
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S4_cardan_slot_table         | 18.11 |     NA |    NA | 0.011 | 1074 |    3 | 0.89 |   +6.3 |   +1.4 |   +12.6 | N/N
+  ModeA_mdl_v4 |  6000 | de_enhg_1490      | S4_cardan_slot_table         | 18.09 |     NA |    NA | 0.051 | 1074 |    6 | 1.08 |   +6.5 |   +0.2 |   +69.0 | N/N
+  ModeA_mdl_v4 |  6000 | latin_celsus_v    | S6_markov_affix_drift        | 13.14 |     NA |    NA | 0.024 |  840 |    7 | 0.78 |   +6.8 |   -3.5 |   +37.5 | N/N
+  ModeA_mdl_v4 |  6000 | de_enhg_1490      | S6_markov_affix_drift        | 13.20 |     NA |    NA | 0.023 |  840 |    5 | 0.94 |   +5.7 |   +1.8 |   +32.4 | N/N
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S1_monoalphabetic            | 17.91 |  1.000 | 1.000 | 0.449 |  193 |   90 | 1.05 |  +13.6 |   +1.4 |  +785.4 | Y/N
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S2_verbose_homophonic        |  6.86 |  0.931 | 0.974 | 0.401 |  193 |   83 | 1.06 |  +13.2 |   +1.2 |  +704.3 | Y/N
+  ModeA_mdl_v4 |  1200 | latin_abbrev_cons | S2_latin_abbrev_cons         |  4.51 |  0.931 | 0.959 | 0.225 |   92 |   33 | 1.06 |   +6.0 |   +1.9 |   +71.9 | Y/N
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S4_cardan_slot_table         |  1.60 |     NA |    NA | 0.003 |  221 |    1 | 0.91 |   +6.1 |   -3.6 |    +1.3 | N/N
+  ModeA_mdl_v4 |  1200 | de_enhg_1490      | S4_cardan_slot_table         |  1.62 |     NA |    NA | 0.050 |  221 |    5 | 1.10 |   +6.6 |   -1.3 |   +44.4 | N/N
+  ModeA_mdl_v4 |  1200 | latin_celsus_v    | S6_markov_affix_drift        |  1.58 |     NA |    NA | 0.020 |  163 |    3 | 0.76 |   +6.9 |   -1.3 |   +19.7 | N/N
+  ModeA_mdl_v4 |  1200 | de_enhg_1490      | S6_markov_affix_drift        |  1.58 |     NA |    NA | 0.062 |  163 |    5 | 0.92 |   +6.8 |   +0.5 |   +66.4 | N/N
+  ModeA_mdl_v4 |  4079 | latin_celsus_v    | Sloane_MS3188                |  6.08 |     NA |    NA | 0.000 |  495 |    0 | 0.77 |   +5.9 |   +2.9 |    -0.2 | N/N
+  ModeA_mdl_v4 |  4079 | de_enhg_1490      | Sloane_MS3188                |  7.38 |     NA |    NA | 0.015 |  355 |    9 | 0.68 |   +5.4 |   +2.2 |   +24.5 | N/N
+  B2b_v4       |  6000 | latin_celsus_v    | S3_naibbe_2025_official      | 27.07 |  0.950 | 0.912 | 0.253 |   90 |   77 | 0.30 |   +9.9 |  +29.7 |   +54.8 | N/N
+  B2b_v4       |  6000 | it14_tail         | S3_naibbe_2025_official_it14 | 26.40 |  0.946 | 0.904 | 0.344 |  124 |   68 | 0.41 |  +10.1 |  +38.5 |  +119.9 | Y/Y
+  B2b_v4       |  6000 | latin_abbrev_cons | S3_latin_abbrev_cons         | 24.69 |  0.593 | 0.371 | 0.140 |   64 |   56 | 0.67 |   +4.9 |   +6.6 |   +15.6 | N/N
+  B2b_v4       |  6000 | latin_celsus_v    | S4_cardan_slot_table         | 21.89 |     NA |    NA | 0.025 |   11 |   11 | 0.26 |   +5.7 |   -0.7 |    +4.5 | N/N
+  B2b_v4       |  6000 | latin_celsus_v    | S6_markov_affix_drift        | 18.52 |     NA |    NA | 0.045 |   18 |   15 | 0.25 |   +5.7 |   +0.8 |   +10.4 | N/N
+  B2b_v4       | 15000 | latin_celsus_v    | S3_naibbe_2025_official      | 25.63 |  0.969 | 0.946 | 0.312 |  274 |  187 | 0.31 |  +10.5 |  +56.9 |   +85.6 | Y/Y
+  B2b_v4       | 15000 | it14_tail         | S3_naibbe_2025_official_it14 | 22.67 |  0.984 | 0.972 | 0.405 |  356 |  183 | 0.44 |  +10.8 |  +69.1 |  +187.4 | Y/Y
+  B2b_v4       | 15000 | latin_abbrev_cons | S3_latin_abbrev_cons         | 23.80 |  0.894 | 0.804 | 0.201 |  216 |  141 | 0.71 |   +6.5 |  +25.1 |   +28.2 | Y/Y
+  B2b_v4       | 15000 | latin_celsus_v    | S4_cardan_slot_table         |  5.93 |     NA |    NA | 0.045 |   49 |   37 | 0.26 |   +5.5 |   +0.5 |    +8.9 | N/N
+  B2b_v4       | 15000 | latin_celsus_v    | S6_markov_affix_drift        |  6.55 |     NA |    NA | 0.043 |   44 |   36 | 0.26 |   +5.7 |   +1.8 |    +8.9 | N/N
+  B2b_v4       |  4079 | latin_celsus_v    | Sloane_MS3188                |  3.53 |     NA |    NA | 0.000 |    0 |    0 | 0.26 |   +2.5 |   -0.9 |    -0.1 | N/N
+  B3_v4        |  6000 | latin_celsus_v    | S3_naibbe_2025_official      |  8.49 |  0.476 | 0.315 | 0.086 |   40 |   30 | 0.27 |   +7.0 |  +12.6 |   +15.2 | N/N
+  B3_v4        |  6000 | it14_tail         | S3_naibbe_2025_official_it14 |  8.21 |  0.813 | 0.762 | 0.247 |   95 |   54 | 0.36 |   +8.8 |  +34.3 |   +99.9 | N/N
+  B3_v4        |  6000 | latin_abbrev_cons | S3_latin_abbrev_cons         |  8.67 |  0.350 | 0.191 | 0.152 |   69 |   61 | 0.70 |   +5.0 |   +2.6 |   +16.8 | N/N
+  B3_v4        |  6000 | latin_celsus_v    | S4_cardan_slot_table         |  5.63 |     NA |    NA | 0.085 |   45 |   24 | 0.27 |   +5.2 |   +2.1 |    +7.4 | N/N
+  B3_v4        |  6000 | latin_celsus_v    | S6_markov_affix_drift        |  7.04 |     NA |    NA | 0.077 |   38 |   34 | 0.26 |   +6.2 |   +0.1 |   +14.7 | N/N
+  B3_v4        | 15000 | latin_celsus_v    | S3_naibbe_2025_official      | 10.95 |  0.862 | 0.821 | 0.251 |  233 |  160 | 0.30 |   +9.7 |  +45.3 |   +62.6 | Y/Y
+  B3_v4        | 15000 | it14_tail         | S3_naibbe_2025_official_it14 |  9.29 |  0.892 | 0.862 | 0.337 |  305 |  157 | 0.40 |   +9.9 |  +57.3 |  +167.1 | Y/Y
+  B3_v4        | 15000 | latin_abbrev_cons | S3_latin_abbrev_cons         |  9.34 |  0.801 | 0.706 | 0.218 |  241 |  169 | 0.73 |   +6.5 |  +25.8 |   +29.7 | Y/Y
+  B3_v4        | 15000 | latin_celsus_v    | S4_cardan_slot_table         |  6.79 |     NA |    NA | 0.089 |  110 |   28 | 0.28 |   +4.9 |   -1.3 |    +4.7 | N/N
+  B3_v4        | 15000 | latin_celsus_v    | S6_markov_affix_drift        |  7.41 |     NA |    NA | 0.065 |   74 |   51 | 0.26 |   +6.3 |   +5.5 |    +9.8 | N/N
+  B3_v4        |  4079 | latin_celsus_v    | Sloane_MS3188                | 12.35 |     NA |    NA | 0.041 |   20 |   19 | 0.25 |   +6.1 |   +1.6 |    +7.5 | N/N
+
+--- 2. SPECTRAL CLUSTER PURITY & BLIND B3 U+PxS FACTORIZATION (seed = 42) ---
+  B2b_v4  N= 6000 S3_naibbe_2025_official      | V_cl=84 | overall_pur=0.625 (U=0.6281/NMI=0.6286, P=0.6395/NMI=0.6442, S=0.6065/NMI=0.659) | swaps=203/156
+  B2b_v4  N= 6000 S3_naibbe_2025_official_it14 | V_cl=84 | overall_pur=0.694 (U=0.6948/NMI=0.679, P=0.6959/NMI=0.6898, S=0.6898/NMI=0.7168) | swaps=200/150
+  B2b_v4  N= 6000 S3_latin_abbrev_cons         | V_cl=84 | overall_pur=0.687 (U=0.6296/NMI=0.6206, P=0.7634/NMI=0.6743, S=0.6603/NMI=0.6632) | swaps=166/85
+  B2b_v4  N=15000 S3_naibbe_2025_official      | V_cl=84 | overall_pur=0.661 (U=0.7714/NMI=0.7472, P=0.6629/NMI=0.6867, S=0.5617/NMI=0.7295) | swaps=171/145
+  B2b_v4  N=15000 S3_naibbe_2025_official_it14 | V_cl=84 | overall_pur=0.834 (U=0.8239/NMI=0.8135, P=0.858/NMI=0.8611, S=0.8187/NMI=0.8552) | swaps=238/159
+  B2b_v4  N=15000 S3_latin_abbrev_cons         | V_cl=84 | overall_pur=0.725 (U=0.6376/NMI=0.6711, P=0.7642/NMI=0.6978, S=0.7627/NMI=0.7572) | swaps=151/84
+  B3_v4   N= 6000 S3_naibbe_2025_official      | V_cl=84 | overall_pur=0.638 (U=0.6417/NMI=0.6494, P=0.6926/NMI=0.6325, S=0.5847/NMI=0.6541) | swaps=175/125 | B3_EM(U_p=0.962, U_r=0.882, PS=0.888)
+  B3_v4   N= 6000 S3_naibbe_2025_official_it14 | V_cl=84 | overall_pur=0.738 (U=0.7333/NMI=0.6765, P=0.7816/NMI=0.6871, S=0.6995/NMI=0.6871) | swaps=210/105 | B3_EM(U_p=0.940, U_r=0.897, PS=0.914)
+  B3_v4   N= 6000 S3_latin_abbrev_cons         | V_cl=84 | overall_pur=0.660 (U=0.6319/NMI=0.6202, P=0.6856/NMI=0.6352, S=0.6576/NMI=0.6235) | swaps=198/95 | B3_EM(U_p=0.963, U_r=0.920, PS=0.931)
+  B3_v4   N=15000 S3_naibbe_2025_official      | V_cl=84 | overall_pur=0.637 (U=0.753/NMI=0.7677, P=0.6563/NMI=0.6843, S=0.5216/NMI=0.6831) | swaps=169/155 | B3_EM(U_p=0.925, U_r=0.947, PS=0.905)
+  B3_v4   N=15000 S3_naibbe_2025_official_it14 | V_cl=84 | overall_pur=0.786 (U=0.8535/NMI=0.8073, P=0.8251/NMI=0.7957, S=0.69/NMI=0.7475) | swaps=208/159 | B3_EM(U_p=0.909, U_r=0.954, PS=0.892)
+  B3_v4   N=15000 S3_latin_abbrev_cons         | V_cl=84 | overall_pur=0.723 (U=0.7363/NMI=0.6855, P=0.7394/NMI=0.6835, S=0.696/NMI=0.7187) | swaps=168/108 | B3_EM(U_p=0.966, U_r=0.976, PS=0.956)

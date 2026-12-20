@@ -1,0 +1,41 @@
+==========================================================================================================
+HUNTER SPRINT 1 — HARDWARE BOOST & FAST-E5 READINESS BENCHMARK
+Seed: 42 | Python: 3.10.11 | Numba: 0.68.1 | NumPy: 2.2.6
+==========================================================================================================
+
+--- 1. GPU & CUDA READINESS (nvidia-smi, non-destructive) ---
+  GPU Name          : NVIDIA GeForce GTX 1660 Ti (Turing sm_75 (FP16/FP32 native, 6 GB VRAM))
+  VRAM / Power Cap  : 6144 MiB / 80 W
+  Driver Version    : 617.14
+  Max CUDA Version  : 13.4
+  Installed Stack   : {'numpy': '2.2.6', 'scipy': '1.15.3', 'statsmodels': '0.15.0', 'polars': '2.0.0', 'scikit-learn': '1.7.2', 'numba': '0.68.1', 'llvmlite': '0.50.0', 'torch': None, 'cupy': None, 'pytest': '9.2.0'}
+  Stage 2 Torch URL : https://download.pytorch.org/whl/cu126 (alt: https://download.pytorch.org/whl/cu128)
+  Stage 2 Install   : .venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu126   [NOT installed in Sprint 1]
+
+--- 2. NUMBA @njit JIT COLD COMPILE TIME ---
+  SA kernel cold compile     : 6.860 s (cached to disk afterwards)
+  4-gram polish cold compile : 1.371 s (cached to disk afterwards)
+
+--- 3. SOLVER v3 INNER-LOOP BENCHMARK (S3_naibbe_2025_official B2b, seed = 42) ---
+  [N_1200] V=313 symbols (active=190), C nnz=1322 (1.4% dense):
+    SA (12x16000 = 192,000 steps):
+      Pure NumPy :  7.9649 s (  24,105.8 steps/s) | sample_obj=-3483.087595
+      Numba @njit:  0.0810 s (2,371,026.1 steps/s) | sample_obj=-3483.087595
+      Speedup    :  98.36x | max|diff| = 7.276e-12 (PASS <1e-9: True) | exact_m = 12/12
+    4-Gram KN Greedy Polish (3 runs x 2 passes, max_syms=180):
+      Pure NumPy :  1.1923 s | sample_bpc=4.166098
+      Numba @njit:  0.0101 s | sample_bpc=4.166098
+      Speedup    : 118.17x | max|diff| = 0.000e+00 (PASS <1e-9: True) | exact_m = 3/3
+    Combined (SA + 4-Gram Polish): 9.1572s -> 0.0911s (100.55x faster)
+
+  [N_6000] V=384 symbols (active=289), C nnz=5506 (3.7% dense):
+    SA (12x16000 = 192,000 steps):
+      Pure NumPy :  9.5787 s (  20,044.4 steps/s) | sample_obj=-17579.285093
+      Numba @njit:  0.1300 s (1,476,971.9 steps/s) | sample_obj=-17579.285093
+      Speedup    :  73.68x | max|diff| = 5.093e-11 (PASS <1e-9: True) | exact_m = 12/12
+    4-Gram KN Greedy Polish (3 runs x 2 passes, max_syms=180):
+      Pure NumPy :  1.2654 s | sample_bpc=4.366854
+      Numba @njit:  0.0504 s | sample_bpc=4.366854
+      Speedup    :  25.09x | max|diff| = 8.882e-16 (PASS <1e-9: True) | exact_m = 3/3
+    Combined (SA + 4-Gram Polish): 10.8441s -> 0.1804s (60.10x faster)
+

@@ -1,0 +1,113 @@
+{
+  "benchmark": "HW_Accel_Numba_FastE5_Readiness",
+  "seed": 42,
+  "hardware": {
+    "python_version": "3.10.11",
+    "nvidia_smi_ok": true,
+    "gpu_name": "NVIDIA GeForce GTX 1660 Ti",
+    "driver_version": "617.14",
+    "max_cuda_version": "13.4",
+    "vram_mib": 6144,
+    "power_cap_w": "80",
+    "compute_capability": "7.5",
+    "architecture_note": "Turing sm_75 (FP16/FP32 native, 6 GB VRAM)",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "statsmodels": "0.15.0",
+      "polars": "2.0.0",
+      "scikit-learn": "1.7.2",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0",
+      "torch": null,
+      "cupy": null,
+      "pytest": "9.2.0"
+    },
+    "stage2_recommended_torch_index_url": "https://download.pytorch.org/whl/cu126",
+    "stage2_alt_torch_index_url": "https://download.pytorch.org/whl/cu128",
+    "stage2_torch_install_cmd": ".venv\\Scripts\\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu126",
+    "nvidia_smi_header": "Sat Dec 19 19:25:15 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 617.14                 KMD Version: 617.14        CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce GTX 1660 Ti   WDDM  |   00000000:01:00.0  On |                  N/A |\n| N/A   56C    P8              9W /   80W |     925MiB /   6144MiB |     39%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+"
+  },
+  "jit_compile_cold_sec": {
+    "sa_kernel": 6.86,
+    "polish_4gram_kernel": 1.371
+  },
+  "benchmarks": {
+    "N_1200": {
+      "n_match": 1200,
+      "V_symbols": 313,
+      "n_active_symbols": 190,
+      "nnz_C": 1322,
+      "C_density_pct": 1.35,
+      "sa_benchmark": {
+        "n_restarts": 12,
+        "sa_steps_per_restart": 16000,
+        "total_steps": 192000,
+        "numpy_sec": 7.9649,
+        "numba_sec": 0.081,
+        "speedup_x": 98.36,
+        "numpy_steps_per_sec": 24105.8,
+        "numba_steps_per_sec": 2371026.1,
+        "max_abs_obj_diff": 7.275957614183426e-12,
+        "parity_pass_lt_1e9": true,
+        "exact_map_match": "12/12",
+        "sample_best_score_np": -3483.087595,
+        "sample_best_score_nb": -3483.087595
+      },
+      "polish_4gram_benchmark": {
+        "n_runs": 3,
+        "numpy_sec": 1.1923,
+        "numba_sec": 0.0101,
+        "speedup_x": 118.17,
+        "max_abs_bpc_diff": 0.0,
+        "parity_pass_lt_1e9": true,
+        "exact_map_match": "3/3",
+        "sample_bpc_np": 4.166098,
+        "sample_bpc_nb": 4.166098
+      },
+      "combined_stage2_unit_est": {
+        "numpy_sa_plus_polish_sec": 9.1572,
+        "numba_sa_plus_polish_sec": 0.0911,
+        "combined_speedup_x": 100.55
+      }
+    },
+    "N_6000": {
+      "n_match": 6000,
+      "V_symbols": 384,
+      "n_active_symbols": 289,
+      "nnz_C": 5506,
+      "C_density_pct": 3.73,
+      "sa_benchmark": {
+        "n_restarts": 12,
+        "sa_steps_per_restart": 16000,
+        "total_steps": 192000,
+        "numpy_sec": 9.5787,
+        "numba_sec": 0.13,
+        "speedup_x": 73.68,
+        "numpy_steps_per_sec": 20044.4,
+        "numba_steps_per_sec": 1476971.9,
+        "max_abs_obj_diff": 5.093170329928398e-11,
+        "parity_pass_lt_1e9": true,
+        "exact_map_match": "12/12",
+        "sample_best_score_np": -17579.285093,
+        "sample_best_score_nb": -17579.285093
+      },
+      "polish_4gram_benchmark": {
+        "n_runs": 3,
+        "numpy_sec": 1.2654,
+        "numba_sec": 0.0504,
+        "speedup_x": 25.09,
+        "max_abs_bpc_diff": 8.881784197001252e-16,
+        "parity_pass_lt_1e9": true,
+        "exact_map_match": "3/3",
+        "sample_bpc_np": 4.366854,
+        "sample_bpc_nb": 4.366854
+      },
+      "combined_stage2_unit_est": {
+        "numpy_sa_plus_polish_sec": 10.8441,
+        "numba_sa_plus_polish_sec": 0.1804,
+        "combined_speedup_x": 60.1
+      }
+    }
+  }
+}

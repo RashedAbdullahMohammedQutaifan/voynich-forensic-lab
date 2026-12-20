@@ -1,0 +1,4903 @@
+{
+  "stage": "smoke_step_2_1",
+  "seed": 42,
+  "runtime_sec": 108.39,
+  "parity": {
+    "sa_single_vs_v3_max_diff": 5.002220859751105e-12,
+    "sa_single_exact_map": true,
+    "ns3_kl_vs_numpy_full_diff": 3.183231456205249e-12,
+    "polish_4g_vs_v3_max_diff": 0.0,
+    "polish_4g_exact_map": true,
+    "trie_viterbi_vs_python_max_diff": 0.0,
+    "all_parity_checks_pass": true
+  },
+  "n_large_info": {
+    "n_large": 15000,
+    "seeds_checked": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "pliny_nonloop_min": 49742,
+    "pliny_nonloop_max": 49906,
+    "it14_head_nonloop_min": 16591,
+    "it14_head_nonloop_max": 16724,
+    "pliny_abbrev_nonloop_min": 28407,
+    "pliny_abbrev_nonloop_max": 28569,
+    "max_it14_token_index_consumed": 5999,
+    "it14_tail_start": 6500,
+    "zero_leakage_verified": true,
+    "pliny_sha256": "287440bf38604e46222d7a161b92c82c4219fd1c7e17ccff497a5136d5a938f0",
+    "celsus_sha256": "ea80634a6866020fc0d26da8799b98abfeff82334739ad68229d478a25fb9457",
+    "it14_sha256": "5263469c44d12d8baf284428a23baf954d080d538c9630c21562a12a41471c12"
+  },
+  "mode_b_kwargs": {
+    "k_cluster": 28,
+    "lam_uni": 0.9,
+    "n_pt_groups": 16,
+    "stage1_steps": 30000,
+    "stage2_steps": 50000,
+    "temps_stage1": [
+      0.3,
+      1.1,
+      4.0,
+      14.0
+    ],
+    "temps_stage2": [
+      0.08,
+      0.28,
+      1.0,
+      3.5
+    ],
+    "top_k_polish": 12
+  },
+  "mode_a_kwargs": null,
+  "results": [
+    {
+      "corpus_id": "S1_monoalphabetic",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 24.542,
+      "n_symbols_active": 23,
+      "n_symbols_total": 23,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 23,
+          "mean_dec_len": 5.88,
+          "len_ratio": 1.07,
+          "train_4g_bpc": 2.7533,
+          "bic_bpc": 2.803
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 49,
+          "mean_dec_len": 4.39,
+          "len_ratio": 0.799,
+          "train_4g_bpc": 4.3616,
+          "bic_bpc": 4.678
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 67,
+          "mean_dec_len": 3.99,
+          "len_ratio": 0.727,
+          "train_4g_bpc": 5.0881,
+          "bic_bpc": 5.5334
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 84,
+          "mean_dec_len": 3.7,
+          "len_ratio": 0.674,
+          "train_4g_bpc": 5.1068,
+          "bic_bpc": 8.1165
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1186,
+        "n_test_chars": 6930,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.01451662754569831,
+        "heldout_4g_bpc": 2.7780717036289126,
+        "null_key_bpc_mean": 9.875004392162333,
+        "delta_bpc_vs_perm_key": 7.096932688533421,
+        "delta_bpc_perm_z": 13.75335634998908,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.28411723134229,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.0355607284549837,
+        "delta_bpc_shuffle_z": 3.1116778329671155,
+        "delta_bpc_shuffle_p": 0.009950248756218905,
+        "char_cov_ge4": 0.370995670995671,
+        "content_word_hit_rate_ge4": 0.370995670995671,
+        "tok_hit_rate_ge4": 0.46516613076098606,
+        "null_key_hit_rate_mean": 5.555555555555555e-05,
+        "hit_rate_z_vs_perm_key": 1622.7771139339798,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 933,
+        "uniq_valid_ge4_types": 270,
+        "mean_decoded_len": 5.843170320404722,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 1.0637071337204012,
+        "all_lex_hit_rate": 0.454978354978355,
+        "longest_valid_phrase_words": 9,
+        "longest_valid_phrase_chars": 54,
+        "gt_char_acc": 1.0,
+        "gt_norm_edit_sim": 1.0,
+        "gt_bigram_f1": 1.0,
+        "gt_exact_tok_acc": 1.0,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "feefu pgvyf cvmhzuhy zb czrv sgihl gfbzufy lvggzu lsyzbs ryseezcs",
+            "decoded_raw": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+            "decoded_segmented": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+            "gt_plaintext": "esset flore coquitur in cibo alvum leniter mollit marina brassica"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ifoflfbuzeezlf fa vlbzrhe sgihl czfu cvmhzuhy nyvnufy scyzlvbzsl chl",
+            "decoded_raw": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum",
+            "decoded_segmented": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum",
+            "gt_plaintext": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "nzbthz csybf euvlscov zbzlzczeezls eczggsyhl zb lfqzczbs sgrsf",
+            "decoded_raw": "pingui carne stomacho inimicissima scillarum in medicina albae",
+            "decoded_segmented": "pingui carne stomacho inimicissima scillarum in medicina albae",
+            "gt_plaintext": "pingui carne stomacho inimicissima scillarum in medicina albae"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "fu pflzbsf bztysf mhsf csbqzqzeezls phfyzu huzgzeezls fyzu ohzc",
+            "decoded_raw": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+            "decoded_segmented": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+            "gt_plaintext": "et feminae nigrae quae candidissima fuerit utilissima erit huic"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "syzqze uhbzcze qzyfnuze mhvq yfgzchl f iziv feu",
+            "decoded_raw": "aridis tunicis direptis quod relicum e vivo est",
+            "decoded_segmented": "aridis tunicis direptis quod relicum e vivo est",
+            "gt_plaintext": "aridis tunicis direptis quod relicum e vivo est"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 6000,
+      "scheme": "S1_monoalphabetic",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S2_verbose_homophonic",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 42.331,
+      "n_symbols_active": 60,
+      "n_symbols_total": 86,
+      "selected_inventory": "unigram_v86",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 18,
+          "mean_dec_len": 14.43,
+          "len_ratio": 2.626,
+          "train_4g_bpc": 6.6822,
+          "bic_bpc": 7.8487
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 49,
+          "mean_dec_len": 7.48,
+          "len_ratio": 1.362,
+          "train_4g_bpc": 5.0952,
+          "bic_bpc": 5.6391
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 57,
+          "mean_dec_len": 6.04,
+          "len_ratio": 1.099,
+          "train_4g_bpc": 3.1019,
+          "bic_bpc": 3.2483
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 60,
+          "mean_dec_len": 5.85,
+          "len_ratio": 1.066,
+          "train_4g_bpc": 2.8775,
+          "bic_bpc": 2.9534
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1186,
+        "n_test_chars": 6912,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.014373988502934915,
+        "heldout_4g_bpc": 2.8401229771834737,
+        "null_key_bpc_mean": 9.871897318389612,
+        "delta_bpc_vs_perm_key": 7.031774341206138,
+        "delta_bpc_perm_z": 13.584867221097339,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.330045902766163,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.03727045250148642,
+        "delta_bpc_shuffle_z": 3.1350150867007907,
+        "delta_bpc_shuffle_p": 0.009950248756218905,
+        "char_cov_ge4": 0.3585069444444444,
+        "content_word_hit_rate_ge4": 0.3585069444444444,
+        "tok_hit_rate_ge4": 0.45230439442658094,
+        "null_key_hit_rate_mean": 5.5700231481481476e-05,
+        "hit_rate_z_vs_perm_key": 1564.068100100379,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 933,
+        "uniq_valid_ge4_types": 265,
+        "mean_decoded_len": 5.827993254637437,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 1.0609442580484,
+        "all_lex_hit_rate": 0.4427083333333333,
+        "longest_valid_phrase_words": 8,
+        "longest_valid_phrase_chars": 35,
+        "gt_char_acc": 0.9644092219020173,
+        "gt_norm_edit_sim": 0.9890474131719268,
+        "gt_bigram_f1": 0.9861520329994107,
+        "gt_exact_tok_acc": 0.9578414839797639,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "peedyelykoey iineryqoaryko kedeoryolydyeyshary okero nasotaide etyeryckhchody erypeotsomasashe cheqoeeyerycfhma odyraeedyotqok taieeqokedyedycfhalyqok",
+            "decoded_raw": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+            "decoded_segmented": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+            "gt_plaintext": "esset flore coquitur in cibo alvum leniter mollit marina brassica"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ckhsaokysakasacthekycfhedyedyokecheko kool deodyotcfhtaichely qokeryckhfaody nadykoma keqooryfaokemaolyshe tesheainteeypeee qoknashesokaainotsotache keolyody",
+            "decoded_raw": "vehementissime ex omnibus alvum ciet iquitur propter acrimoniam cum",
+            "decoded_segmented": "vehementissime ex omnibus alvum ciet iquitur propter acrimoniam cum",
+            "gt_plaintext": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "teokeotkaichso keqoksheroko edyekyainodytanafeain socthdyodyokenasoedycphcfhkaety edyalysoeryeryraaryolyche soot odypeqotokekesootra raeeyalrape",
+            "decoded_raw": "pingui carne stomacho inimicissima scillarum in medicina albae",
+            "decoded_segmented": "pingui carne stomacho inimicissima scillarum in medicina albae",
+            "gt_plaintext": "pingui carne stomacho inimicissima scillarum in medicina albae"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "peeky iinsaodysocthetysa cthokedaieeralo orychqokpe keetyotqotdyqotokeelyelysokaety iinchloshesoma shmadyeeysoelycphdykaqok saarydyey okyfasoke",
+            "decoded_raw": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+            "decoded_segmented": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+            "gt_plaintext": "et feminae nigrae quae candidissima fuerit utilissima erit huic"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "taaryokeqotdycph eyolyrookealyokecph qotokeeelolaekyokeely oryolyainda arykoerysoalyfache pe ckhokeckhde loelyey",
+            "decoded_raw": "aridis tunicis direptis quod relicum e vivo est",
+            "decoded_segmented": "aridis tunicis direptis quod relicum e vivo est",
+            "gt_plaintext": "aridis tunicis direptis quod relicum e vivo est"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 6000,
+      "scheme": "S2_verbose_homophonic",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S2_latin_abbrev_cons",
+      "lm_name": "latin_abbrev_cons",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 29.746,
+      "n_symbols_active": 64,
+      "n_symbols_total": 86,
+      "selected_inventory": "unigram_v86",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 18,
+          "mean_dec_len": 8.48,
+          "len_ratio": 2.714,
+          "train_4g_bpc": 5.7087,
+          "bic_bpc": 6.9809
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 49,
+          "mean_dec_len": 3.94,
+          "len_ratio": 1.26,
+          "train_4g_bpc": 3.5935,
+          "bic_bpc": 4.1426
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 63,
+          "mean_dec_len": 3.41,
+          "len_ratio": 1.091,
+          "train_4g_bpc": 3.2496,
+          "bic_bpc": 3.3795
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 64,
+          "mean_dec_len": 3.33,
+          "len_ratio": 1.065,
+          "train_4g_bpc": 3.1877,
+          "bic_bpc": 3.2955
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1186,
+        "n_test_chars": 3909,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.022155521154354516,
+        "heldout_4g_bpc": 3.1884248701145568,
+        "null_key_bpc_mean": 8.640076265048721,
+        "delta_bpc_vs_perm_key": 5.4516513949341645,
+        "delta_bpc_perm_z": 6.292644149854917,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.046112594413901,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.07256015950413541,
+        "delta_bpc_shuffle_z": 4.411570419762709,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.20516756203632644,
+        "content_word_hit_rate_ge4": 0.20516756203632644,
+        "tok_hit_rate_ge4": 0.3898678414096916,
+        "null_key_hit_rate_mean": 0.0007610642107955999,
+        "hit_rate_z_vs_perm_key": 118.43981465539436,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 454,
+        "uniq_valid_ge4_types": 120,
+        "mean_decoded_len": 3.295952782462057,
+        "lm_mean_len": 3.1256079629001245,
+        "len_ratio": 1.0544997394375322,
+        "all_lex_hit_rate": 0.6108979278587874,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 32,
+        "gt_char_acc": 0.9131201208763535,
+        "gt_norm_edit_sim": 0.9618686868686869,
+        "gt_bigram_f1": 0.9499802032466675,
+        "gt_exact_tok_acc": 0.9148397976391232,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "koelycphey toeeyshe naoryeky okero alytai raeeyckh erycthmaee odyeryeryma odyarycth alaryelyedyke",
+            "decoded_raw": "esst flr cqt in cb alv lntr mllt mrn brssc",
+            "decoded_segmented": "esst flr cqt in cb alv lntr mllt mrn brssc",
+            "gt_plaintext": "esst flr cqt in cb alv lntr mllt mrn brssc"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ckhfechectheyedycphche peol dechecthal raeryckh kema keoryeky tearytemaary qokkearychecthka nache",
+            "decoded_raw": "vhmntssm ex prmnb alv ct cqt prptr acrmnm cm",
+            "decoded_segmented": "vhmntssm ex prmnb alv ct cqt prptr acrmnm cm",
+            "gt_plaintext": "vhmntssm ex omnb alv ct cqt prptr acrmnm cm"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "lacthkai nashero elyeykakefe dyrochealyedyelyche edyalyeeyeeyee soot odyqotnaot etyeeyal",
+            "decoded_raw": "png crn stmch inmcssm scllr in mdcn alb",
+            "decoded_segmented": "png crn stmch inmcssm scllr in mdcn alb",
+            "gt_plaintext": "png crn stmch inmcssm scllr in mdcn alb"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "sama tokacth rodaiary pa naotdaqotelyelyody iinaryma famaerycphelyody loeema fealy",
+            "decoded_raw": "et fmn ngr q cnddssm frt sptlssm ert hc",
+            "decoded_segmented": "et fmn ngr q cnddssm frt sptlssm ert hc",
+            "gt_plaintext": "et fmn ngr q cnddssm frt utlssm ert hc"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "qokeeqot eyroke dashelaey paqot aryeryna sa ckhckh peelyey",
+            "decoded_raw": "ard tnc drpt qd rlc e vv est",
+            "decoded_segmented": "ard tnc drpt qd rlc e vv est",
+            "gt_plaintext": "ard tnc drpt qd rlc e vv est"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 6000,
+      "scheme": "S2_latin_abbrev_cons",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 18.108,
+      "n_symbols_active": 17,
+      "n_symbols_total": 17,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 17,
+          "mean_dec_len": 4.89,
+          "len_ratio": 0.89,
+          "train_4g_bpc": 4.995,
+          "bic_bpc": 5.7224
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 45,
+          "mean_dec_len": 2.44,
+          "len_ratio": 0.444,
+          "train_4g_bpc": 4.1503,
+          "bic_bpc": 7.8996
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 62,
+          "mean_dec_len": 2.19,
+          "len_ratio": 0.399,
+          "train_4g_bpc": 3.7857,
+          "bic_bpc": 7.6892
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 80,
+          "mean_dec_len": 2.03,
+          "len_ratio": 0.37,
+          "train_4g_bpc": 3.5778,
+          "bic_bpc": 7.5772
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1186,
+        "n_test_chars": 5822,
+        "n_distinct_letters_used": 16,
+        "output_unigram_sym_kl": 0.4218038938473912,
+        "heldout_4g_bpc": 4.8951257901690415,
+        "null_key_bpc_mean": 9.793417725038887,
+        "delta_bpc_vs_perm_key": 4.898291934869846,
+        "delta_bpc_perm_z": 6.289114270459269,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.05240130662785,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.021094787261414893,
+        "delta_bpc_shuffle_z": 1.4247402265193174,
+        "delta_bpc_shuffle_p": 0.0945273631840796,
+        "char_cov_ge4": 0.011336310546204053,
+        "content_word_hit_rate_ge4": 0.011336310546204053,
+        "tok_hit_rate_ge4": 0.013966480446927373,
+        "null_key_hit_rate_mean": 0.00024218481621435934,
+        "hit_rate_z_vs_perm_key": 12.560320459004016,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 1074,
+        "uniq_valid_ge4_types": 3,
+        "mean_decoded_len": 4.90893760539629,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.8936367867994482,
+        "all_lex_hit_rate": 0.015286843009275164,
+        "longest_valid_phrase_words": 2,
+        "longest_valid_phrase_chars": 7,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qoedy dchey chtor qoaiin oan sheo dol ytal qoal qoshety",
+            "decoded_raw": "diunt ncaut calis dierro ieo paui nim tlem diem dipault",
+            "decoded_segmented": "diunt ncaut calis dierro ieo paui nim tlem diem dipault"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "qoteey deey sheky tkal cheedy sheey oshol qool shed",
+            "decoded_raw": "diluut nuut paunt lnem cauunt pauut ipaim diim paun",
+            "decoded_segmented": "diluut nuut paunt lnem cauunt pauut ipaim diim paun"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "okchety qoedy qoal shol qoor chedy qoeey yan",
+            "decoded_raw": "incault diunt diem paim diis caunt diuut teo",
+            "decoded_segmented": "incault diunt diem paim diis caunt diuut teo"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qoaiin qoain daiin qoed am qoshor dkol shchey shted",
+            "decoded_raw": "dierro diero nerro diun ex dipais nnim pacaut palun",
+            "decoded_segmented": "dierro diero nerro diun ex dipais nnim pacaut palun"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "oed chshoy oteedy choty teedy qooy qoor deedy",
+            "decoded_raw": "iun capait iluunt cailt luunt diit diis nuunt",
+            "decoded_segmented": "iun capait iluunt cailt luunt diit diis nuunt"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "de_enhg_1490",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 18.086,
+      "n_symbols_active": 17,
+      "n_symbols_total": 17,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 17,
+          "mean_dec_len": 4.89,
+          "len_ratio": 1.074,
+          "train_4g_bpc": 5.3554,
+          "bic_bpc": 5.8905
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 45,
+          "mean_dec_len": 2.44,
+          "len_ratio": 0.536,
+          "train_4g_bpc": 4.4563,
+          "bic_bpc": 8.167
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 62,
+          "mean_dec_len": 2.19,
+          "len_ratio": 0.482,
+          "train_4g_bpc": 4.2311,
+          "bic_bpc": 7.893
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 80,
+          "mean_dec_len": 2.03,
+          "len_ratio": 0.447,
+          "train_4g_bpc": 3.7028,
+          "bic_bpc": 7.8953
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1186,
+        "n_test_chars": 5822,
+        "n_distinct_letters_used": 16,
+        "output_unigram_sym_kl": 0.3201774088592767,
+        "heldout_4g_bpc": 5.26961011566547,
+        "null_key_bpc_mean": 10.046204503689044,
+        "delta_bpc_vs_perm_key": 4.7765943880235735,
+        "delta_bpc_perm_z": 6.475099486509952,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.04614408899308,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.002672308878374885,
+        "delta_bpc_shuffle_z": 0.15834791202510792,
+        "delta_bpc_shuffle_p": 0.4527363184079602,
+        "char_cov_ge4": 0.051185159738921335,
+        "content_word_hit_rate_ge4": 0.051185159738921335,
+        "tok_hit_rate_ge4": 0.06610800744878957,
+        "null_key_hit_rate_mean": 0.00015630367571281347,
+        "hit_rate_z_vs_perm_key": 68.95151131995699,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 1074,
+        "uniq_valid_ge4_types": 6,
+        "mean_decoded_len": 4.90893760539629,
+        "lm_mean_len": 4.54990811490473,
+        "len_ratio": 1.0789091738612129,
+        "all_lex_hit_rate": 0.05565097904500172,
+        "longest_valid_phrase_words": 2,
+        "longest_valid_phrase_chars": 8,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qoedy dchey chtor qoaiin oan sheo dol ytal qoal qoshety",
+            "decoded_raw": "geuin idaun dalet gescch esh maue iet nlst gest gemauln",
+            "decoded_segmented": "geuin idaun dalet gescch esh maue iet nlst gest gemauln"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "qoteey deey sheky tkal cheedy sheey oshol qool shed",
+            "decoded_raw": "geluun iuun maurn lrst dauuin mauun emaet geet maui",
+            "decoded_segmented": "geluun iuun maurn lrst dauuin mauun emaet geet maui"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "okchety qoedy qoal shol qoor chedy qoeey yan",
+            "decoded_raw": "erdauln geuin gest maet geet dauin geuun nsh",
+            "decoded_segmented": "erdauln geuin gest maet geet dauin geuun nsh"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qoaiin qoain daiin qoed am qoshor dkol shchey shted",
+            "decoded_raw": "gescch gesch iscch geui so gemaet iret madaun malui",
+            "decoded_segmented": "gescch gesch iscch geui so gemaet iret madaun malui"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "oed chshoy oteedy choty teedy qooy qoor deedy",
+            "decoded_raw": "eui damaen eluuin daeln luuin geen geet iuuin",
+            "decoded_segmented": "eui damaen eluuin daeln luuin geen geet iuuin"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 508,
+      "n_test_lines": 127,
+      "n_train_tokens": 4781,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 13.137,
+      "n_symbols_active": 18,
+      "n_symbols_total": 19,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 18,
+          "mean_dec_len": 4.19,
+          "len_ratio": 0.763,
+          "train_4g_bpc": 4.9015,
+          "bic_bpc": 5.4667
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 48,
+          "mean_dec_len": 1.97,
+          "len_ratio": 0.358,
+          "train_4g_bpc": 4.3598,
+          "bic_bpc": 8.022
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 65,
+          "mean_dec_len": 1.85,
+          "len_ratio": 0.337,
+          "train_4g_bpc": 4.2015,
+          "bic_bpc": 8.1264
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 79,
+          "mean_dec_len": 1.77,
+          "len_ratio": 0.322,
+          "train_4g_bpc": 4.1503,
+          "bic_bpc": 8.1202
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 127,
+        "n_test_tokens": 1219,
+        "n_test_nonempty_tokens": 1219,
+        "n_test_chars": 5201,
+        "n_distinct_letters_used": 18,
+        "output_unigram_sym_kl": 0.2957734070555722,
+        "heldout_4g_bpc": 4.867714707916766,
+        "null_key_bpc_mean": 9.74372166222388,
+        "delta_bpc_vs_perm_key": 4.876006954307114,
+        "delta_bpc_perm_z": 6.8148980793661895,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.773901187711446,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.06658001657285784,
+        "delta_bpc_shuffle_z": -3.5480684025457245,
+        "delta_bpc_shuffle_p": 1.0,
+        "char_cov_ge4": 0.02403383964622188,
+        "content_word_hit_rate_ge4": 0.02403383964622188,
+        "tok_hit_rate_ge4": 0.036904761904761905,
+        "null_key_hit_rate_mean": 0.0001576619880792155,
+        "hit_rate_z_vs_perm_key": 37.471476075440386,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 840,
+        "uniq_valid_ge4_types": 7,
+        "mean_decoded_len": 4.266611977030353,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.7767060256545356,
+        "all_lex_hit_rate": 0.037300519130936356,
+        "longest_valid_phrase_words": 2,
+        "longest_valid_phrase_chars": 8,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "alal chaiiin chol qokaiin aiinr aii char chal",
+            "decoded_raw": "asas qualllo ques perallo allom all quam quas",
+            "decoded_segmented": "asas qualllo ques perallo allom all quam quas"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "dar or lty al dey okdy chal ar eol",
+            "decoded_raw": "nam em sdt as nit ernt quas am ies",
+            "decoded_segmented": "nam em sdt as nit ernt quas am ies"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "ol chay shedy chedy oiin or ol pol soin ol",
+            "decoded_raw": "es quat cuint quint ello em es ves celo es",
+            "decoded_segmented": "es quat cuint quint ello em es ves celo es"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "dain cheedy qoshedy oiiin chal key qoddy ol sar ar qoedy",
+            "decoded_raw": "nalo quiint pecuint elllo quas rit pennt es cam am peint",
+            "decoded_segmented": "nalo quiint pecuint elllo quas rit pennt es cam am peint"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "eor ol shkdy qocheey chal chkeedy qochaiin olachetey oiin",
+            "decoded_raw": "iem es curnt pequiit quas quriint pequallo esaquidit ello",
+            "decoded_segmented": "iem es curnt pequiit quas quriint pequallo esaquidit ello"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "de_enhg_1490",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 508,
+      "n_test_lines": 127,
+      "n_train_tokens": 4781,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 13.198,
+      "n_symbols_active": 18,
+      "n_symbols_total": 19,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 18,
+          "mean_dec_len": 4.19,
+          "len_ratio": 0.921,
+          "train_4g_bpc": 4.9069,
+          "bic_bpc": 5.9009
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 48,
+          "mean_dec_len": 1.97,
+          "len_ratio": 0.432,
+          "train_4g_bpc": 5.0012,
+          "bic_bpc": 8.831
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 65,
+          "mean_dec_len": 1.85,
+          "len_ratio": 0.407,
+          "train_4g_bpc": 5.2122,
+          "bic_bpc": 8.8257
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 79,
+          "mean_dec_len": 1.77,
+          "len_ratio": 0.389,
+          "train_4g_bpc": 4.8962,
+          "bic_bpc": 9.0453
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 127,
+        "n_test_tokens": 1219,
+        "n_test_nonempty_tokens": 1219,
+        "n_test_chars": 5201,
+        "n_distinct_letters_used": 16,
+        "output_unigram_sym_kl": 0.705638489412308,
+        "heldout_4g_bpc": 4.910891533779006,
+        "null_key_bpc_mean": 9.992394312242277,
+        "delta_bpc_vs_perm_key": 5.081502778463271,
+        "delta_bpc_perm_z": 5.670575328981295,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.950627119392851,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.034158244157091566,
+        "delta_bpc_shuffle_z": 1.7971329984116158,
+        "delta_bpc_shuffle_p": 0.04477611940298507,
+        "char_cov_ge4": 0.023457027494712554,
+        "content_word_hit_rate_ge4": 0.023457027494712554,
+        "tok_hit_rate_ge4": 0.030952380952380953,
+        "null_key_hit_rate_mean": 9.132859065564315e-05,
+        "hit_rate_z_vs_perm_key": 32.39834655162871,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 840,
+        "uniq_valid_ge4_types": 5,
+        "mean_decoded_len": 4.266611977030353,
+        "lm_mean_len": 4.54990811490473,
+        "len_ratio": 0.9377358551601632,
+        "all_lex_hit_rate": 0.06787156316093058,
+        "longest_valid_phrase_words": 3,
+        "longest_valid_phrase_chars": 9,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "alal chaiiin chol qokaiin aiinr aii char chal",
+            "decoded_raw": "eses bleuuuo bles dereuuo euuot euu blet bles",
+            "decoded_segmented": "eses bleuuuo bles dereuuo euuot euu blet bles"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "dar or lty al dey okdy chal ar eol",
+            "decoded_raw": "iet et san es ien erin bles et ees",
+            "decoded_segmented": "iet et san es ien erin bles et ees"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "ol chay shedy chedy oiin or ol pol soin ol",
+            "decoded_raw": "es blen clein blein euuo et es hes ceuo es",
+            "decoded_segmented": "es blen clein blein euuo et es hes ceuo es"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "dain cheedy qoshedy oiiin chal key qoddy ol sar ar qoedy",
+            "decoded_raw": "ieuo bleein declein euuuo bles ren deiin es cet et deein",
+            "decoded_segmented": "ieuo bleein declein euuuo bles ren deiin es cet et deein"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "eor ol shkdy qocheey chal chkeedy qochaiin olachetey oiin",
+            "decoded_raw": "eet es clrin debleen bles blreein debleuuo esebleaen euuo",
+            "decoded_segmented": "eet es clrin debleen bles blreein debleuuo esebleaen euuo"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S1_monoalphabetic",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 106,
+      "n_test_lines": 26,
+      "n_train_tokens": 958,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 17.912,
+      "n_symbols_active": 22,
+      "n_symbols_total": 22,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 22,
+          "mean_dec_len": 5.81,
+          "len_ratio": 1.058,
+          "train_4g_bpc": 2.766,
+          "bic_bpc": 2.8429
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 50,
+          "mean_dec_len": 4.36,
+          "len_ratio": 0.794,
+          "train_4g_bpc": 4.2828,
+          "bic_bpc": 4.7248
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 67,
+          "mean_dec_len": 4.02,
+          "len_ratio": 0.731,
+          "train_4g_bpc": 4.9986,
+          "bic_bpc": 5.57
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 85,
+          "mean_dec_len": 3.75,
+          "len_ratio": 0.683,
+          "train_4g_bpc": 4.7931,
+          "bic_bpc": 7.9778
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 242,
+        "n_test_nonempty_tokens": 242,
+        "n_test_chars": 1402,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.022882414342836357,
+        "heldout_4g_bpc": 2.8140622698967097,
+        "null_key_bpc_mean": 9.867364733447566,
+        "delta_bpc_vs_perm_key": 7.053302463550857,
+        "delta_bpc_perm_z": 13.556365060618434,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.303957252153496,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.0378940077325276,
+        "delta_bpc_shuffle_z": 1.3622026724756582,
+        "delta_bpc_shuffle_p": 0.07960199004975124,
+        "char_cov_ge4": 0.4486447931526391,
+        "content_word_hit_rate_ge4": 0.4486447931526391,
+        "tok_hit_rate_ge4": 0.5440414507772021,
+        "null_key_hit_rate_mean": 7.845934379457919e-05,
+        "hit_rate_z_vs_perm_key": 785.4344181251392,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 193,
+        "uniq_valid_ge4_types": 90,
+        "mean_decoded_len": 5.793388429752066,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 1.0546446985501645,
+        "all_lex_hit_rate": 0.5263908701854494,
+        "longest_valid_phrase_words": 7,
+        "longest_valid_phrase_chars": 45,
+        "gt_char_acc": 1.0,
+        "gt_norm_edit_sim": 1.0,
+        "gt_bigram_f1": 1.0,
+        "gt_exact_tok_acc": 1.0,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "lhguze ifyv sbuzqvuz izl osrfyf zb izbv fu vgfv",
+            "decoded_raw": "multis vero antidoti vim habere in vino et oleo",
+            "decoded_segmented": "multis vero antidoti vim habere in vino et oleo",
+            "gt_plaintext": "multis vero antidoti vim habere in vino et oleo"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "qflvcyzuhe zb uvuhl fs srqzcsizu zb czrze nyvnufy zbpgsuzvbfe qzvcgfe",
+            "decoded_raw": "democritus in totum ea abdicavit in cibis propter inflationes diocles",
+            "decoded_segmented": "democritus in totum ea abdicavit in cibis propter inflationes diocles",
+            "gt_plaintext": "democritus in totum ea abdicavit in cibis propter inflationes diocles"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "lstbze gshqzrhe uhgzu fuzsl ifbfyfl euzlhgsyz sr zze nyvpfeehe zufl",
+            "decoded_raw": "magnis laudibus tulit etiam venerem stimulari ab iis professus item",
+            "decoded_segmented": "magnis laudibus tulit etiam venerem stimulari ab iis professus item",
+            "gt_plaintext": "magnis laudibus tulit etiam venerem stimulari ab iis professus item"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qzvbdezhe lstzemhf ez fyhcs cvbqzyfbuhy uveus mhvmhf syuzchgvyhl",
+            "decoded_raw": "dionysius magisque si eruca condirentur tosta quoque articulorum",
+            "decoded_segmented": "dionysius magisque si eruca condirentur tosta quoque articulorum",
+            "gt_plaintext": "dionysius magisque si eruca condirentur tosta quoque articulorum"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "qvgvyz chl sqznf nyvqfeef ezgifeuyf ysnhl zb syize lsazlf",
+            "decoded_raw": "dolori cum adipe prodesse silvestre rapum in arvis maxime",
+            "decoded_segmented": "dolori cum adipe prodesse silvestre rapum in arvis maxime",
+            "gt_plaintext": "dolori cum adipe prodesse silvestre rapum in arvis maxime"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 1200,
+      "scheme": "S1_monoalphabetic",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S2_verbose_homophonic",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 106,
+      "n_test_lines": 26,
+      "n_train_tokens": 958,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 6.858,
+      "n_symbols_active": 62,
+      "n_symbols_total": 86,
+      "selected_inventory": "unigram_v86",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 18,
+          "mean_dec_len": 14.27,
+          "len_ratio": 2.598,
+          "train_4g_bpc": 6.3539,
+          "bic_bpc": 7.4981
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 48,
+          "mean_dec_len": 7.43,
+          "len_ratio": 1.352,
+          "train_4g_bpc": 5.2012,
+          "bic_bpc": 5.7173
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 60,
+          "mean_dec_len": 5.97,
+          "len_ratio": 1.088,
+          "train_4g_bpc": 3.0297,
+          "bic_bpc": 3.1829
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 62,
+          "mean_dec_len": 5.8,
+          "len_ratio": 1.055,
+          "train_4g_bpc": 2.8767,
+          "bic_bpc": 2.9992
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 242,
+        "n_test_nonempty_tokens": 242,
+        "n_test_chars": 1407,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.022483050315937603,
+        "heldout_4g_bpc": 2.9004851250087573,
+        "null_key_bpc_mean": 9.866169478560812,
+        "delta_bpc_vs_perm_key": 6.965684353552055,
+        "delta_bpc_perm_z": 13.158023850174613,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.3649961686539847,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.03287487268019307,
+        "delta_bpc_shuffle_z": 1.2105591170549046,
+        "delta_bpc_shuffle_p": 0.11442786069651742,
+        "char_cov_ge4": 0.40085287846481876,
+        "content_word_hit_rate_ge4": 0.40085287846481876,
+        "tok_hit_rate_ge4": 0.5025906735751295,
+        "null_key_hit_rate_mean": 7.818052594171997e-05,
+        "hit_rate_z_vs_perm_key": 704.2545024353778,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 193,
+        "uniq_valid_ge4_types": 83,
+        "mean_decoded_len": 5.81404958677686,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 1.0584059135949226,
+        "all_lex_hit_rate": 0.4783226723525231,
+        "longest_valid_phrase_words": 6,
+        "longest_valid_phrase_chars": 29,
+        "gt_char_acc": 0.9305949008498584,
+        "gt_norm_edit_sim": 0.9815602836879432,
+        "gt_bigram_f1": 0.9742473703300689,
+        "gt_exact_tok_acc": 0.9297520661157025,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "chefaeeyekyokeely ckhsaaryain taroekycfhdaainekyoke ckhokeody fetaalkoshepe soot ckhsorode koma deerypede",
+            "decoded_raw": "multis vero antidoti vim habere in vino et oleo",
+            "decoded_segmented": "multis vero antidoti vim habere in vino et oleo",
+            "gt_plaintext": "multis vero antidoti vim habere in vino et oleo"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "dapechedenaeesoeychedy okeot eyqomachody sata tataidasoalytackhokema cfhcth kedyalsoely laeedeteeypeee dycthtoeeyqokekydyainotsacph qotokedenaerylocph",
+            "decoded_raw": "democritus in totum ea abdicavit in cibis propter inflationes diocles",
+            "decoded_segmented": "democritus in totum ea abdicavit in cibis propter inflationes diocles",
+            "gt_plaintext": "democritus in totum ea abdicavit in cibis propter inflationes diocles"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "cheetykaiotsocph eryetyfadaokealfaely mafaeryokeeky koeysoqokody ckhsaotsaarykoody edymadychesheryetyaryso taal dycfhcph tesheqotokoelyedyshedy okemapeody",
+            "decoded_raw": "magnis laudibus tulit etiam venerem stimulari ab iis professus item",
+            "decoded_segmented": "magnis laudibus tulit etiam venerem stimulari ab iis professus item",
+            "gt_plaintext": "magnis laudibus tulit etiam venerem stimulari ab iis professus item"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qotcfhdeotpocphcfhshcph kaqokkaisoelyoryfalo edycfh loeeshalyta keqorodaokearysaroekychary maainedyeyety oryfadeoryshlo qokaryeydykesheryainsheshody",
+            "decoded_raw": "dioninius magisque si eruca indirentur tosta quoque ariculorum",
+            "decoded_segmented": "dioninius magisque si eruca indirentur tosta quoque ariculorum",
+            "gt_plaintext": "dionysius magisque si eruca condirentur tosta quoque articulorum"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "daaineeyqoshecfh naolyche qokdacfhlape teeeaindasacphedylo edyokeeeyckhlocpheyarysa eeralaolyche cfhot rasheckhokeely odyetyolcfhodyko",
+            "decoded_raw": "dolori cum adipe prodesse silvestre rapum in arvis maxime",
+            "decoded_segmented": "dolori cum adipe prodesse silvestre rapum in arvis maxime",
+            "gt_plaintext": "dolori cum adipe prodesse silvestre rapum in arvis maxime"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 1200,
+      "scheme": "S2_verbose_homophonic",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S2_latin_abbrev_cons",
+      "lm_name": "latin_abbrev_cons",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 106,
+      "n_test_lines": 26,
+      "n_train_tokens": 958,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 4.506,
+      "n_symbols_active": 61,
+      "n_symbols_total": 86,
+      "selected_inventory": "unigram_v86",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 18,
+          "mean_dec_len": 8.28,
+          "len_ratio": 2.648,
+          "train_4g_bpc": 5.3768,
+          "bic_bpc": 6.818
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 49,
+          "mean_dec_len": 3.83,
+          "len_ratio": 1.225,
+          "train_4g_bpc": 3.5743,
+          "bic_bpc": 4.0958
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 60,
+          "mean_dec_len": 3.32,
+          "len_ratio": 1.063,
+          "train_4g_bpc": 3.2469,
+          "bic_bpc": 3.4221
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 61,
+          "mean_dec_len": 3.24,
+          "len_ratio": 1.036,
+          "train_4g_bpc": 3.1938,
+          "bic_bpc": 3.3614
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 242,
+        "n_test_nonempty_tokens": 242,
+        "n_test_chars": 799,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.026030161159018166,
+        "heldout_4g_bpc": 3.2218209105155893,
+        "null_key_bpc_mean": 8.625897090220214,
+        "delta_bpc_vs_perm_key": 5.404076179704624,
+        "delta_bpc_perm_z": 6.001487367234441,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.012730779510938,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.07913904346871892,
+        "delta_bpc_shuffle_z": 1.8659461311988157,
+        "delta_bpc_shuffle_p": 0.029850746268656716,
+        "char_cov_ge4": 0.22528160200250313,
+        "content_word_hit_rate_ge4": 0.22528160200250313,
+        "tok_hit_rate_ge4": 0.44565217391304346,
+        "null_key_hit_rate_mean": 0.0011076345431789737,
+        "hit_rate_z_vs_perm_key": 71.85994837052738,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 92,
+        "uniq_valid_ge4_types": 33,
+        "mean_decoded_len": 3.3016528925619837,
+        "lm_mean_len": 3.1256079629001245,
+        "len_ratio": 1.0563234198758933,
+        "all_lex_hit_rate": 0.6307884856070087,
+        "longest_valid_phrase_words": 9,
+        "longest_valid_phrase_chars": 26,
+        "gt_char_acc": 0.9310344827586207,
+        "gt_norm_edit_sim": 0.9691358024691358,
+        "gt_bigram_f1": 0.9594333547971667,
+        "gt_exact_tok_acc": 0.9173553719008265,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "cheeryeky ckhshe qokotekydaey ckhka okyalary dycth ckhot saey qoery",
+            "decoded_raw": "mlt vr antdt vm hbr in vn et ol",
+            "decoded_segmented": "mlt vr antdt vm hbr in vn et ol",
+            "gt_plaintext": "mlt vr antdt vm hbr in vn et ol"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "qotchekeshema okero maeky ko qoktaiqotkeckhma cfhcth naal laarytemaee soroiineryekyroely qotnaeryely",
+            "decoded_raw": "dmcrt in tt e abdcvt in cb prpt infltns dcls",
+            "decoded_segmented": "dmcrt in tt e abdcvt in cb prpt infltns dcls",
+            "gt_plaintext": "dmcrt in tt e abdcvt in cb prptr infltns dcls"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "chekaiot eeydatai ekyeryma saekyody ckhoteeody cpheyodyeryee etytai dycph teeetoedycph somaka",
+            "decoded_raw": "mgn ldb tlt etm vnrm stmlr ab is rfss itm",
+            "decoded_segmented": "mgn ldb tlt etm vnrm stmlr ab is rfss itm",
+            "gt_plaintext": "mgn ldb tlt etm vnrm stmlr ab is prfss itm"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "daotpoedy odykaicphory edy loaryna kecthdaeeroma ekyelyma oryory raarymaalyeryee",
+            "decoded_raw": "dnys mgsq s erc cndrt tst qq artclr",
+            "decoded_segmented": "dnys mgsq s erc cndrt tst qq artclr",
+            "gt_plaintext": "dnys mgsq s erc cndrnt tst qq artclr"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "daeryshe keka etyqotla tesheqotcphely elyeryckhcpheyee eete cfhro taeeckh cheolche",
+            "decoded_raw": "dlr cm adp prdss slvstr rp in arv mxm",
+            "decoded_segmented": "dlr cm adp prdss slvstr rp in arv mxm",
+            "gt_plaintext": "dlr cm adp prdss slvstr rp in arv mxm"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 1200,
+      "scheme": "S2_latin_abbrev_cons",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 106,
+      "n_test_lines": 26,
+      "n_train_tokens": 958,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 1.604,
+      "n_symbols_active": 17,
+      "n_symbols_total": 17,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 17,
+          "mean_dec_len": 4.79,
+          "len_ratio": 0.872,
+          "train_4g_bpc": 4.784,
+          "bic_bpc": 5.4926
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 45,
+          "mean_dec_len": 2.38,
+          "len_ratio": 0.434,
+          "train_4g_bpc": 3.9823,
+          "bic_bpc": 7.7939
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 61,
+          "mean_dec_len": 2.15,
+          "len_ratio": 0.392,
+          "train_4g_bpc": 3.6399,
+          "bic_bpc": 7.6938
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 79,
+          "mean_dec_len": 2.01,
+          "len_ratio": 0.365,
+          "train_4g_bpc": 3.5936,
+          "bic_bpc": 7.6972
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 242,
+        "n_test_nonempty_tokens": 242,
+        "n_test_chars": 1207,
+        "n_distinct_letters_used": 15,
+        "output_unigram_sym_kl": 0.38330712482831497,
+        "heldout_4g_bpc": 4.8249905498433545,
+        "null_key_bpc_mean": 9.783068605790122,
+        "delta_bpc_vs_perm_key": 4.958078055946768,
+        "delta_bpc_perm_z": 6.054679307490312,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.06269591245507,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.10665877457914874,
+        "delta_bpc_shuffle_z": -3.5907027018427695,
+        "delta_bpc_shuffle_p": 1.0,
+        "char_cov_ge4": 0.0033140016570008283,
+        "content_word_hit_rate_ge4": 0.0033140016570008283,
+        "tok_hit_rate_ge4": 0.004524886877828055,
+        "null_key_hit_rate_mean": 0.0003603976801988401,
+        "hit_rate_z_vs_perm_key": 1.293694006618593,
+        "hit_rate_p_vs_perm_key": 0.04975124378109453,
+        "n_decoded_tokens_ge4": 221,
+        "uniq_valid_ge4_types": 1,
+        "mean_decoded_len": 4.987603305785124,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.9079573118045996,
+        "all_lex_hit_rate": 0.013256006628003313,
+        "longest_valid_phrase_words": 1,
+        "longest_valid_phrase_chars": 4,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qoor shal oal qoar shtar otain oeo oteedy otaiin",
+            "decoded_raw": "piim crus ius pium crnum inulo iti inttae inullo",
+            "decoded_segmented": "piim crus ius pium crnum inulo iti inttae inullo"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "sheey ocheey eedy chteedy sheey dtody qoedy ykoky shal qoaiin",
+            "decoded_raw": "crtte iertte ttae ernttae crtte aniae pitae enine crus piullo",
+            "decoded_segmented": "crtte iertte ttae ernttae crtte aniae pitae enine crus piullo"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "oteey qoshar shtol oeedy oteedy otan sheey qoar qoed qooky",
+            "decoded_raw": "intte picrum crnis ittae inttae inuo crtte pium pita piine",
+            "decoded_segmented": "intte picrum crnis ittae inttae inuo crtte pium pita piine"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "shaiin okal qokal qoair oar dal tam otol",
+            "decoded_raw": "crullo inus pinus piulm ium aus nud inis",
+            "decoded_segmented": "crullo inus pinus piulm ium aus nud inis"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "oeedy shain qoor shal oor qoar okchey shal chtor",
+            "decoded_raw": "ittae crulo piim crus iim pium inerte crus ernim",
+            "decoded_segmented": "ittae crulo piim crus iim pium inerte crus ernim"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 1200,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "de_enhg_1490",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 106,
+      "n_test_lines": 26,
+      "n_train_tokens": 958,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 1.623,
+      "n_symbols_active": 17,
+      "n_symbols_total": 17,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 17,
+          "mean_dec_len": 4.79,
+          "len_ratio": 1.053,
+          "train_4g_bpc": 5.3148,
+          "bic_bpc": 5.7533
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 45,
+          "mean_dec_len": 2.38,
+          "len_ratio": 0.524,
+          "train_4g_bpc": 4.4898,
+          "bic_bpc": 8.1876
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 61,
+          "mean_dec_len": 2.15,
+          "len_ratio": 0.473,
+          "train_4g_bpc": 4.1543,
+          "bic_bpc": 8.0368
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 79,
+          "mean_dec_len": 2.01,
+          "len_ratio": 0.441,
+          "train_4g_bpc": 3.889,
+          "bic_bpc": 8.0705
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 242,
+        "n_test_nonempty_tokens": 242,
+        "n_test_chars": 1207,
+        "n_distinct_letters_used": 16,
+        "output_unigram_sym_kl": 0.25815142178428335,
+        "heldout_4g_bpc": 5.157458398131976,
+        "null_key_bpc_mean": 10.045514512292154,
+        "delta_bpc_vs_perm_key": 4.888056114160178,
+        "delta_bpc_perm_z": 6.572960850834336,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.922074066871829,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.04548679672499478,
+        "delta_bpc_shuffle_z": -1.3260980366785806,
+        "delta_bpc_shuffle_p": 0.9253731343283582,
+        "char_cov_ge4": 0.04971002485501243,
+        "content_word_hit_rate_ge4": 0.04971002485501243,
+        "tok_hit_rate_ge4": 0.06334841628959276,
+        "null_key_hit_rate_mean": 0.0001491300745650373,
+        "hit_rate_z_vs_perm_key": 44.381991175916184,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 221,
+        "uniq_valid_ge4_types": 5,
+        "mean_decoded_len": 4.987603305785124,
+        "lm_mean_len": 4.54990811490473,
+        "len_ratio": 1.0961986879353847,
+        "all_lex_hit_rate": 0.05716652858326429,
+        "longest_valid_phrase_words": 1,
+        "longest_valid_phrase_chars": 6,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qoor shal oal qoar shtar otain oeo oteedy otaiin",
+            "decoded_raw": "geet dast est gest dalst elsch eue eluuin elscch",
+            "decoded_segmented": "geet dast est gest dalst elsch eue eluuin elscch"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "sheey ocheey eedy chteedy sheey dtody qoedy ykoky shal qoaiin",
+            "decoded_raw": "dauun emauun uuin maluuin dauun ilein geuin nrern dast gescch",
+            "decoded_segmented": "dauun emauun uuin maluuin dauun ilein geuin nrern dast gescch"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "oteey qoshar shtol oeedy oteedy otan sheey qoar qoed qooky",
+            "decoded_raw": "eluun gedast dalet euuin eluuin elsh dauun gest geui geern",
+            "decoded_segmented": "eluun gedast dalet euuin eluuin elsh dauun gest geui geern"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "shaiin okal qokal qoair oar dal tam otol",
+            "decoded_raw": "dascch erst gerst gesct est ist lso elet",
+            "decoded_segmented": "dascch erst gerst gesct est ist lso elet"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "oeedy shain qoor shal oor qoar okchey shal chtor",
+            "decoded_raw": "euuin dasch geet dast eet gest ermaun dast malet",
+            "decoded_segmented": "euuin dasch geet dast eet gest ermaun dast malet"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 1200,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 102,
+      "n_test_lines": 26,
+      "n_train_tokens": 959,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 1.585,
+      "n_symbols_active": 17,
+      "n_symbols_total": 18,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 17,
+          "mean_dec_len": 4.18,
+          "len_ratio": 0.761,
+          "train_4g_bpc": 4.8676,
+          "bic_bpc": 5.4025
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 47,
+          "mean_dec_len": 1.92,
+          "len_ratio": 0.349,
+          "train_4g_bpc": 4.0852,
+          "bic_bpc": 7.89
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 59,
+          "mean_dec_len": 1.81,
+          "len_ratio": 0.33,
+          "train_4g_bpc": 4.1763,
+          "bic_bpc": 8.1818
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 67,
+          "mean_dec_len": 1.75,
+          "len_ratio": 0.319,
+          "train_4g_bpc": 3.9626,
+          "bic_bpc": 8.1393
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 241,
+        "n_test_nonempty_tokens": 241,
+        "n_test_chars": 1011,
+        "n_distinct_letters_used": 17,
+        "output_unigram_sym_kl": 0.26438162415434824,
+        "heldout_4g_bpc": 5.0510548309646,
+        "null_key_bpc_mean": 9.736172072938043,
+        "delta_bpc_vs_perm_key": 4.685117241973443,
+        "delta_bpc_perm_z": 6.93197124221484,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.898886937980521,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.06439646207730476,
+        "delta_bpc_shuffle_z": -1.3179678599874063,
+        "delta_bpc_shuffle_p": 0.8905472636815921,
+        "char_cov_ge4": 0.019782393669634024,
+        "content_word_hit_rate_ge4": 0.019782393669634024,
+        "tok_hit_rate_ge4": 0.03067484662576687,
+        "null_key_hit_rate_mean": 0.00017804154302670624,
+        "hit_rate_z_vs_perm_key": 19.69568596553664,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 163,
+        "uniq_valid_ge4_types": 3,
+        "mean_decoded_len": 4.195020746887967,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.7636733570793365,
+        "all_lex_hit_rate": 0.040553907022749754,
+        "longest_valid_phrase_words": 2,
+        "longest_valid_phrase_chars": 5,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "dor yr ol olakal eoiin chor or eol",
+            "decoded_raw": "nem tm es esaras iello quem em ies",
+            "decoded_segmented": "nem tm es esaras iello quem em ies"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ochedy deedy qochar a shoi lkol qokdy akaiinr qoleey ar",
+            "decoded_raw": "equint niint pequam a cuel sres pernt arallom pesiit am",
+            "decoded_segmented": "equint niint pequam a cuel sres pernt arallom pesiit am"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "oy ked rar ytdy qoar or aii oiin chain choiin",
+            "decoded_raw": "et rin mam tdnt peam em all ello qualo quello",
+            "decoded_segmented": "et rin mam tdnt peam em all ello qualo quello"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "eol ol r shas aiin eol lkeey dody",
+            "decoded_raw": "ies es m cuac allo ies sriit nent",
+            "decoded_segmented": "ies es m cuac allo ies sriit nent"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "qokol shey l ai dy eol achdy",
+            "decoded_raw": "peres cuit s al nt ies aqunt",
+            "decoded_segmented": "peres cuit s al nt ies aqunt"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 1200,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "de_enhg_1490",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 1200,
+      "n_train_lines": 102,
+      "n_test_lines": 26,
+      "n_train_tokens": 959,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 1.576,
+      "n_symbols_active": 17,
+      "n_symbols_total": 18,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 17,
+          "mean_dec_len": 4.18,
+          "len_ratio": 0.919,
+          "train_4g_bpc": 4.2505,
+          "bic_bpc": 5.3456
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 47,
+          "mean_dec_len": 1.92,
+          "len_ratio": 0.421,
+          "train_4g_bpc": 4.9262,
+          "bic_bpc": 8.7677
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 59,
+          "mean_dec_len": 1.81,
+          "len_ratio": 0.399,
+          "train_4g_bpc": 4.9331,
+          "bic_bpc": 8.8058
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 67,
+          "mean_dec_len": 1.75,
+          "len_ratio": 0.385,
+          "train_4g_bpc": 4.7442,
+          "bic_bpc": 9.0875
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 26,
+        "n_test_tokens": 241,
+        "n_test_nonempty_tokens": 241,
+        "n_test_chars": 1011,
+        "n_distinct_letters_used": 13,
+        "output_unigram_sym_kl": 0.6845120350194938,
+        "heldout_4g_bpc": 4.5064207959969265,
+        "null_key_bpc_mean": 10.051337009327845,
+        "delta_bpc_vs_perm_key": 5.544916213330919,
+        "delta_bpc_perm_z": 6.779425606646906,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.538952437467121,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.022465309927149235,
+        "delta_bpc_shuffle_z": 0.5130249687452979,
+        "delta_bpc_shuffle_p": 0.32338308457711445,
+        "char_cov_ge4": 0.06231454005934718,
+        "content_word_hit_rate_ge4": 0.06231454005934718,
+        "tok_hit_rate_ge4": 0.09202453987730061,
+        "null_key_hit_rate_mean": 0.00018298714144411474,
+        "hit_rate_z_vs_perm_key": 66.3882001344294,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 163,
+        "uniq_valid_ge4_types": 5,
+        "mean_decoded_len": 4.195020746887967,
+        "lm_mean_len": 4.54990811490473,
+        "len_ratio": 0.9220012011112463,
+        "all_lex_hit_rate": 0.11374876360039565,
+        "longest_valid_phrase_words": 4,
+        "longest_valid_phrase_chars": 14,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "dor yr ol olakal eoiin chor or eol",
+            "decoded_raw": "iet nt er eralar eesse uuet et eer",
+            "decoded_segmented": "iet nt er eralar eesse uuet et eer"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ochedy deedy qochar a shoi lkol qokdy akaiinr qoleey ar",
+            "decoded_raw": "euuein ieein deuuat a uues rler delin alasset dereen at",
+            "decoded_segmented": "euuein ieein deuuat a uues rler delin alasset dereen at"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "oy ked rar ytdy qoar or aii oiin chain choiin",
+            "decoded_raw": "en lei tat ncin deat et ass esse uuase uuesse",
+            "decoded_segmented": "en lei tat ncin deat et ass esse uuase uuesse"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "eol ol r shas aiin eol lkeey dody",
+            "decoded_raw": "eer er t uuau asse eer rleen iein",
+            "decoded_segmented": "eer er t uuau asse eer rleen iein"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "qokol shey l ai dy eol achdy",
+            "decoded_raw": "deler uuen r as in eer auuin",
+            "decoded_segmented": "deler uuen r as in eer auuin"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 1200,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "Sloane_MS3188",
+      "lm_name": "latin_celsus_v",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 4079,
+      "n_train_lines": 433,
+      "n_test_lines": 108,
+      "n_train_tokens": 3080,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 6.082,
+      "n_symbols_active": 23,
+      "n_symbols_total": 23,
+      "selected_inventory": "single_char",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 23,
+          "mean_dec_len": 4.83,
+          "len_ratio": 0.878,
+          "train_4g_bpc": 5.9953,
+          "bic_bpc": 6.0903
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 50,
+          "mean_dec_len": 3.47,
+          "len_ratio": 0.632,
+          "train_4g_bpc": 5.3001,
+          "bic_bpc": 8.5359
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 68,
+          "mean_dec_len": 3.18,
+          "len_ratio": 0.58,
+          "train_4g_bpc": 5.3948,
+          "bic_bpc": 8.7202
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 86,
+          "mean_dec_len": 3.01,
+          "len_ratio": 0.548,
+          "train_4g_bpc": 5.4307,
+          "bic_bpc": 8.7487
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 108,
+        "n_test_tokens": 999,
+        "n_test_nonempty_tokens": 999,
+        "n_test_chars": 4200,
+        "n_distinct_letters_used": 23,
+        "output_unigram_sym_kl": 0.4851452433114667,
+        "heldout_4g_bpc": 5.894163460295005,
+        "null_key_bpc_mean": 9.71364948046405,
+        "delta_bpc_vs_perm_key": 3.8194860201690446,
+        "delta_bpc_perm_z": 5.8570568049026175,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.863297363456899,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.06487519420491417,
+        "delta_bpc_shuffle_z": 2.876564587675566,
+        "delta_bpc_shuffle_p": 0.009950248756218905,
+        "char_cov_ge4": 0.0,
+        "content_word_hit_rate_ge4": 0.0,
+        "tok_hit_rate_ge4": 0.0,
+        "null_key_hit_rate_mean": 9.047619047619048e-05,
+        "hit_rate_z_vs_perm_key": -0.19106874940366028,
+        "hit_rate_p_vs_perm_key": 1.0,
+        "n_decoded_tokens_ge4": 495,
+        "uniq_valid_ge4_types": 0,
+        "mean_decoded_len": 4.2042042042042045,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.7653451394378596,
+        "all_lex_hit_rate": 0.03595238095238095,
+        "longest_valid_phrase_words": 2,
+        "longest_valid_phrase_chars": 4,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "vorts vmrod val manqh noh sam naga vrbrast lurvandax",
+            "decoded_raw": "ferus fnrem fal nadzt det san dava frbrasu lorfadmax",
+            "decoded_segmented": "ferus fnrem fal nadzt det san dava frbrasu lorfadmax"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "vpplod dam zurtax loa an avarn nar gemplicabnadah oxa",
+            "decoded_raw": "fcclem man horuax lea ad afard dar vinclypabdamat exa",
+            "decoded_segmented": "fcclem man horuax lea ad afard dar vinclypabdamat exa"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "nooa babna ampha dum nonsap vrs daluah marsaqual orma",
+            "decoded_raw": "deea babda ancta mon dedsac frs maloat narsazoal erna",
+            "decoded_segmented": "deea babda ancta mon dedsac frs maloat narsazoal erna"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "nabath sabaothal netma vol sempra isch laue ondeh noh",
+            "decoded_raw": "dabaut sabaeutal diuna fel sincra yspt laoi edmit det",
+            "decoded_segmented": "dabaut sabaeutal diuna fel sincra yspt laoi edmit det"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "semblax or mansa macapal vngenel vorsepax vrsabada noxanquah",
+            "decoded_raw": "sinblax er nadsa napacal fdvidil fersicax frsabama dexadzoat",
+            "decoded_segmented": "sinblax er nadsa napacal fdvidil fersicax frsabama dexadzoat"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 4079,
+      "scheme": "Sloane_MS3188",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "Sloane_MS3188",
+      "lm_name": "de_enhg_1490",
+      "mode": "ModeA_mdl_v4",
+      "seed": 42,
+      "n_tokens_total": 4079,
+      "n_train_lines": 433,
+      "n_test_lines": 108,
+      "n_train_tokens": 3080,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 7.377,
+      "n_symbols_active": 50,
+      "n_symbols_total": 50,
+      "selected_inventory": "unigram_v50",
+      "inventory_candidates": [
+        {
+          "name": "single_char",
+          "v_active": 23,
+          "mean_dec_len": 4.83,
+          "len_ratio": 1.061,
+          "train_4g_bpc": 6.3733,
+          "bic_bpc": 6.4223
+        },
+        {
+          "name": "unigram_v50",
+          "v_active": 50,
+          "mean_dec_len": 3.47,
+          "len_ratio": 0.762,
+          "train_4g_bpc": 5.7993,
+          "bic_bpc": 6.4033
+        },
+        {
+          "name": "unigram_v68",
+          "v_active": 68,
+          "mean_dec_len": 3.18,
+          "len_ratio": 0.7,
+          "train_4g_bpc": 5.6512,
+          "bic_bpc": 8.9271
+        },
+        {
+          "name": "unigram_v86",
+          "v_active": 86,
+          "mean_dec_len": 3.01,
+          "len_ratio": 0.661,
+          "train_4g_bpc": 5.6758,
+          "bic_bpc": 8.9262
+        }
+      ],
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": null,
+      "opt_info": null,
+      "eval": {
+        "n_test_lines": 108,
+        "n_test_tokens": 999,
+        "n_test_nonempty_tokens": 999,
+        "n_test_chars": 3105,
+        "n_distinct_letters_used": 19,
+        "output_unigram_sym_kl": 0.4039504023875561,
+        "heldout_4g_bpc": 5.4204930953066945,
+        "null_key_bpc_mean": 9.889896043527774,
+        "delta_bpc_vs_perm_key": 4.469402948221079,
+        "delta_bpc_perm_z": 5.434445211142039,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.180951327487855,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.06791832889971872,
+        "delta_bpc_shuffle_z": 2.153487260511687,
+        "delta_bpc_shuffle_p": 0.01990049751243781,
+        "char_cov_ge4": 0.015458937198067632,
+        "content_word_hit_rate_ge4": 0.015458937198067632,
+        "tok_hit_rate_ge4": 0.03380281690140845,
+        "null_key_hit_rate_mean": 0.0002093397745571659,
+        "hit_rate_z_vs_perm_key": 24.52962697353046,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 355,
+        "uniq_valid_ge4_types": 9,
+        "mean_decoded_len": 3.108108108108108,
+        "lm_mean_len": 4.54990811490473,
+        "len_ratio": 0.6831144782740713,
+        "all_lex_hit_rate": 0.16650563607085347,
+        "longest_valid_phrase_words": 4,
+        "longest_valid_phrase_chars": 8,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "vorts vmrod val manqh noh sam naga vrbrast lurvandax",
+            "decoded_raw": "abee auite al uree in er des aieisee eriaren",
+            "decoded_segmented": "abee auite al uree in er des aieisee eriaren"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "vpplod dam zurtax loa an avarn nar gemplicabnadah oxa",
+            "decoded_raw": "aeeete er erien ets r sami di uueeuueiin is",
+            "decoded_segmented": "aeeete er erien ets r sami di uueeuueiin is"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "nooa babna ampha dum nonsap vrs daluah marsaqual orma",
+            "decoded_raw": "gts esed rz eru ilese aie uern umeserl bt",
+            "decoded_segmented": "gts esed rz eru ilese aie uern umeserl bt"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "nabath sabaothal netma vol sempra isch laue ondeh noh",
+            "decoded_raw": "deso esestol inet ate cueis uee drn lene in",
+            "decoded_segmented": "deso esestol inet ate cueis uee drn lene in"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "semblax or mansa macapal vngenel vorsepax vrsabada noxanquah",
+            "decoded_raw": "cueen b ures tuue aiuine abenen aieseis iirern",
+            "decoded_segmented": "cueen b ures tuue aiuine abenen aieseis iirern"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 4079,
+      "scheme": "Sloane_MS3188",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 27.071,
+      "n_symbols_active": 289,
+      "n_symbols_total": 384,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9983,
+      "parse_coverage_test": 0.9975,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 384,
+        "n_symbols_active": 289,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 203,
+        "pt_swaps_accepted_s2": 156,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.536934043940788,
+        "train_ns_sym_kl": 0.043558422198768564,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 91,
+            "weighted_purity": 0.6281,
+            "nmi": 0.6286
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 98,
+            "weighted_purity": 0.6395,
+            "nmi": 0.6442
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 100,
+            "weighted_purity": 0.6065,
+            "nmi": 0.659
+          },
+          "overall_weighted_purity": 0.6245
+        }
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1183,
+        "n_test_chars": 1875,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.041984866187773036,
+        "heldout_4g_bpc": 3.619961776306923,
+        "null_key_bpc_mean": 8.564012309909291,
+        "delta_bpc_vs_perm_key": 4.944050533602368,
+        "delta_bpc_perm_z": 9.857448728526485,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.673986868384178,
+        "delta_bpc_cross_boundary_vs_shuffle": 1.9422819177350048,
+        "delta_bpc_shuffle_z": 29.6934731511695,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.2528,
+        "content_word_hit_rate_ge4": 0.2528,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.003925333333333334,
+        "hit_rate_z_vs_perm_key": 54.784005175973405,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 90,
+        "uniq_valid_ge4_types": 77,
+        "mean_decoded_len": 1.629018245004344,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.29655105587471364,
+        "all_lex_hit_rate": 0.7701333333333333,
+        "longest_valid_phrase_words": 9,
+        "longest_valid_phrase_chars": 14,
+        "gt_char_acc": 0.9497354497354498,
+        "gt_norm_edit_sim": 0.9497354497354498,
+        "gt_bigram_f1": 0.9122606458988283,
+        "gt_exact_tok_acc": 0.9317032040472175,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "shey rs qokain shcthar kr otedain qain otal ykchain lsheeody",
+            "decoded_raw": "i or u ms ic um me l le ed",
+            "decoded_segmented": "i o r u m si cum melle e d",
+            "gt_plaintext": "i or u ms ic um me l le ed"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "sheain areeol tchols peody oaiinsain sheeeody qokchedy ytain tshesy",
+            "decoded_raw": "an tu rq ui dam ad h ae cc",
+            "decoded_segmented": "an t u r quidam ad haec c",
+            "gt_plaintext": "an tu rq ui dam ad h ae cc"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "am otol pey qopear qoeeedy lkes qokain odor",
+            "decoded_raw": "o q ue re eo sl u to",
+            "decoded_segmented": "o q u e r e eos l ut o",
+            "gt_plaintext": "o q ue re eo sl u to"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qoteain ockhdy qokaiin air orodychol ypcheey olyam lkeody chey",
+            "decoded_raw": "in li t o sma lu nt si c",
+            "decoded_segmented": "in li t os m a l u n t sic",
+            "gt_plaintext": "in li t o sma lu nt si c"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "chckhyqokeam oledain otedy dain or sole qokain tg",
+            "decoded_raw": "etf em i n a sp u rg",
+            "decoded_segmented": "et f e m in a s p u r g",
+            "gt_plaintext": "etf em i n a sp u rg"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S3_naibbe_2025_official",
+      "max_token_index_consumed": 1769
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official_it14",
+      "lm_name": "it14_tail",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 26.403,
+      "n_symbols_active": 293,
+      "n_symbols_total": 373,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9983,
+      "parse_coverage_test": 0.9975,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 373,
+        "n_symbols_active": 293,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 200,
+        "pt_swaps_accepted_s2": 150,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.0662671575531295,
+        "train_ns_sym_kl": 0.03349216601454722,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 91,
+            "weighted_purity": 0.6948,
+            "nmi": 0.679
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 103,
+            "weighted_purity": 0.6959,
+            "nmi": 0.6898
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 99,
+            "weighted_purity": 0.6898,
+            "nmi": 0.7168
+          },
+          "overall_weighted_purity": 0.6935
+        }
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1183,
+        "n_test_chars": 1873,
+        "n_distinct_letters_used": 20,
+        "output_unigram_sym_kl": 0.053985521901796146,
+        "heldout_4g_bpc": 3.046888138985075,
+        "null_key_bpc_mean": 8.753624780376999,
+        "delta_bpc_vs_perm_key": 5.706736641391924,
+        "delta_bpc_perm_z": 10.064689698539834,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.1610885499559713,
+        "delta_bpc_cross_boundary_vs_shuffle": 2.383250859849824,
+        "delta_bpc_shuffle_z": 38.505665829298245,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.34383342231713826,
+        "content_word_hit_rate_ge4": 0.34383342231713826,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.0015109450080085423,
+        "hit_rate_z_vs_perm_key": 119.90442287455113,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 124,
+        "uniq_valid_ge4_types": 68,
+        "mean_decoded_len": 1.8061716489874637,
+        "lm_mean_len": 4.379616643291258,
+        "len_ratio": 0.4124040517916508,
+        "all_lex_hit_rate": 0.8259476775226908,
+        "longest_valid_phrase_words": 8,
+        "longest_valid_phrase_chars": 12,
+        "gt_char_acc": 0.9455026455026455,
+        "gt_norm_edit_sim": 0.9455026455026455,
+        "gt_bigram_f1": 0.9036316843008293,
+        "gt_exact_tok_acc": 0.9266441821247892,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "oteey dshal okeeedy ytedal chcphedy olsdy lshr ain opchsaiin kol",
+            "decoded_raw": "s en l as pe zi ec o ng ie",
+            "decoded_segmented": "se n la spezie con g i e",
+            "gt_plaintext": "s en z as pe zi ec o ng ie"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "opchg ykor dalydair qoedal ycheeorcheol opchal am ychaiiin okaiir",
+            "decoded_raw": "ng io vo es ira nn o ic ec",
+            "decoded_segmented": "n g i ovo e siranno i c e c",
+            "gt_plaintext": "ng io vo es ira nn o ic ec"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "shedy qokchdy ykaiin okchr qochdy rchor okchy ykcheody",
+            "decoded_raw": "i b ia nc oi to g li",
+            "decoded_segmented": "i bianco i togli",
+            "gt_plaintext": "i b ia nc hi to g li"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "oltdar yeody shedy daiin pchearqoteedy ychol dchor opcheor ol",
+            "decoded_raw": "ce ci i n ter ie po ni a",
+            "decoded_segmented": "ceci interi e poni a",
+            "gt_plaintext": "ce ci i n ter ie po ni a"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "lkaiinfchaim qofchey qokeedy chckhy okedy reod al cphd",
+            "decoded_raw": "cuo ce r e c on o gn",
+            "decoded_segmented": "cuocere con o g n",
+            "gt_plaintext": "cuo ce r e c on o gn"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 6000,
+      "scheme": "S3_naibbe_2025_official_it14",
+      "max_token_index_consumed": 2386
+    },
+    {
+      "corpus_id": "S3_latin_abbrev_cons",
+      "lm_name": "latin_abbrev_cons",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 24.686,
+      "n_symbols_active": 298,
+      "n_symbols_total": 386,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9983,
+      "parse_coverage_test": 0.9983,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 386,
+        "n_symbols_active": 298,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 166,
+        "pt_swaps_accepted_s2": 85,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.977007149287493,
+        "train_ns_sym_kl": 0.1477454304172307,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 92,
+            "weighted_purity": 0.6296,
+            "nmi": 0.6206
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 102,
+            "weighted_purity": 0.7634,
+            "nmi": 0.6743
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 104,
+            "weighted_purity": 0.6603,
+            "nmi": 0.6632
+          },
+          "overall_weighted_purity": 0.6871
+        }
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1184,
+        "n_test_chars": 1875,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.1618800344426644,
+        "heldout_4g_bpc": 4.360790377524495,
+        "null_key_bpc_mean": 7.2361127108738605,
+        "delta_bpc_vs_perm_key": 2.8753223333493656,
+        "delta_bpc_perm_z": 4.920666490568382,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.384885077320536,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.2574378360255931,
+        "delta_bpc_shuffle_z": 6.560263307044399,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.13973333333333332,
+        "content_word_hit_rate_ge4": 0.13973333333333332,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.008341333333333334,
+        "hit_rate_z_vs_perm_key": 15.64576522063808,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 64,
+        "uniq_valid_ge4_types": 56,
+        "mean_decoded_len": 2.1020179372197307,
+        "lm_mean_len": 3.1256079629001245,
+        "len_ratio": 0.6725149033947795,
+        "all_lex_hit_rate": 0.9765333333333334,
+        "longest_valid_phrase_words": 9,
+        "longest_valid_phrase_chars": 19,
+        "gt_char_acc": 0.5925729442970822,
+        "gt_norm_edit_sim": 0.5931034482758621,
+        "gt_bigram_f1": 0.37092157985117347,
+        "gt_exact_tok_acc": 0.4502529510961214,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qokeedy olchdam qokey teeeo qokeeey aiiineam qokcheesy chey ofchdaiin okchsdy",
+            "decoded_raw": "r qr l rt tc tp ll s pn nc",
+            "decoded_segmented": "r qr lr tt ct pll sp nnc",
+            "gt_plaintext": "r ar v rv tc mf ll c pr nv"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ockhe yshody aiirar tdainctheeo shol pchdaiin cheedy teeo lchdain",
+            "decoded_raw": "db rm ns rmlt r tn d rt cm",
+            "decoded_segmented": "dbr mnsr mlt rtnd rt cm",
+            "gt_plaintext": "lp rm ns rmls s tr d rs cm"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "otal lchey qokedain ctheeor ochais pcholy qokal teed",
+            "decoded_raw": "p q tl lr sl tt c rs",
+            "decoded_segmented": "p q tllr sl tt crs",
+            "gt_plaintext": "l c tm lr cp td l rs"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "lkod aiiroiin qoteedy olkeey lyd olkedy qokdol yshedain odeeor",
+            "decoded_raw": "sr nn l s mn t td rl tr",
+            "decoded_segmented": "sr nn ls mn tt dr ltr",
+            "gt_plaintext": "si nn r s fn d td rm tr"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "qotey otal kal olchdaiinokeey cheey qokchdy chcthr shckhy",
+            "decoded_raw": "r p in qns s d sc s",
+            "decoded_segmented": "rp in q ns sds cs",
+            "gt_plaintext": "v l in ars d b sc c"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S3_latin_abbrev_cons",
+      "max_token_index_consumed": 3101
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 21.89,
+      "n_symbols_active": 105,
+      "n_symbols_total": 134,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.8178,
+      "parse_coverage_test": 0.8196,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 134,
+        "n_symbols_active": 105,
+        "v_clusters": 79,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 23
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 98,
+        "pt_swaps_accepted_s2": 94,
+        "best_init": "stage1_lifted",
+        "train_4g_bpc": 4.5256521104421354,
+        "train_ns_sym_kl": 0.4386607933655269,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 972,
+        "n_test_chars": 1780,
+        "n_distinct_letters_used": 16,
+        "output_unigram_sym_kl": 0.3274465625858192,
+        "heldout_4g_bpc": 4.935287166884943,
+        "null_key_bpc_mean": 8.533422569041893,
+        "delta_bpc_vs_perm_key": 3.5981354021569496,
+        "delta_bpc_perm_z": 5.715798786974794,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.995668555311859,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.03624692439132016,
+        "delta_bpc_shuffle_z": -0.7281601059708465,
+        "delta_bpc_shuffle_p": 0.7711442786069652,
+        "char_cov_ge4": 0.025280898876404494,
+        "content_word_hit_rate_ge4": 0.025280898876404494,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.0038202247191011234,
+        "hit_rate_z_vs_perm_key": 4.4549009754347475,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 11,
+        "uniq_valid_ge4_types": 11,
+        "mean_decoded_len": 1.407114624505929,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.25615509765691524,
+        "all_lex_hit_rate": 0.8101123595505618,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 20,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qoedy dchey chtor qoaiin oan sheo dol ytal qoal qoshety",
+            "decoded_raw": "ti di  te se es ii du tu ",
+            "decoded_segmented": "ti d i t e se e si id ut u"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "qoteey deey sheky tkal cheedy sheey oshol qool shed",
+            "decoded_raw": "s ri etin  a i da ta ea",
+            "decoded_segmented": "s r i et in a i data ea"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "okchety qoedy qoal shol qoor chedy qoeey yan",
+            "decoded_raw": "dtin ti tu t to e ti ne",
+            "decoded_segmented": "d t in ti t ut t o et in e"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qoaiin qoain daiin qoed am qoshor dkol shchey shted",
+            "decoded_raw": "te te u ta a ori pa  ",
+            "decoded_segmented": "t et e ut a a ori p a"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "oed chshoy oteedy choty teedy qooy qoor deedy",
+            "decoded_raw": "sa  c arin ii te to ri",
+            "decoded_segmented": "s ac a r in ii t et ori"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 508,
+      "n_test_lines": 127,
+      "n_train_tokens": 4781,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 18.52,
+      "n_symbols_active": 127,
+      "n_symbols_total": 220,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.8749,
+      "parse_coverage_test": 0.863,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 220,
+        "n_symbols_active": 127,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 99,
+        "pt_swaps_accepted_s2": 98,
+        "best_init": "fresh_pt",
+        "train_4g_bpc": 4.71082433224964,
+        "train_ns_sym_kl": 0.28632841972795436,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 127,
+        "n_test_tokens": 1219,
+        "n_test_nonempty_tokens": 1052,
+        "n_test_chars": 1684,
+        "n_distinct_letters_used": 19,
+        "output_unigram_sym_kl": 0.23731141767310512,
+        "heldout_4g_bpc": 5.20135220491511,
+        "null_key_bpc_mean": 8.519621316577224,
+        "delta_bpc_vs_perm_key": 3.318269111662114,
+        "delta_bpc_perm_z": 5.69271129416167,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.272379755911912,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.046936761100619506,
+        "delta_bpc_shuffle_z": 0.8321738646292424,
+        "delta_bpc_shuffle_p": 0.19900497512437812,
+        "char_cov_ge4": 0.04453681710213777,
+        "content_word_hit_rate_ge4": 0.04453681710213777,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.0033729216152019004,
+        "hit_rate_z_vs_perm_key": 10.36810584226491,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 18,
+        "uniq_valid_ge4_types": 15,
+        "mean_decoded_len": 1.3646677471636952,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.2484279489076449,
+        "all_lex_hit_rate": 0.7612826603325415,
+        "longest_valid_phrase_words": 9,
+        "longest_valid_phrase_chars": 16,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "alal chaiiin chol qokaiin aiinr aii char chal",
+            "decoded_raw": "re ag a m   ae ae",
+            "decoded_segmented": "r ea g a m a eae"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "dar or lty al dey okdy chal ar eol",
+            "decoded_raw": "i e du n ma i ae t ",
+            "decoded_segmented": "i e d u n m a i a et"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "ol chay shedy chedy oiin or ol pol soin ol",
+            "decoded_raw": "s ati s i en e s te le s",
+            "decoded_segmented": "satis i e n est e l e s"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "dain cheedy qoshedy oiiin chal key qoddy ol sar ar qoedy",
+            "decoded_raw": "l o uss er ae ia ntp s i t ni",
+            "decoded_segmented": "l o u s se r a ei an t p sit n i"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "eor ol shkdy qocheey chal chkeedy qochaiin olachetey oiin",
+            "decoded_raw": " s  sa ae  sc  en",
+            "decoded_segmented": "s s a aes c e n"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 25.634,
+      "n_symbols_active": 342,
+      "n_symbols_total": 395,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9988,
+      "parse_coverage_test": 0.9987,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 395,
+        "n_symbols_active": 342,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 171,
+        "pt_swaps_accepted_s2": 145,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.5074384491917323,
+        "train_ns_sym_kl": 0.026381550951416595,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 112,
+            "weighted_purity": 0.7714,
+            "nmi": 0.7472
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 116,
+            "weighted_purity": 0.6629,
+            "nmi": 0.6867
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 114,
+            "weighted_purity": 0.5617,
+            "nmi": 0.7295
+          },
+          "overall_weighted_purity": 0.661
+        }
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2979,
+        "n_test_chars": 4679,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.033817836807498856,
+        "heldout_4g_bpc": 3.4574063965557915,
+        "null_key_bpc_mean": 8.568979351178392,
+        "delta_bpc_vs_perm_key": 5.1115729546226,
+        "delta_bpc_perm_z": 10.545193924967352,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.5116987634408714,
+        "delta_bpc_cross_boundary_vs_shuffle": 2.118951978435125,
+        "delta_bpc_shuffle_z": 56.88767002403487,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.31160504381278054,
+        "content_word_hit_rate_ge4": 0.31160504381278054,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.003595853814917718,
+        "hit_rate_z_vs_perm_key": 85.55670934171862,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 274,
+        "uniq_valid_ge4_types": 187,
+        "mean_decoded_len": 1.7139194139194138,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.31200670308061357,
+        "all_lex_hit_rate": 0.7909809788416329,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 13,
+        "gt_char_acc": 0.9693682195277601,
+        "gt_norm_edit_sim": 0.9695809402254839,
+        "gt_bigram_f1": 0.9464142283419392,
+        "gt_exact_tok_acc": 0.9614482065035199,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "ykeom chedy qokiin sheedy dar chedyaloly chedy sdy olyaiiin qol",
+            "decoded_raw": "in e tq u e ead e mi nc a",
+            "decoded_segmented": "in et q u e eadem in c a",
+            "gt_plaintext": "ib e tq u e ead e mi nc a"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ckheeo qol or cthom chedy teeol sordaiin or qokol otain",
+            "decoded_raw": "us a a lt e ru tr a q u",
+            "decoded_segmented": "u s a alte r ut r a q u",
+            "gt_plaintext": "us a a lt e ru tr a q u"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "chdor lkcheeody sheedy lkedy ory okeey shedy yedy",
+            "decoded_raw": "em od u se st s i ce",
+            "decoded_segmented": "e modus est sic e",
+            "gt_plaintext": "em od u se st s i ce"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qotaiin cheol qokal otey sheedy otar ochedam qoky ychor",
+            "decoded_raw": "t a l v u m co p io",
+            "decoded_segmented": "t alvum c o p i o",
+            "gt_plaintext": "t a l v u m co p io"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "shol otedy rdaiin cheed olkeey rdaly qokey pal qotaiin",
+            "decoded_raw": "s i or es s ol v un t",
+            "decoded_segmented": "si ore s s o l v u n t",
+            "gt_plaintext": "s i or es s ol v un t"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 15000,
+      "scheme": "S3_naibbe_2025_official",
+      "max_token_index_consumed": 4378
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official_it14",
+      "lm_name": "it14_tail",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 22.673,
+      "n_symbols_active": 342,
+      "n_symbols_total": 382,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9987,
+      "parse_coverage_test": 0.9987,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 382,
+        "n_symbols_active": 342,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 238,
+        "pt_swaps_accepted_s2": 159,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 2.9782579321607763,
+        "train_ns_sym_kl": 0.011114570834994973,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 110,
+            "weighted_purity": 0.8239,
+            "nmi": 0.8135
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 117,
+            "weighted_purity": 0.858,
+            "nmi": 0.8611
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 115,
+            "weighted_purity": 0.8187,
+            "nmi": 0.8552
+          },
+          "overall_weighted_purity": 0.8339
+        }
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2979,
+        "n_test_chars": 4686,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.013123305851131927,
+        "heldout_4g_bpc": 2.9502223456768606,
+        "null_key_bpc_mean": 8.768454157850977,
+        "delta_bpc_vs_perm_key": 5.818231812174116,
+        "delta_bpc_perm_z": 10.818860192335327,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.031021176078582,
+        "delta_bpc_cross_boundary_vs_shuffle": 2.649324264873705,
+        "delta_bpc_shuffle_z": 69.05784368594057,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.40546308151941957,
+        "content_word_hit_rate_ge4": 0.40546308151941957,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.0014703371745625265,
+        "hit_rate_z_vs_perm_key": 187.4108318171915,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 356,
+        "uniq_valid_ge4_types": 183,
+        "mean_decoded_len": 1.9142156862745099,
+        "lm_mean_len": 4.379616643291258,
+        "len_ratio": 0.43707379941729035,
+        "all_lex_hit_rate": 0.8322663252240717,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 19,
+        "gt_char_acc": 0.9836309523809523,
+        "gt_norm_edit_sim": 0.9836309523809523,
+        "gt_bigram_f1": 0.9724959889983956,
+        "gt_exact_tok_acc": 0.9795507877975193,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "chedol qokchy ted shol qokeey ain daledy qotal dcheeedy ysheeey",
+            "decoded_raw": "el g ra s s o de l po rc",
+            "decoded_segmented": "el grasso del po r c",
+            "gt_plaintext": "el g ra s s o de l po rc"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ainqotsheedy dar okeey qofchedam qotedy opchl lkcheod ol okol qokain",
+            "decoded_raw": "ofr e s co i nb on a q u",
+            "decoded_segmented": "o fresco in bona q u",
+            "gt_plaintext": "ofr e s co i nb on a q u"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "lsoiin qokeor qokaiin lsody cham qokaiin qokedy keainqotal",
+            "decoded_raw": "an ti t am et t i inl",
+            "decoded_segmented": "a n ti t a metti in l",
+            "gt_plaintext": "an ti t am et t i inl"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "or olky ol cheey chedy ykchedol ol ksho chey",
+            "decoded_raw": "a p a d e ll a si c",
+            "decoded_segmented": "a padella si c",
+            "gt_plaintext": "a p a d e ll a si c"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "okchedy cheoy ltedol qokal shear okchey olchdchedy olteedy kedal",
+            "decoded_raw": "o eb ol l ae f ane cr is",
+            "decoded_segmented": "o e bolla e fa ne c r i s",
+            "gt_plaintext": "h eb ol l ae f ane cr is"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 15000,
+      "scheme": "S3_naibbe_2025_official_it14",
+      "max_token_index_consumed": 5885
+    },
+    {
+      "corpus_id": "S3_latin_abbrev_cons",
+      "lm_name": "latin_abbrev_cons",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 23.796,
+      "n_symbols_active": 356,
+      "n_symbols_total": 396,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9987,
+      "parse_coverage_test": 0.9987,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 396,
+        "n_symbols_active": 356,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 151,
+        "pt_swaps_accepted_s2": 84,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.975952958320703,
+        "train_ns_sym_kl": 0.0584974911570717,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 113,
+            "weighted_purity": 0.6376,
+            "nmi": 0.6711
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 123,
+            "weighted_purity": 0.7642,
+            "nmi": 0.6978
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 120,
+            "weighted_purity": 0.7627,
+            "nmi": 0.7572
+          },
+          "overall_weighted_purity": 0.725
+        }
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2979,
+        "n_test_chars": 4682,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.06359861608424223,
+        "heldout_4g_bpc": 4.064473824709413,
+        "null_key_bpc_mean": 7.2736730549776185,
+        "delta_bpc_vs_perm_key": 3.2091992302682053,
+        "delta_bpc_perm_z": 6.530004118899305,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.0818679956949975,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.6745784156773569,
+        "delta_bpc_shuffle_z": 25.086479525385005,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.20055531824006834,
+        "content_word_hit_rate_ge4": 0.20055531824006834,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.007815036309269543,
+        "hit_rate_z_vs_perm_key": 28.199871050150442,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 216,
+        "uniq_valid_ge4_types": 141,
+        "mean_decoded_len": 2.2295238095238097,
+        "lm_mean_len": 3.1256079629001245,
+        "len_ratio": 0.7133088461468869,
+        "all_lex_hit_rate": 0.9775736864587783,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 20,
+        "gt_char_acc": 0.8943452380952381,
+        "gt_norm_edit_sim": 0.8945578231292517,
+        "gt_bigram_f1": 0.8044026599403806,
+        "gt_exact_tok_acc": 0.8461280590010057,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "tshedol oteedy pchees qokedy daiin qokar lchod olkedy ofol lkedaiiin",
+            "decoded_raw": "cl r tt i n m ci d qe sq",
+            "decoded_segmented": "clr tt inmc idq es q",
+            "gt_plaintext": "cl r tt i n m ci d qe sq"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ar otsheedy daiin qotaiin chcthees olkeedy cthar ydaiin qokar qokeedy",
+            "decoded_raw": "e dr n t st r ls cr m r",
+            "decoded_segmented": "e dr nt str ls crmr",
+            "gt_plaintext": "e dr n t st r ls cr m r"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "oteey rsheeal opchan otey ychal chcphsoky sheol dalyeeor",
+            "decoded_raw": "s vm ns v mn prp r cr",
+            "decoded_segmented": "sv mn sv mn prpr cr",
+            "gt_plaintext": "s fm ns v in prp r vr"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "ol qokchdychedy chey sheckhy lkaiin aiiinary qokal chcthdaiiin qoteedy",
+            "decoded_raw": "a be c n c mt l ss r",
+            "decoded_segmented": "ab e cn cm tl s sr",
+            "gt_plaintext": "a be c b c mt l sf r"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "otol otl teedal olkeedy opchees raiin opchd okedy opchy",
+            "decoded_raw": "q ub rr r nt s nn c nt",
+            "decoded_segmented": "q ub rr rnt sn ncnt",
+            "gt_plaintext": "q ub rh r nt i nn c nt"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 15000,
+      "scheme": "S3_latin_abbrev_cons",
+      "max_token_index_consumed": 7685
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 5.935,
+      "n_symbols_active": 123,
+      "n_symbols_total": 134,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.8233,
+      "parse_coverage_test": 0.832,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 134,
+        "n_symbols_active": 123,
+        "v_clusters": 79,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 23
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 161,
+        "pt_swaps_accepted_s2": 106,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 4.720566879278631,
+        "train_ns_sym_kl": 0.4766164982845857,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2482,
+        "n_test_chars": 4624,
+        "n_distinct_letters_used": 17,
+        "output_unigram_sym_kl": 0.43019633517425493,
+        "heldout_4g_bpc": 4.944629440380173,
+        "null_key_bpc_mean": 8.525851623511116,
+        "delta_bpc_vs_perm_key": 3.5812221831309428,
+        "delta_bpc_perm_z": 5.543045408677012,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.996369948137844,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.018618086423591862,
+        "delta_bpc_shuffle_z": 0.5473717944496775,
+        "delta_bpc_shuffle_p": 0.2835820895522388,
+        "char_cov_ge4": 0.04541522491349481,
+        "content_word_hit_rate_ge4": 0.04541522491349481,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.003748918685121107,
+        "hit_rate_z_vs_perm_key": 8.868949079388255,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 49,
+        "uniq_valid_ge4_types": 37,
+        "mean_decoded_len": 1.413634974014063,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.25734208039160167,
+        "all_lex_hit_rate": 0.7921712802768166,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 15,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "chkain chaiin tkeedy qoedy shedy oain shedy oain daiin ykor",
+            "decoded_raw": " tr  in i es i es e il",
+            "decoded_segmented": "t r in i e si e se i l"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ded qokeey shkedy doy dchain qoedy dam poty oeey deey",
+            "decoded_raw": "ai i  it os in i uest em am",
+            "decoded_segmented": "a iii t os in i u est e m a m"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "qoeky chkeedy chchal qoteo shoy shchey otkol chtey",
+            "decoded_raw": "ient  tpo va mi   ",
+            "decoded_segmented": "i e n t t p o v a m i"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qocheky qoshain qoed oal ychal dtol chaiin qokey ched",
+            "decoded_raw": "ient dei ii es gs  tr n ti",
+            "decoded_segmented": "i e n t de iii e s g s t r n ti"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "okor oal chedy qokeey choty qochedy qotar shedy qool",
+            "decoded_raw": "r es i i test in u i ic",
+            "decoded_segmented": "res ii t est in u ii c"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 15000,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1272,
+      "n_test_lines": 318,
+      "n_train_tokens": 11986,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 6.555,
+      "n_symbols_active": 169,
+      "n_symbols_total": 228,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.872,
+      "parse_coverage_test": 0.8683,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 228,
+        "n_symbols_active": 169,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 151,
+        "pt_swaps_accepted_s2": 143,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 4.741909149640118,
+        "train_ns_sym_kl": 0.2896342140311986,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 318,
+        "n_test_tokens": 3014,
+        "n_test_nonempty_tokens": 2617,
+        "n_test_chars": 4365,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.2814850965341651,
+        "heldout_4g_bpc": 4.961456847026995,
+        "null_key_bpc_mean": 8.530801955833118,
+        "delta_bpc_vs_perm_key": 3.5693451088061225,
+        "delta_bpc_perm_z": 5.7336273821088675,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.044451738095661,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.06079188528163648,
+        "delta_bpc_shuffle_z": 1.8118134100913708,
+        "delta_bpc_shuffle_p": 0.024875621890547265,
+        "char_cov_ge4": 0.04306987399770905,
+        "content_word_hit_rate_ge4": 0.04306987399770905,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.00390836197021764,
+        "hit_rate_z_vs_perm_key": 8.902037785115226,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 44,
+        "uniq_valid_ge4_types": 36,
+        "mean_decoded_len": 1.41399416909621,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.2574074692730352,
+        "all_lex_hit_rate": 0.7951890034364261,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 20,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "ar key deor shkey rar chkedy qolor shaky qoshedy qoly",
+            "decoded_raw": "i ti sp  ta  ne ista aea na",
+            "decoded_segmented": "i ti s p t a ne ista a e an a"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "or oin shey ol cheey shol aiin ol toin",
+            "decoded_raw": "s us a i t d u i cs",
+            "decoded_segmented": "s u s a i t d u i c s"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "qoshey lr qoshey qotam tor chey shoin",
+            "decoded_raw": "aea nd aea in ce t is",
+            "decoded_segmented": "a e an d a ea in c et is"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "or aktedy dal qopdy om kar y qooiinr",
+            "decoded_raw": "s  q ve um ta e aend",
+            "decoded_segmented": "s q v eum t a eae n d"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "otedy qodar oly lr oiin chedy qotedy sey ser eor ar",
+            "decoded_raw": "l in ma nd um e m di dp  i",
+            "decoded_segmented": "l in m an dum e m d id p i"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 15000,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "Sloane_MS3188",
+      "lm_name": "latin_celsus_v",
+      "mode": "B2b_v4",
+      "seed": 42,
+      "n_tokens_total": 4079,
+      "n_train_lines": 433,
+      "n_test_lines": 108,
+      "n_train_tokens": 3080,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 3.533,
+      "n_symbols_active": 20,
+      "n_symbols_total": 61,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.1195,
+      "parse_coverage_test": 0.1542,
+      "blind_factorization": null,
+      "opt_info": {
+        "n_symbols_total": 61,
+        "n_symbols_active": 20,
+        "v_clusters": 20,
+        "ns_k_actual": {
+          "0": 3,
+          "1": 8,
+          "2": 9
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 28,
+        "pt_swaps_accepted_s2": 181,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 2.5253781304426086,
+        "train_ns_sym_kl": 1.9352225565663312,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 108,
+        "n_test_tokens": 999,
+        "n_test_nonempty_tokens": 154,
+        "n_test_chars": 294,
+        "n_distinct_letters_used": 4,
+        "output_unigram_sym_kl": 3.5843828147012906,
+        "heldout_4g_bpc": 3.7409851737573843,
+        "null_key_bpc_mean": 7.570079266879054,
+        "delta_bpc_vs_perm_key": 3.8290940931216695,
+        "delta_bpc_perm_z": 2.4783965416496474,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.131855599614172,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.06478583229202073,
+        "delta_bpc_shuffle_z": -0.8927591639699548,
+        "delta_bpc_shuffle_p": 0.8109452736318408,
+        "char_cov_ge4": 0.0,
+        "content_word_hit_rate_ge4": 0.0,
+        "tok_hit_rate_ge4": 0.0,
+        "null_key_hit_rate_mean": 0.006003401360544218,
+        "hit_rate_z_vs_perm_key": -0.13670953520585294,
+        "hit_rate_p_vs_perm_key": 1.0,
+        "n_decoded_tokens_ge4": 0,
+        "uniq_valid_ge4_types": 0,
+        "mean_decoded_len": 1.4202898550724639,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.2585535536274856,
+        "all_lex_hit_rate": 0.9965986394557823,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 20,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "vorts vmrod val manqh noh sam naga vrbrast lurvandax",
+            "decoded_raw": "     di   ",
+            "decoded_segmented": "d i"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "vpplod dam zurtax loa an avarn nar gemplicabnadah oxa",
+            "decoded_raw": " i       ",
+            "decoded_segmented": "i"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "nooa babna ampha dum nonsap vrs daluah marsaqual orma",
+            "decoded_raw": "        ",
+            "decoded_segmented": ""
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "nabath sabaothal netma vol sempra isch laue ondeh noh",
+            "decoded_raw": "        ",
+            "decoded_segmented": ""
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "semblax or mansa macapal vngenel vorsepax vrsabada noxanquah",
+            "decoded_raw": " i      ",
+            "decoded_segmented": "i"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 4079,
+      "scheme": "Sloane_MS3188",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 8.488,
+      "n_symbols_active": 273,
+      "n_symbols_total": 467,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9975,
+      "parse_coverage_test": 0.9882,
+      "blind_factorization": {
+        "pi_u": 0.3434,
+        "n_u_types": 97,
+        "n_p_types": 228,
+        "n_s_types": 159,
+        "eval_vs_naibbe_u_prec": 0.9618,
+        "eval_vs_naibbe_u_rec": 0.8819,
+        "eval_vs_naibbe_ps_exact_acc": 0.8877
+      },
+      "opt_info": {
+        "n_symbols_total": 467,
+        "n_symbols_active": 273,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 175,
+        "pt_swaps_accepted_s2": 125,
+        "best_init": "fresh_pt",
+        "train_4g_bpc": 4.31216384249087,
+        "train_ns_sym_kl": 0.1565558622033149,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 26,
+            "n_matched_syms": 70,
+            "weighted_purity": 0.6417,
+            "nmi": 0.6494
+          },
+          "P": {
+            "n_clusters": 26,
+            "n_matched_syms": 90,
+            "weighted_purity": 0.6926,
+            "nmi": 0.6325
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 93,
+            "weighted_purity": 0.5847,
+            "nmi": 0.6541
+          },
+          "overall_weighted_purity": 0.6382
+        }
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1172,
+        "n_test_chars": 1987,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.19916869035243184,
+        "heldout_4g_bpc": 4.309697032167743,
+        "null_key_bpc_mean": 8.579202447442718,
+        "delta_bpc_vs_perm_key": 4.269505415274975,
+        "delta_bpc_perm_z": 6.96479272812138,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.742230739828325,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.692267542731118,
+        "delta_bpc_shuffle_z": 12.578568828330187,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.08605938600905888,
+        "content_word_hit_rate_ge4": 0.08605938600905888,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.004212380473074987,
+        "hit_rate_z_vs_perm_key": 15.186702329456134,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 40,
+        "uniq_valid_ge4_types": 30,
+        "mean_decoded_len": 1.4610294117647058,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.26596989693119116,
+        "all_lex_hit_rate": 0.7996980372420734,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 13,
+        "gt_char_acc": 0.4756037456875308,
+        "gt_norm_edit_sim": 0.490818858560794,
+        "gt_bigram_f1": 0.315148158404874,
+        "gt_exact_tok_acc": 0.3988195615514334,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "shey rs qokain shcthar kr otedain qain otal ykchain lsheeody",
+            "decoded_raw": "a er u rs ir er me en le ed",
+            "decoded_segmented": "a e r u r si r e r me e n l e e d",
+            "gt_plaintext": "i or u ms ic um me l le ed"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "sheain areeol tchols peody oaiinsain sheeeody qokchedy ytain tshesy",
+            "decoded_raw": "ee tu mt ui dam ed ii ae nd",
+            "decoded_segmented": "e e tum t u id a me d ii a e n d",
+            "gt_plaintext": "an tu rq ui dam ad h ae cc"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "am otol pey qopear qoeeedy lkes qokain odor",
+            "decoded_raw": "a ea ui ra ii ir u te",
+            "decoded_segmented": "a ea u i r a iii r ut e",
+            "gt_plaintext": "o q ue re eo sl u to"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qoteain ockhdy qokaiin air orodychol ypcheey olyam lkeody chey",
+            "decoded_raw": "te ae t a siia ri nt si c",
+            "decoded_segmented": "t e aetas ii a r in t sic",
+            "gt_plaintext": "in li t o sma lu nt si c"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "chckhyqokeam oledain otedy dain or sole qokain tg",
+            "decoded_raw": "oit er i n a so u tg",
+            "decoded_segmented": "o i ter in a s o ut g",
+            "gt_plaintext": "etf em i n a sp u rg"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S3_naibbe_2025_official",
+      "max_token_index_consumed": 1769
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official_it14",
+      "lm_name": "it14_tail",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 8.21,
+      "n_symbols_active": 286,
+      "n_symbols_total": 440,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9981,
+      "parse_coverage_test": 0.9916,
+      "blind_factorization": {
+        "pi_u": 0.3734,
+        "n_u_types": 118,
+        "n_p_types": 204,
+        "n_s_types": 139,
+        "eval_vs_naibbe_u_prec": 0.9401,
+        "eval_vs_naibbe_u_rec": 0.8971,
+        "eval_vs_naibbe_ps_exact_acc": 0.9137
+      },
+      "opt_info": {
+        "n_symbols_total": 440,
+        "n_symbols_active": 286,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 210,
+        "pt_swaps_accepted_s2": 105,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.550179119254896,
+        "train_ns_sym_kl": 0.068523795631908,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 26,
+            "n_matched_syms": 74,
+            "weighted_purity": 0.7333,
+            "nmi": 0.6765
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 101,
+            "weighted_purity": 0.7816,
+            "nmi": 0.6871
+          },
+          "S": {
+            "n_clusters": 27,
+            "n_matched_syms": 93,
+            "weighted_purity": 0.6995,
+            "nmi": 0.6871
+          },
+          "overall_weighted_purity": 0.7382
+        }
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1176,
+        "n_test_chars": 1947,
+        "n_distinct_letters_used": 20,
+        "output_unigram_sym_kl": 0.07745835558860135,
+        "heldout_4g_bpc": 3.396824974682945,
+        "null_key_bpc_mean": 8.768860689182587,
+        "delta_bpc_vs_perm_key": 5.372035714499642,
+        "delta_bpc_perm_z": 8.76053637752259,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.607895775478835,
+        "delta_bpc_cross_boundary_vs_shuffle": 1.843848154048878,
+        "delta_bpc_shuffle_z": 34.281861173236926,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.2465331278890601,
+        "content_word_hit_rate_ge4": 0.2465331278890601,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.001440677966101695,
+        "hit_rate_z_vs_perm_key": 99.89132733911937,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 95,
+        "uniq_valid_ge4_types": 54,
+        "mean_decoded_len": 1.5739692805173808,
+        "lm_mean_len": 4.379616643291258,
+        "len_ratio": 0.3593851719712508,
+        "all_lex_hit_rate": 0.8058551617873652,
+        "longest_valid_phrase_words": 8,
+        "longest_valid_phrase_chars": 17,
+        "gt_char_acc": 0.8125944584382871,
+        "gt_norm_edit_sim": 0.8217721518987342,
+        "gt_bigram_f1": 0.7616914029683562,
+        "gt_exact_tok_acc": 0.8229342327150084,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "oteey dshal okeeedy ytedal chcphedy olsdy lshr ain opchsaiin kol",
+            "decoded_raw": "s en eo as pe zi es o ng ie",
+            "decoded_segmented": "se ne o a spezie s o n g i e",
+            "gt_plaintext": "s en z as pe zi ec o ng ie"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "opchg ykor dalydair qoedal ycheeorcheol opchal am ychaiiin okaiir",
+            "decoded_raw": "ng io vo es iuga nn o ic ec",
+            "decoded_segmented": "n g i ovo e si u g a n n o i c e c",
+            "gt_plaintext": "ng io vo es ira nn o ic ec"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "shedy qokchdy ykaiin okchr qochdy rchor okchy ykcheody",
+            "decoded_raw": "i b ia ns mia to g li",
+            "decoded_segmented": "i b i a n s m i a togli",
+            "gt_plaintext": "i b ia nc hi to g li"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "oltdar yeody shedy daiin pchearqoteedy ychol dchor opcheor ol",
+            "decoded_raw": "ce ci i n ter ie po ni a",
+            "decoded_segmented": "ceci interi e poni a",
+            "gt_plaintext": "ce ci i n ter ie po ni a"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "lkaiinfchaim qofchey qokeedy chckhy okedy reod al cphd",
+            "decoded_raw": "cuo ce r e c on o gn",
+            "decoded_segmented": "cuocere con o g n",
+            "gt_plaintext": "cuo ce r e c on o gn"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S3_naibbe_2025_official_it14",
+      "max_token_index_consumed": 2386
+    },
+    {
+      "corpus_id": "S3_latin_abbrev_cons",
+      "lm_name": "latin_abbrev_cons",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 8.673,
+      "n_symbols_active": 289,
+      "n_symbols_total": 451,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9975,
+      "parse_coverage_test": 0.989,
+      "blind_factorization": {
+        "pi_u": 0.4113,
+        "n_u_types": 109,
+        "n_p_types": 197,
+        "n_s_types": 152,
+        "eval_vs_naibbe_u_prec": 0.9629,
+        "eval_vs_naibbe_u_rec": 0.92,
+        "eval_vs_naibbe_ps_exact_acc": 0.9311
+      },
+      "opt_info": {
+        "n_symbols_total": 451,
+        "n_symbols_active": 289,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 198,
+        "pt_swaps_accepted_s2": 95,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 4.106483233139137,
+        "train_ns_sym_kl": 0.16556621238968658,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 28,
+            "n_matched_syms": 81,
+            "weighted_purity": 0.6319,
+            "nmi": 0.6202
+          },
+          "P": {
+            "n_clusters": 28,
+            "n_matched_syms": 104,
+            "weighted_purity": 0.6856,
+            "nmi": 0.6352
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 95,
+            "weighted_purity": 0.6576,
+            "nmi": 0.6235
+          },
+          "overall_weighted_purity": 0.6603
+        }
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1173,
+        "n_test_chars": 1943,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.21443078108069966,
+        "heldout_4g_bpc": 4.189000451040986,
+        "null_key_bpc_mean": 7.242221346383942,
+        "delta_bpc_vs_perm_key": 3.053220895342956,
+        "delta_bpc_perm_z": 4.963485127732872,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.511876116881425,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.08865884974127347,
+        "delta_bpc_shuffle_z": 2.5552934582366107,
+        "delta_bpc_shuffle_p": 0.009950248756218905,
+        "char_cov_ge4": 0.15182707153885744,
+        "content_word_hit_rate_ge4": 0.15182707153885744,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.008239835306227484,
+        "hit_rate_z_vs_perm_key": 16.801795298468292,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 69,
+        "uniq_valid_ge4_types": 61,
+        "mean_decoded_len": 2.190529875986471,
+        "lm_mean_len": 3.1256079629001245,
+        "len_ratio": 0.7008332145257166,
+        "all_lex_hit_rate": 0.9763252702007206,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 19,
+        "gt_char_acc": 0.3504531722054381,
+        "gt_norm_edit_sim": 0.3683409436834094,
+        "gt_bigram_f1": 0.19090398652442447,
+        "gt_exact_tok_acc": 0.23946037099494097,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qokeedy olchdam qokey teeeo qokeeey aiiineam qokcheesy chey ofchdaiin okchsdy",
+            "decoded_raw": "l hm n rd sn mp ls p mm nt",
+            "decoded_segmented": "l hm nrd snm pl spm mnt",
+            "gt_plaintext": "r ar v rv tc mf ll c pr nv"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ockhe yshody aiirar tdainctheeo shol pchdaiin cheedy teeo lchdain",
+            "decoded_raw": "tr rp ns rmrd s tm t rd tm",
+            "decoded_segmented": "trr pn sr mr ds tm trd tm",
+            "gt_plaintext": "lp rm ns rmls s tr d rs cm"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "otal lchey qokedain ctheeor ochais pcholy qokal teed",
+            "decoded_raw": "l t sc rr rl tt r rt",
+            "decoded_segmented": "lt s crrr lt tr rt",
+            "gt_plaintext": "l c tm lr cp td l rs"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "lkod aiiroiin qoteedy olkeey lyd olkedy qokdol yshedain odeeor",
+            "decoded_raw": " nr tn s mr in sd rm tr",
+            "decoded_segmented": "n rtns mr in s drmtr",
+            "gt_plaintext": "si nn r s fn d td rm tr"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "qotey otal kal olchdaiinokeey cheey qokchdy chcthr shckhy",
+            "decoded_raw": "la l q hmt s d se c",
+            "decoded_segmented": "l alq h mt sds e c",
+            "gt_plaintext": "v l in ars d b sc c"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S3_latin_abbrev_cons",
+      "max_token_index_consumed": 3101
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 531,
+      "n_test_lines": 133,
+      "n_train_tokens": 4814,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 5.633,
+      "n_symbols_active": 86,
+      "n_symbols_total": 101,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": {
+        "pi_u": 0.1,
+        "n_u_types": 41,
+        "n_p_types": 51,
+        "n_s_types": 76
+      },
+      "opt_info": {
+        "n_symbols_total": 101,
+        "n_symbols_active": 86,
+        "v_clusters": 64,
+        "ns_k_actual": {
+          "0": 12,
+          "1": 28,
+          "2": 24
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 163,
+        "pt_swaps_accepted_s2": 124,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 5.523055044014317,
+        "train_ns_sym_kl": 0.30563816413790507,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 133,
+        "n_test_tokens": 1186,
+        "n_test_nonempty_tokens": 1186,
+        "n_test_chars": 2168,
+        "n_distinct_letters_used": 18,
+        "output_unigram_sym_kl": 0.4610955477717938,
+        "heldout_4g_bpc": 5.025747599485726,
+        "null_key_bpc_mean": 8.56189816742025,
+        "delta_bpc_vs_perm_key": 3.5361505679345235,
+        "delta_bpc_perm_z": 5.212310302310208,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.654651426014181,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.0869550294460204,
+        "delta_bpc_shuffle_z": 2.116033603567405,
+        "delta_bpc_shuffle_p": 0.03482587064676617,
+        "char_cov_ge4": 0.0853321033210332,
+        "content_word_hit_rate_ge4": 0.0853321033210332,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.005244464944649446,
+        "hit_rate_z_vs_perm_key": 7.371797808743017,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 45,
+        "uniq_valid_ge4_types": 24,
+        "mean_decoded_len": 1.4628879892037787,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.26630823758739447,
+        "all_lex_hit_rate": 0.8039667896678967,
+        "longest_valid_phrase_words": 12,
+        "longest_valid_phrase_chars": 18,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "qoedy dchey chtor qoaiin oan sheo dol ytal qoal qoshety",
+            "decoded_raw": "i iu si i uo ia ai de i ts",
+            "decoded_segmented": "i ius ii u o i a a id ei t s"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "qoteey deey sheky tkal cheedy sheey oshol qool shed",
+            "decoded_raw": "nn an ip se i in ci i im",
+            "decoded_segmented": "n n an ipse i in c iii m"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "okchety qoedy qoal shol qoor chedy qoeey yan",
+            "decoded_raw": "ti i i ii er i i mo",
+            "decoded_segmented": "ti iiii e r ii m o"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qoaiin qoain daiin qoed am qoshor dkol shchey shted",
+            "decoded_raw": "et i at em ha ei ri ii ii",
+            "decoded_segmented": "et i at e m hae i r i iiii"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "oed chshoy oteedy choty teedy qooy qoor deedy",
+            "decoded_raw": "um si ii sl di ed er ai",
+            "decoded_segmented": "u m si iis l die de r a i"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 6000,
+      "n_train_lines": 508,
+      "n_test_lines": 127,
+      "n_train_tokens": 4781,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 7.044,
+      "n_symbols_active": 151,
+      "n_symbols_total": 320,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9981,
+      "parse_coverage_test": 0.9934,
+      "blind_factorization": {
+        "pi_u": 0.3045,
+        "n_u_types": 77,
+        "n_p_types": 136,
+        "n_s_types": 125
+      },
+      "opt_info": {
+        "n_symbols_total": 320,
+        "n_symbols_active": 151,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 132,
+        "pt_swaps_accepted_s2": 112,
+        "best_init": "fresh_pt",
+        "train_4g_bpc": 5.213532346182148,
+        "train_ns_sym_kl": 0.20759643995470012,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 127,
+        "n_test_tokens": 1219,
+        "n_test_nonempty_tokens": 1211,
+        "n_test_chars": 2058,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.24612566352774554,
+        "heldout_4g_bpc": 4.820003174820555,
+        "null_key_bpc_mean": 8.591449963694048,
+        "delta_bpc_vs_perm_key": 3.771446788873493,
+        "delta_bpc_perm_z": 6.162774732759528,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.748765522534464,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.005831549860346286,
+        "delta_bpc_shuffle_z": 0.11540011215778484,
+        "delta_bpc_shuffle_p": 0.4228855721393035,
+        "char_cov_ge4": 0.07677356656948493,
+        "content_word_hit_rate_ge4": 0.07677356656948493,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.004081632653061225,
+        "hit_rate_z_vs_perm_key": 14.65462456101168,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 38,
+        "uniq_valid_ge4_types": 34,
+        "mean_decoded_len": 1.4503171247357294,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.26401980211855297,
+        "all_lex_hit_rate": 0.7789115646258503,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 17,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "alal chaiiin chol qokaiin aiinr aii char chal",
+            "decoded_raw": "nc in io sa s to in ic",
+            "decoded_segmented": "n c in i os a s t o in i c"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "dar or lty al dey okdy chal ar eol",
+            "decoded_raw": "ie e xe tn ua tu ic a s",
+            "decoded_segmented": "i e ex et n u at u i c a s"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "ol chay shedy chedy oiin or ol pol soin ol",
+            "decoded_raw": "i qe ei i s e i to ms i",
+            "decoded_segmented": "i q e ei is ei t o m si"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "dain cheedy qoshedy oiiin chal key qoddy ol sar ar qoedy",
+            "decoded_raw": "ul is ei e ic te ou i mn a si",
+            "decoded_segmented": "u li se i ei c t eo u i m n a si"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "eor ol shkdy qocheey chal chkeedy qochaiin olachetey oiin",
+            "decoded_raw": "d i er si ic os sr ppnn s",
+            "decoded_segmented": "die r si i c os s r p p n n s"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 6000,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 10.945,
+      "n_symbols_active": 349,
+      "n_symbols_total": 676,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9989,
+      "parse_coverage_test": 0.9973,
+      "blind_factorization": {
+        "pi_u": 0.409,
+        "n_u_types": 160,
+        "n_p_types": 308,
+        "n_s_types": 246,
+        "eval_vs_naibbe_u_prec": 0.9248,
+        "eval_vs_naibbe_u_rec": 0.9466,
+        "eval_vs_naibbe_ps_exact_acc": 0.9052
+      },
+      "opt_info": {
+        "n_symbols_total": 676,
+        "n_symbols_active": 349,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 169,
+        "pt_swaps_accepted_s2": 155,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.8244579225691555,
+        "train_ns_sym_kl": 0.06721844346360606,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 24,
+            "n_matched_syms": 88,
+            "weighted_purity": 0.753,
+            "nmi": 0.7677
+          },
+          "P": {
+            "n_clusters": 24,
+            "n_matched_syms": 106,
+            "weighted_purity": 0.6563,
+            "nmi": 0.6843
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 108,
+            "weighted_purity": 0.5216,
+            "nmi": 0.6831
+          },
+          "overall_weighted_purity": 0.6372
+        }
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2975,
+        "n_test_chars": 4779,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.06721495188191644,
+        "heldout_4g_bpc": 3.601738212859184,
+        "null_key_bpc_mean": 8.572715835556192,
+        "delta_bpc_vs_perm_key": 4.970977622697008,
+        "delta_bpc_perm_z": 9.695758139319622,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.8621766138436424,
+        "delta_bpc_cross_boundary_vs_shuffle": 1.7668522436260714,
+        "delta_bpc_shuffle_z": 45.29008207107867,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.25109855618330196,
+        "content_word_hit_rate_ge4": 0.25109855618330196,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.004008160703075957,
+        "hit_rate_z_vs_perm_key": 62.553677191298405,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 233,
+        "uniq_valid_ge4_types": 160,
+        "mean_decoded_len": 1.6299454297407914,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.29671984318782546,
+        "all_lex_hit_rate": 0.7827997489014438,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 15,
+        "gt_char_acc": 0.8618978705809386,
+        "gt_norm_edit_sim": 0.8677720207253886,
+        "gt_bigram_f1": 0.8213272830402722,
+        "gt_exact_tok_acc": 0.8806570566543748,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "ykeom chedy qokiin sheedy dar chedyaloly chedy sdy olyaiiin qol",
+            "decoded_raw": "it e tq u e ead e mi nc a",
+            "decoded_segmented": "i t et q u e eadem in c a",
+            "gt_plaintext": "ib e tq u e ead e mi nc a"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ckheeo qol or cthom chedy teeol sordaiin or qokol otain",
+            "decoded_raw": "us a a lt e ru tr a q u",
+            "decoded_segmented": "u s a alte r ut r a q u",
+            "gt_plaintext": "us a a lt e ru tr a q u"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "chdor lkcheeody sheedy lkedy ory okeey shedy yedy",
+            "decoded_raw": "em od u se st s i ce",
+            "decoded_segmented": "e modus est sic e",
+            "gt_plaintext": "em od u se st s i ce"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qotaiin cheol qokal otey sheedy otar ochedam qoky ychor",
+            "decoded_raw": "t a l i u m co p io",
+            "decoded_segmented": "t alium c o p i o",
+            "gt_plaintext": "t a l v u m co p io"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "shol otedy rdaiin cheed olkeey rdaly qokey pal qotaiin",
+            "decoded_raw": "s i or es s ol v un t",
+            "decoded_segmented": "si ore s s o l v u n t",
+            "gt_plaintext": "s i or es s ol v un t"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 15000,
+      "scheme": "S3_naibbe_2025_official",
+      "max_token_index_consumed": 4378
+    },
+    {
+      "corpus_id": "S3_naibbe_2025_official_it14",
+      "lm_name": "it14_tail",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 9.289,
+      "n_symbols_active": 373,
+      "n_symbols_total": 683,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9989,
+      "parse_coverage_test": 0.997,
+      "blind_factorization": {
+        "pi_u": 0.4241,
+        "n_u_types": 192,
+        "n_p_types": 290,
+        "n_s_types": 231,
+        "eval_vs_naibbe_u_prec": 0.9091,
+        "eval_vs_naibbe_u_rec": 0.9541,
+        "eval_vs_naibbe_ps_exact_acc": 0.8924
+      },
+      "opt_info": {
+        "n_symbols_total": 683,
+        "n_symbols_active": 373,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 208,
+        "pt_swaps_accepted_s2": 159,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 3.4089711420475197,
+        "train_ns_sym_kl": 0.032641431618448374,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 22,
+            "n_matched_syms": 94,
+            "weighted_purity": 0.8535,
+            "nmi": 0.8073
+          },
+          "P": {
+            "n_clusters": 26,
+            "n_matched_syms": 112,
+            "weighted_purity": 0.8251,
+            "nmi": 0.7957
+          },
+          "S": {
+            "n_clusters": 27,
+            "n_matched_syms": 110,
+            "weighted_purity": 0.69,
+            "nmi": 0.7475
+          },
+          "overall_weighted_purity": 0.7861
+        }
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2974,
+        "n_test_chars": 4759,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.024078834198479362,
+        "heldout_4g_bpc": 3.2162454674870435,
+        "null_key_bpc_mean": 8.771240470085033,
+        "delta_bpc_vs_perm_key": 5.554995002597989,
+        "delta_bpc_perm_z": 9.93130459181132,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 3.5237515588367896,
+        "delta_bpc_cross_boundary_vs_shuffle": 2.1535919925023115,
+        "delta_bpc_shuffle_z": 57.26016943474981,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.33683546963647826,
+        "content_word_hit_rate_ge4": 0.33683546963647826,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.0014404286614835048,
+        "hit_rate_z_vs_perm_key": 167.0550936799797,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 305,
+        "uniq_valid_ge4_types": 157,
+        "mean_decoded_len": 1.7381300219138056,
+        "lm_mean_len": 4.379616643291258,
+        "len_ratio": 0.3968680739617453,
+        "all_lex_hit_rate": 0.8144568186593822,
+        "longest_valid_phrase_words": 10,
+        "longest_valid_phrase_chars": 17,
+        "gt_char_acc": 0.8919368246051538,
+        "gt_norm_edit_sim": 0.8942327711846763,
+        "gt_bigram_f1": 0.8619161268325947,
+        "gt_exact_tok_acc": 0.9037881327522628,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "chedol qokchy ted shol qokeey ain daledy qotal dcheeedy ysheeey",
+            "decoded_raw": "ee g ra s s o de l po rc",
+            "decoded_segmented": "e e grasso del po r c",
+            "gt_plaintext": "el g ra s s o de l po rc"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ainqotsheedy dar okeey qofchedam qotedy opchl lkcheod ol okol qokain",
+            "decoded_raw": "oer e s co ei nb on a ee u",
+            "decoded_segmented": "o e r e s co e in bona e e u",
+            "gt_plaintext": "ofr e s co i nb on a q u"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "lsoiin qokeor qokaiin lsody cham qokaiin qokedy keainqotal",
+            "decoded_raw": "an ti t am et t i inl",
+            "decoded_segmented": "a n ti t a metti in l",
+            "gt_plaintext": "an ti t am et t i inl"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "or olky ol cheey chedy ykchedol ol ksho chey",
+            "decoded_raw": "a p a d e ll a si c",
+            "decoded_segmented": "a padella si c",
+            "gt_plaintext": "a p a d e ll a si c"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "okchedy cheoy ltedol qokal shear okchey olchdchedy olteedy kedal",
+            "decoded_raw": "ne eb ol l ae f ane cr is",
+            "decoded_segmented": "ne e bolla e fa ne c r i s",
+            "gt_plaintext": "h eb ol l ae f ane cr is"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 15000,
+      "scheme": "S3_naibbe_2025_official_it14",
+      "max_token_index_consumed": 5885
+    },
+    {
+      "corpus_id": "S3_latin_abbrev_cons",
+      "lm_name": "latin_abbrev_cons",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 9.344,
+      "n_symbols_active": 360,
+      "n_symbols_total": 661,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9987,
+      "parse_coverage_test": 0.9973,
+      "blind_factorization": {
+        "pi_u": 0.4378,
+        "n_u_types": 148,
+        "n_p_types": 286,
+        "n_s_types": 246,
+        "eval_vs_naibbe_u_prec": 0.9664,
+        "eval_vs_naibbe_u_rec": 0.9761,
+        "eval_vs_naibbe_ps_exact_acc": 0.9555
+      },
+      "opt_info": {
+        "n_symbols_total": 661,
+        "n_symbols_active": 360,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 168,
+        "pt_swaps_accepted_s2": 108,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 4.014786986696118,
+        "train_ns_sym_kl": 0.06956940317064335,
+        "spectral_cluster_purity": {
+          "U": {
+            "n_clusters": 26,
+            "n_matched_syms": 107,
+            "weighted_purity": 0.7363,
+            "nmi": 0.6855
+          },
+          "P": {
+            "n_clusters": 27,
+            "n_matched_syms": 122,
+            "weighted_purity": 0.7394,
+            "nmi": 0.6835
+          },
+          "S": {
+            "n_clusters": 28,
+            "n_matched_syms": 113,
+            "weighted_purity": 0.696,
+            "nmi": 0.7187
+          },
+          "overall_weighted_purity": 0.7232
+        }
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2975,
+        "n_test_chars": 4763,
+        "n_distinct_letters_used": 22,
+        "output_unigram_sym_kl": 0.09650421775624904,
+        "heldout_4g_bpc": 3.8472400324435956,
+        "null_key_bpc_mean": 7.266270851043737,
+        "delta_bpc_vs_perm_key": 3.4190308186001417,
+        "delta_bpc_perm_z": 6.521191899176457,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 4.1388254600228285,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.6479006499244315,
+        "delta_bpc_shuffle_z": 25.780535303153997,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.21750997270627756,
+        "content_word_hit_rate_ge4": 0.21750997270627756,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.007998110434600043,
+        "hit_rate_z_vs_perm_key": 29.684616455364498,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 241,
+        "uniq_valid_ge4_types": 169,
+        "mean_decoded_len": 2.2778574844571975,
+        "lm_mean_len": 3.1256079629001245,
+        "len_ratio": 0.7287726136785453,
+        "all_lex_hit_rate": 0.982993911400378,
+        "longest_valid_phrase_words": 11,
+        "longest_valid_phrase_chars": 19,
+        "gt_char_acc": 0.800663762704833,
+        "gt_norm_edit_sim": 0.8072289156626506,
+        "gt_bigram_f1": 0.706122912643417,
+        "gt_exact_tok_acc": 0.7881327522628226,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "tshedol oteedy pchees qokedy daiin qokar lchod olkedy ofol lkedaiiin",
+            "decoded_raw": "cl r sl te n m ci d qe tc",
+            "decoded_segmented": "clr slt enm c idq et c",
+            "gt_plaintext": "cl r tt i n m ci d qe sq"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ar otsheedy daiin qotaiin chcthees olkeedy cthar ydaiin qokar qokeedy",
+            "decoded_raw": "e dr n t st r ls cr m r",
+            "decoded_segmented": "e dr nt str ls crmr",
+            "gt_plaintext": "e dr n t st r ls cr m r"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "oteey rsheeal opchan otey ychal chcphsoky sheol dalyeeor",
+            "decoded_raw": "s cm ns m in prp r sr",
+            "decoded_segmented": "scmn sm in prpr sr",
+            "gt_plaintext": "s fm ns v in prp r vr"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "ol qokchdychedy chey sheckhy lkaiin aiiinary qokal chcthdaiiin qoteedy",
+            "decoded_raw": "a txnr c n c mt tn ss r",
+            "decoded_segmented": "at x n r cn cm tt ns sr",
+            "gt_plaintext": "a be c b c mt l sf r"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "otol otl teedal olkeedy opchees raiin opchd okedy opchy",
+            "decoded_raw": "q mb rr r t i nn c nt",
+            "decoded_segmented": "qm b rr rt in ncnt",
+            "gt_plaintext": "q ub rh r nt i nn c nt"
+          }
+        ],
+        "passes_word_mode_hardened": true,
+        "passes_guard_c_3metric": true,
+        "passes_primary_detection_gate": true
+      },
+      "scale": 15000,
+      "scheme": "S3_latin_abbrev_cons",
+      "max_token_index_consumed": 7685
+    },
+    {
+      "corpus_id": "S4_cardan_slot_table",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1330,
+      "n_test_lines": 332,
+      "n_train_tokens": 12017,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 6.794,
+      "n_symbols_active": 83,
+      "n_symbols_total": 103,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 1.0,
+      "parse_coverage_test": 1.0,
+      "blind_factorization": {
+        "pi_u": 0.1,
+        "n_u_types": 72,
+        "n_p_types": 50,
+        "n_s_types": 92
+      },
+      "opt_info": {
+        "n_symbols_total": 103,
+        "n_symbols_active": 83,
+        "v_clusters": 61,
+        "ns_k_actual": {
+          "0": 7,
+          "1": 28,
+          "2": 26
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 254,
+        "pt_swaps_accepted_s2": 127,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 5.758760620837185,
+        "train_ns_sym_kl": 0.25066872760839143,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 332,
+        "n_test_tokens": 2983,
+        "n_test_nonempty_tokens": 2983,
+        "n_test_chars": 5037,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.6190678704977723,
+        "heldout_4g_bpc": 4.889650511156275,
+        "null_key_bpc_mean": 8.501964440954655,
+        "delta_bpc_vs_perm_key": 3.61231392979838,
+        "delta_bpc_perm_z": 4.874170290537085,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.945917177889852,
+        "delta_bpc_cross_boundary_vs_shuffle": -0.03675916939134627,
+        "delta_bpc_shuffle_z": -1.306736561755067,
+        "delta_bpc_shuffle_p": 0.9203980099502488,
+        "char_cov_ge4": 0.08874329958308518,
+        "content_word_hit_rate_ge4": 0.08874329958308518,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.00689398451459202,
+        "hit_rate_z_vs_perm_key": 4.674043298913195,
+        "hit_rate_p_vs_perm_key": 0.009950248756218905,
+        "n_decoded_tokens_ge4": 110,
+        "uniq_valid_ge4_types": 28,
+        "mean_decoded_len": 1.5153429602888087,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.27585728782599495,
+        "all_lex_hit_rate": 0.8435576732181854,
+        "longest_valid_phrase_words": 12,
+        "longest_valid_phrase_chars": 19,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "chkain chaiin tkeedy qoedy shedy oain shedy oain daiin ykor",
+            "decoded_raw": "ls i ci et i as i as i mi",
+            "decoded_segmented": "l sic i et i a si a si m i"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "ded qokeey shkedy doy dchain qoedy dam poty oeey deey",
+            "decoded_raw": "ic or tt id ii i ip sl ar i",
+            "decoded_segmented": "i cor t ti d iiii p s l a r i"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "qoeky chkeedy chchal qoteo shoy shchey otkol chtey",
+            "decoded_raw": "em ii ia ei ud re ti ae",
+            "decoded_segmented": "e m iii a ei u d r et i a e"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "qocheky qoshain qoed oal ychal dtol chaiin qokey ched",
+            "decoded_raw": "nm es i aa ha ii i oe ic",
+            "decoded_segmented": "n me si a a h a iii o ei c"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "okor oal chedy qokeey choty qochedy qotar shedy qool",
+            "decoded_raw": "se aa i or il ei i i i",
+            "decoded_segmented": "se a a i ori l ei iii"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 15000,
+      "scheme": "S4_cardan_slot_table",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "S6_markov_affix_drift",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 15000,
+      "n_train_lines": 1272,
+      "n_test_lines": 318,
+      "n_train_tokens": 11986,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 7.41,
+      "n_symbols_active": 245,
+      "n_symbols_total": 435,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9982,
+      "parse_coverage_test": 0.997,
+      "blind_factorization": {
+        "pi_u": 0.3386,
+        "n_u_types": 154,
+        "n_p_types": 181,
+        "n_s_types": 155
+      },
+      "opt_info": {
+        "n_symbols_total": 435,
+        "n_symbols_active": 245,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 160,
+        "pt_swaps_accepted_s2": 138,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 5.251165429119678,
+        "train_ns_sym_kl": 0.2538640502419719,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 318,
+        "n_test_tokens": 3014,
+        "n_test_nonempty_tokens": 3005,
+        "n_test_chars": 4770,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.26453860529816453,
+        "heldout_4g_bpc": 4.665160556979671,
+        "null_key_bpc_mean": 8.558090724399092,
+        "delta_bpc_vs_perm_key": 3.892930167419421,
+        "delta_bpc_perm_z": 6.3239589585853135,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.45525864410355,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.17306398924110322,
+        "delta_bpc_shuffle_z": 5.495669386927789,
+        "delta_bpc_shuffle_p": 0.004975124378109453,
+        "char_cov_ge4": 0.06540880503144654,
+        "content_word_hit_rate_ge4": 0.06540880503144654,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.00451153039832285,
+        "hit_rate_z_vs_perm_key": 9.793926803063824,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 74,
+        "uniq_valid_ge4_types": 51,
+        "mean_decoded_len": 1.4371798734558603,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.2616282600039794,
+        "all_lex_hit_rate": 0.7953878406708595,
+        "longest_valid_phrase_words": 13,
+        "longest_valid_phrase_chars": 21,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "ar key deor shkey rar chkedy qolor shaky qoshedy qoly",
+            "decoded_raw": "s i r es ar io st pp un es",
+            "decoded_segmented": "si res a r i os t p p u ne s"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "or oin shey ol cheey shol aiin ol toin",
+            "decoded_raw": "i n ea e i em u e os",
+            "decoded_segmented": "in ea ei e m u eos"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "qoshey lr qoshey qotam tor chey shoin",
+            "decoded_raw": "da a da ln ot i es",
+            "decoded_segmented": "d a ad a l n o ti e s"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "or aktedy dal qopdy om kar y qooiinr",
+            "decoded_raw": "i ao st us s ar a ul",
+            "decoded_segmented": "i a os tus s a r a u l"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "otedy qodar oly lr oiin chedy qotedy sey ser eor ar",
+            "decoded_raw": "ao rr tu a t i li i iv it s",
+            "decoded_segmented": "a o r r t u at i li ii vi t s"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 15000,
+      "scheme": "S6_markov_affix_drift",
+      "max_token_index_consumed": null
+    },
+    {
+      "corpus_id": "Sloane_MS3188",
+      "lm_name": "latin_celsus_v",
+      "mode": "B3_v4",
+      "seed": 42,
+      "n_tokens_total": 4079,
+      "n_train_lines": 433,
+      "n_test_lines": 108,
+      "n_train_tokens": 3080,
+      "train_test_disjoint_verified": true,
+      "runtime_sec": 12.349,
+      "n_symbols_active": 201,
+      "n_symbols_total": 1358,
+      "selected_inventory": null,
+      "inventory_candidates": null,
+      "parse_coverage_train": 0.9656,
+      "parse_coverage_test": 0.954,
+      "blind_factorization": {
+        "pi_u": 0.282,
+        "n_u_types": 391,
+        "n_p_types": 520,
+        "n_s_types": 454
+      },
+      "opt_info": {
+        "n_symbols_total": 1358,
+        "n_symbols_active": 201,
+        "v_clusters": 84,
+        "ns_k_actual": {
+          "0": 28,
+          "1": 28,
+          "2": 28
+        },
+        "n_pt_groups": 16,
+        "total_sa_steps": 5120000,
+        "pt_swaps_accepted_s1": 113,
+        "pt_swaps_accepted_s2": 85,
+        "best_init": "spectral_cl_pt",
+        "train_4g_bpc": 4.443361389920981,
+        "train_ns_sym_kl": 0.23642702478347,
+        "spectral_cluster_purity": null
+      },
+      "eval": {
+        "n_test_lines": 108,
+        "n_test_tokens": 999,
+        "n_test_nonempty_tokens": 953,
+        "n_test_chars": 2096,
+        "n_distinct_letters_used": 21,
+        "output_unigram_sym_kl": 0.21975416642975643,
+        "heldout_4g_bpc": 5.075215497089262,
+        "null_key_bpc_mean": 8.676460080156847,
+        "delta_bpc_vs_perm_key": 3.6012445830675848,
+        "delta_bpc_perm_z": 6.12466035933136,
+        "delta_bpc_perm_p": 0.004975124378109453,
+        "heldout_stream_4g_bpc": 5.659336773911832,
+        "delta_bpc_cross_boundary_vs_shuffle": 0.07574305911866297,
+        "delta_bpc_shuffle_z": 1.5530075185681609,
+        "delta_bpc_shuffle_p": 0.06965174129353234,
+        "char_cov_ge4": 0.040553435114503815,
+        "content_word_hit_rate_ge4": 0.040553435114503815,
+        "tok_hit_rate_ge4": 1.0,
+        "null_key_hit_rate_mean": 0.004124522900763359,
+        "hit_rate_z_vs_perm_key": 7.504686770697217,
+        "hit_rate_p_vs_perm_key": 0.004975124378109453,
+        "n_decoded_tokens_ge4": 20,
+        "uniq_valid_ge4_types": 19,
+        "mean_decoded_len": 1.3496458467482293,
+        "lm_mean_len": 5.49321343739396,
+        "len_ratio": 0.24569331997201913,
+        "all_lex_hit_rate": 0.7452290076335878,
+        "longest_valid_phrase_words": 13,
+        "longest_valid_phrase_chars": 18,
+        "gt_char_acc": null,
+        "gt_norm_edit_sim": null,
+        "gt_bigram_f1": null,
+        "gt_exact_tok_acc": null,
+        "first5_heldout_samples": [
+          {
+            "line_idx_holdout": "0",
+            "ciphertext": "vorts vmrod val manqh noh sam naga vrbrast lurvandax",
+            "decoded_raw": "gu eail sa  me oa ti eeao mesi",
+            "decoded_segmented": "g u ea i l s a m eo at i e ea o me si"
+          },
+          {
+            "line_idx_holdout": "1",
+            "ciphertext": "vpplod dam zurtax loa an avarn nar gemplicabnadah oxa",
+            "decoded_raw": "epel ia meoq mt na ata te  ot",
+            "decoded_segmented": "e p e l iam eo q m t n a at at eo t"
+          },
+          {
+            "line_idx_holdout": "2",
+            "ciphertext": "nooa babna ampha dum nonsap vrs daluah marsaqual orma",
+            "decoded_raw": "sit stss it da ip au cut lnin cl",
+            "decoded_segmented": "sit s t s sit d a i p a u c ut l n in cl"
+          },
+          {
+            "line_idx_holdout": "3",
+            "ciphertext": "nabath sabaothal netma vol sempra isch laue ondeh noh",
+            "decoded_raw": "esm ousn lol ep ue ud di ss ur",
+            "decoded_segmented": "e s m o u s n l o l e p u e u d d is s u r"
+          },
+          {
+            "line_idx_holdout": "4",
+            "ciphertext": "semblax or mansa macapal vngenel vorsepax vrsabada noxanquah",
+            "decoded_raw": "meq s ae ott eais siq eesi msim",
+            "decoded_segmented": "me q s a eo t t ea is si q e e si m si m"
+          }
+        ],
+        "passes_word_mode_hardened": false,
+        "passes_guard_c_3metric": false,
+        "passes_primary_detection_gate": false
+      },
+      "scale": 4079,
+      "scheme": "Sloane_MS3188",
+      "max_token_index_consumed": null
+    }
+  ]
+}

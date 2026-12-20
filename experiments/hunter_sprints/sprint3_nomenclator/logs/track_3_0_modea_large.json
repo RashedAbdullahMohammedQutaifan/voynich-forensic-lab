@@ -1,0 +1,4169 @@
+{
+  "track": "Track_3_0_ModeA_Large_N6000",
+  "runtime_sec": 43.36,
+  "sprint2_large_calibration_gate": {
+    "verified_source": "C:/Users/Rashed Qtifan/Projects/voynich-forensic-lab/experiments/hunter_sprints/sprint2_fast_e5/logs/cal_sprint2_full.json",
+    "positive_power_N6000": {
+      "ModeA_mdl_v4|N6000|latin_celsus_v|S1_monoalphabetic": {
+        "power": 1.0,
+        "chAcc_mean": 1.0,
+        "cov4_mean": 0.37158951905290827,
+        "dKey_mean": 7.063932020547023
+      },
+      "ModeA_mdl_v4|N6000|latin_celsus_v|S2_verbose_homophonic": {
+        "power": 1.0,
+        "chAcc_mean": 0.9757125225107863,
+        "cov4_mean": 0.36259801309792733,
+        "dKey_mean": 7.019480092918185
+      },
+      "ModeA_mdl_v4|N6000|latin_abbrev_cons|S2_latin_abbrev_cons": {
+        "power": 1.0,
+        "chAcc_mean": 0.9294733806298721,
+        "cov4_mean": 0.20154194093969174,
+        "dKey_mean": 5.485373537880593
+      }
+    },
+    "negative_fp_count": 0,
+    "negative_total_runs": 360,
+    "max_cell_1s_up95": 0.09503385285530414,
+    "negative_ceilings_summary": {
+      "latin_celsus_v": {
+        "dKey_max": 5.392168071879959,
+        "dShf_max": 0.09286706202838513,
+        "char_cov_ge4_max": 0.06744379683597003
+      },
+      "it14_tail": {
+        "dKey_max": 5.687893123020432,
+        "dShf_max": 0.08576823168071002,
+        "char_cov_ge4_max": 0.056722276741903825
+      },
+      "de_enhg_1490": {
+        "dKey_max": 5.72465286497694,
+        "dShf_max": 0.0716059061176546,
+        "char_cov_ge4_max": 0.13796637966379663
+      },
+      "latin_abbrev_cons": {
+        "dKey_max": 5.302155951546057,
+        "dShf_max": 0.08073212921762174,
+        "char_cov_ge4_max": 0.11883182275931521
+      }
+    }
+  },
+  "n_targets": 40,
+  "n_followup_5seed_cells": 0,
+  "followup_cells": [],
+  "escalated_targets": [],
+  "verdict": "NOT_SUPPORTED (0/40 escalated; power=1.00 on S1/S2/S2_abbrev; 0/360 FP at N>=4,079, max 1s_Up95=0.0950)",
+  "polars_summary_by_alphabet": [
+    {
+      "alphabet": "ZL3b",
+      "n_cells": 20,
+      "cov4_avg": 0.015353194041070906,
+      "cov4_sd": 0.014450442626911293,
+      "cov4_max": 0.06420703859586281,
+      "dKey_max": 5.1960491208511925,
+      "len_ratio_avg": 0.9963063367384495,
+      "n_pass_wm": 0
+    },
+    {
+      "alphabet": "v101",
+      "n_cells": 20,
+      "cov4_avg": 0.03153018771782555,
+      "cov4_sd": 0.026452003471926173,
+      "cov4_max": 0.08678538856621706,
+      "dKey_max": 5.269699531008435,
+      "len_ratio_avg": 0.9270255859304415,
+      "n_pass_wm": 0
+    }
+  ],
+  "target_results": {
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierA_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 11294,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.646493117047336,
+      "len_ratio_mean": 1.0989232911365496,
+      "n_distinct_letters_mean": 17.0,
+      "n_decoded_ge4_mean": 2324.0,
+      "uniq_valid_ge4_mean": 8.0,
+      "self_Z_dKey_mean": 6.2963190542850755,
+      "self_Z_dShf_mean": 3.6768962162890193,
+      "self_Z_hit4_mean": 43.368114987898394,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.413635637415404,
+        "voy_sd": 0.0,
+        "voy_max": 4.413635637415404,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": -1.0371990777978624,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8021978021978022,
+        "emp_p_str": "p = 0.8022",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.04606715091685132,
+        "voy_sd": 0.0,
+        "voy_max": 0.04606715091685132,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 1.061503267472961,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.16483516483516483,
+        "emp_p_str": "p = 0.1648",
+        "q_bh_fdr": 0.6380716058135413
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.016713483146067416,
+        "voy_sd": 0.0,
+        "voy_max": 0.016713483146067416,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.646196392563134,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6483516483516484,
+        "emp_p_str": "p = 0.6484",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierA_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 11294,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.205975539558351,
+      "len_ratio_mean": 1.14165243381725,
+      "n_distinct_letters_mean": 17.0,
+      "n_decoded_ge4_mean": 2324.0,
+      "uniq_valid_ge4_mean": 5.0,
+      "self_Z_dKey_mean": 6.357167325457041,
+      "self_Z_dShf_mean": 5.681926277302102,
+      "self_Z_hit4_mean": 10.003238499693394,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.80134215355742,
+        "voy_sd": 0.0,
+        "voy_max": 4.80134215355742,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": -0.4450873855313305,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7252747252747253,
+        "emp_p_str": "p = 0.7253",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.07029524397986897,
+        "voy_sd": 0.0,
+        "voy_max": 0.07029524397986897,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 2.1419829948848386,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.054945054945054944,
+        "emp_p_str": "p = 0.0549",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.0025280898876404493,
+        "voy_sd": 0.0,
+        "voy_max": 0.0025280898876404493,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.8894612409466877,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8021978021978022,
+        "emp_p_str": "p = 0.8022",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierA_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 11294,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 3.8738234490040986,
+      "len_ratio_mean": 0.8960054590961182,
+      "n_distinct_letters_mean": 19.0,
+      "n_decoded_ge4_mean": 745.0,
+      "uniq_valid_ge4_mean": 33.0,
+      "self_Z_dKey_mean": 3.5678482917865657,
+      "self_Z_dShf_mean": 0.3766048287082958,
+      "self_Z_hit4_mean": 15.767334918115653,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.429497882905308,
+        "voy_sd": 0.0,
+        "voy_max": 4.429497882905308,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -1.1294753192880749,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8131868131868132,
+        "emp_p_str": "p = 0.8132",
+        "q_bh_fdr": 0.9293563579277865
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.004948784965066899,
+        "voy_sd": 0.0,
+        "voy_max": 0.004948784965066899,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": -0.16836478894351609,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5604395604395604,
+        "emp_p_str": "p = 0.5604",
+        "q_bh_fdr": 0.8967032967032967
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.029964894684052158,
+        "voy_sd": 0.0,
+        "voy_max": 0.029964894684052158,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": -0.4443459611429051,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6263736263736264,
+        "emp_p_str": "p = 0.6264",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "selected_inventory_seed42": "unigram_v50",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierA_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 11294,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.971679573615839,
+      "len_ratio_mean": 0.9102140408314544,
+      "n_distinct_letters_mean": 18.0,
+      "n_decoded_ge4_mean": 2324.0,
+      "uniq_valid_ge4_mean": 8.0,
+      "self_Z_dKey_mean": 6.314651903184138,
+      "self_Z_dShf_mean": 7.368074980541657,
+      "self_Z_hit4_mean": 3.0884241748218324,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.8075506682979885,
+        "voy_sd": 0.0,
+        "voy_max": 4.8075506682979885,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 0.4324461346481963,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.3956043956043956,
+        "emp_p_str": "p = 0.3956",
+        "q_bh_fdr": 0.8328513591671487
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.0714619284003204,
+        "voy_sd": 0.0,
+        "voy_max": 0.0714619284003204,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 1.9763237807259388,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.054945054945054944,
+        "emp_p_str": "p = 0.0549",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.0049859550561797755,
+        "voy_sd": 0.0,
+        "voy_max": 0.0049859550561797755,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": -0.8091751070852996,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7252747252747253,
+        "emp_p_str": "p = 0.7253",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierB_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 23270,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.749565691261126,
+      "len_ratio_mean": 1.1445372939790233,
+      "n_distinct_letters_mean": 18.0,
+      "n_decoded_ge4_mean": 4148.0,
+      "uniq_valid_ge4_mean": 12.0,
+      "self_Z_dKey_mean": 5.805913643555294,
+      "self_Z_dShf_mean": 3.2212591290362287,
+      "self_Z_hit4_mean": 23.222691022532675,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.352223201202217,
+        "voy_sd": 0.0,
+        "voy_max": 4.352223201202217,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": -1.166364476220128,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8571428571428571,
+        "emp_p_str": "p = 0.8571",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.028655926123107633,
+        "voy_sd": 0.0,
+        "voy_max": 0.028655926123107633,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 0.4652090613999319,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.31868131868131866,
+        "emp_p_str": "p = 0.3187",
+        "q_bh_fdr": 0.7804440457501681
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.017046781349731456,
+        "voy_sd": 0.0,
+        "voy_max": 0.017046781349731456,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.6377178161488029,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6153846153846154,
+        "emp_p_str": "p = 0.6154",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierB_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 23270,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.084079543704392,
+      "len_ratio_mean": 1.189040033826527,
+      "n_distinct_letters_mean": 18.0,
+      "n_decoded_ge4_mean": 4148.0,
+      "uniq_valid_ge4_mean": 6.0,
+      "self_Z_dKey_mean": 6.927490438281075,
+      "self_Z_dShf_mean": 8.166580881566984,
+      "self_Z_hit4_mean": 10.789998353092308,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.864776509622966,
+        "voy_sd": 0.0,
+        "voy_max": 4.864776509622966,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": -0.29869785547705796,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7032967032967034,
+        "emp_p_str": "p = 0.7033",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.05945965496228567,
+        "voy_sd": 0.0,
+        "voy_max": 0.05945965496228567,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 1.7521457846340407,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.0989010989010989,
+        "emp_p_str": "p = 0.0989",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.0021405775667471005,
+        "voy_sd": 0.0,
+        "voy_max": 0.0021405775667471005,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.9133783248977735,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8351648351648352,
+        "emp_p_str": "p = 0.8352",
+        "q_bh_fdr": 0.936633459997946
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierB_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 23270,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 3.687004250343306,
+      "len_ratio_mean": 0.7257931315031383,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 461.0,
+      "uniq_valid_ge4_mean": 18.0,
+      "self_Z_dKey_mean": 4.063739019094937,
+      "self_Z_dShf_mean": -1.5496368958524844,
+      "self_Z_hit4_mean": 13.410099366147568,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.218960941129593,
+        "voy_sd": 0.0,
+        "voy_max": 4.218960941129593,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -1.8419635285762364,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.967032967032967,
+        "emp_p_str": "p = 0.9670",
+        "q_bh_fdr": 0.967032967032967
+      },
+      "dShf_vs_neg": {
+        "voy_mean": -0.016859352624548407,
+        "voy_sd": 0.0,
+        "voy_max": -0.016859352624548407,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": -1.0824712014177265,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8791208791208791,
+        "emp_p_str": "p = 0.8791",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.009559546144912,
+        "voy_sd": 0.0,
+        "voy_max": 0.009559546144912,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": -1.2447481761777508,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.9340659340659341,
+        "emp_p_str": "p = 0.9341",
+        "q_bh_fdr": 0.9640779388678549
+      },
+      "selected_inventory_seed42": "unigram_v86",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_CurrierB_full",
+      "alphabet": "ZL3b",
+      "n_tokens": 23270,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.6508421946461365,
+      "len_ratio_mean": 0.9479951181647097,
+      "n_distinct_letters_mean": 19.0,
+      "n_decoded_ge4_mean": 4148.0,
+      "uniq_valid_ge4_mean": 10.0,
+      "self_Z_dKey_mean": 7.6389990150521845,
+      "self_Z_dShf_mean": 7.196486308321414,
+      "self_Z_hit4_mean": 23.17684586560016,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.077220161781678,
+        "voy_sd": 0.0,
+        "voy_max": 5.077220161781678,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 1.1046394972134308,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.18681318681318682,
+        "emp_p_str": "p = 0.1868",
+        "q_bh_fdr": 0.6781789638932495
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.053218842610117,
+        "voy_sd": 0.0,
+        "voy_max": 0.053218842610117,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 1.416478145866,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.0989010989010989,
+        "emp_p_str": "p = 0.0989",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.011831556005293065,
+        "voy_sd": 0.0,
+        "voy_max": 0.011831556005293065,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": -0.3632221406232647,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5164835164835165,
+        "emp_p_str": "p = 0.5165",
+        "q_bh_fdr": 0.8854003139717426
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H1_A",
+      "alphabet": "ZL3b",
+      "n_tokens": 10542,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.141967780358602,
+      "len_ratio_mean": 1.093354014082681,
+      "n_distinct_letters_mean": 16.0,
+      "n_decoded_ge4_mean": 2213.0,
+      "uniq_valid_ge4_mean": 11.0,
+      "self_Z_dKey_mean": 6.263321160594272,
+      "self_Z_dShf_mean": 3.9594228779491503,
+      "self_Z_hit4_mean": 2.534749239479662,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.929056494935487,
+        "voy_sd": 0.0,
+        "voy_max": 4.929056494935487,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.046857255444162214,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5164835164835165,
+        "emp_p_str": "p = 0.5165",
+        "q_bh_fdr": 0.8854003139717426
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.0378749975471564,
+        "voy_sd": 0.0,
+        "voy_max": 0.0378749975471564,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 0.7809409493432214,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.25274725274725274,
+        "emp_p_str": "p = 0.2527",
+        "q_bh_fdr": 0.7221350078492936
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.01063044441163443,
+        "voy_sd": 0.0,
+        "voy_max": 0.01063044441163443,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.8009392269806105,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7912087912087912,
+        "emp_p_str": "p = 0.7912",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H1_A",
+      "alphabet": "ZL3b",
+      "n_tokens": 10542,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.148399400778019,
+      "len_ratio_mean": 1.1358666080417532,
+      "n_distinct_letters_mean": 17.0,
+      "n_decoded_ge4_mean": 2213.0,
+      "uniq_valid_ge4_mean": 2.0,
+      "self_Z_dKey_mean": 6.4821726752294895,
+      "self_Z_dShf_mean": 1.1697626336868456,
+      "self_Z_hit4_mean": 2.61699619317612,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.87668622513658,
+        "voy_sd": 0.0,
+        "voy_max": 4.87668622513658,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": -0.27121341699207485,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7032967032967034,
+        "emp_p_str": "p = 0.7033",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.010096171586368108,
+        "voy_sd": 0.0,
+        "voy_max": 0.010096171586368108,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": -0.02382805640975032,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.46153846153846156,
+        "emp_p_str": "p = 0.4615",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.0007382253063635022,
+        "voy_sd": 0.0,
+        "voy_max": 0.0007382253063635022,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.9999308677002003,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.9560439560439561,
+        "emp_p_str": "p = 0.9560",
+        "q_bh_fdr": 0.9640779388678549
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H1_A",
+      "alphabet": "ZL3b",
+      "n_tokens": 10542,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 3.89085499691866,
+      "len_ratio_mean": 0.8219921211647332,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 555.0,
+      "uniq_valid_ge4_mean": 24.0,
+      "self_Z_dKey_mean": 3.8198245889018376,
+      "self_Z_dShf_mean": -1.993265087356672,
+      "self_Z_hit4_mean": 8.097692068033965,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.263745024646912,
+        "voy_sd": 0.0,
+        "voy_max": 4.263745024646912,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -1.6904075536449679,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.9230769230769231,
+        "emp_p_str": "p = 0.9231",
+        "q_bh_fdr": 0.9632107023411371
+      },
+      "dShf_vs_neg": {
+        "voy_mean": -0.030537668178244104,
+        "voy_sd": 0.0,
+        "voy_max": -0.030537668178244104,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": -1.6558092917566698,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.9560439560439561,
+        "emp_p_str": "p = 0.9560",
+        "q_bh_fdr": 0.9640779388678549
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.019296740994854202,
+        "voy_sd": 0.0,
+        "voy_max": 0.019296740994854202,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": -0.8628055540671636,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8241758241758241,
+        "emp_p_str": "p = 0.8242",
+        "q_bh_fdr": 0.9330292349160274
+      },
+      "selected_inventory_seed42": "unigram_v68",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H1_A",
+      "alphabet": "ZL3b",
+      "n_tokens": 10542,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.844556870405661,
+      "len_ratio_mean": 0.9056011308926097,
+      "n_distinct_letters_mean": 17.0,
+      "n_decoded_ge4_mean": 2213.0,
+      "uniq_valid_ge4_mean": 14.0,
+      "self_Z_dKey_mean": 6.587114246973811,
+      "self_Z_dShf_mean": 4.575769303200334,
+      "self_Z_hit4_mean": 26.39461745728067,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.920758940575359,
+        "voy_sd": 0.0,
+        "voy_max": 4.920758940575359,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 0.7146354480527878,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.2967032967032967,
+        "emp_p_str": "p = 0.2967",
+        "q_bh_fdr": 0.7804440457501681
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.05284460153175097,
+        "voy_sd": 0.0,
+        "voy_max": 0.05284460153175097,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 1.4049933983557399,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.0989010989010989,
+        "emp_p_str": "p = 0.0989",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.018677100250996604,
+        "voy_sd": 0.0,
+        "voy_max": 0.018677100250996604,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": 0.0827271319258509,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.38461538461538464,
+        "emp_p_str": "p = 0.3846",
+        "q_bh_fdr": 0.8328513591671487
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H2_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 11012,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.988470469271155,
+      "len_ratio_mean": 1.096174755884042,
+      "n_distinct_letters_mean": 16.0,
+      "n_decoded_ge4_mean": 1820.0,
+      "uniq_valid_ge4_mean": 11.0,
+      "self_Z_dKey_mean": 7.1742193952937,
+      "self_Z_dShf_mean": -0.7313150295504254,
+      "self_Z_hit4_mean": 248.82606198429252,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.082784588387225,
+        "voy_sd": 0.0,
+        "voy_max": 5.082784588387225,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.3701850969005684,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.42857142857142855,
+        "emp_p_str": "p = 0.4286",
+        "q_bh_fdr": 0.8571428571428571
+      },
+      "dShf_vs_neg": {
+        "voy_mean": -0.009137030458942874,
+        "voy_sd": 0.0,
+        "voy_max": -0.009137030458942874,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": -0.8291123494834625,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7802197802197802,
+        "emp_p_str": "p = 0.7802",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.06420703859586281,
+        "voy_sd": 0.0,
+        "voy_max": 0.06420703859586281,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": 0.5619641514860677,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.23076923076923078,
+        "emp_p_str": "p = 0.2308",
+        "q_bh_fdr": 0.7100591715976331
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H2_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 11012,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.170581211317756,
+      "len_ratio_mean": 1.1387970279979662,
+      "n_distinct_letters_mean": 17.0,
+      "n_decoded_ge4_mean": 1820.0,
+      "uniq_valid_ge4_mean": 3.0,
+      "self_Z_dKey_mean": 6.338540691520964,
+      "self_Z_dShf_mean": 6.249711084300497,
+      "self_Z_hit4_mean": 58.457573930080216,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.801745968353411,
+        "voy_sd": 0.0,
+        "voy_max": 4.801745968353411,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": -0.4441554889711603,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7252747252747253,
+        "emp_p_str": "p = 0.7253",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.0549335049534907,
+        "voy_sd": 0.0,
+        "voy_max": 0.0549335049534907,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 1.5893063035738049,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.10989010989010989,
+        "emp_p_str": "p = 0.1099",
+        "q_bh_fdr": 0.5071851225697379
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.0097609026596221,
+        "voy_sd": 0.0,
+        "voy_max": 0.0097609026596221,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.44305533088123705,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5274725274725275,
+        "emp_p_str": "p = 0.5275",
+        "q_bh_fdr": 0.8915028633338493
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H2_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 11012,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 3.7757884884328448,
+      "len_ratio_mean": 0.7709085294513226,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 297.0,
+      "uniq_valid_ge4_mean": 17.0,
+      "self_Z_dKey_mean": 4.129379180285866,
+      "self_Z_dShf_mean": -0.8752189995079035,
+      "self_Z_hit4_mean": 24.459716616066864,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.230899146775066,
+        "voy_sd": 0.0,
+        "voy_max": 4.230899146775066,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -1.8015628716144856,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.9560439560439561,
+        "emp_p_str": "p = 0.9560",
+        "q_bh_fdr": 0.9640779388678549
+      },
+      "dShf_vs_neg": {
+        "voy_mean": -0.01536758548780881,
+        "voy_sd": 0.0,
+        "voy_max": -0.01536758548780881,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": -1.0199425283474823,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8791208791208791,
+        "emp_p_str": "p = 0.8791",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.020018535681186285,
+        "voy_sd": 0.0,
+        "voy_max": 0.020018535681186285,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": -0.8344930719435466,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8021978021978022,
+        "emp_p_str": "p = 0.8022",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "selected_inventory_seed42": "unigram_v68",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H2_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 11012,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.882959481604038,
+      "len_ratio_mean": 0.9079374894117778,
+      "n_distinct_letters_mean": 18.0,
+      "n_decoded_ge4_mean": 1820.0,
+      "uniq_valid_ge4_mean": 3.0,
+      "self_Z_dKey_mean": 7.319532026544176,
+      "self_Z_dShf_mean": 2.422160767072096,
+      "self_Z_hit4_mean": 4.413167074355848,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.867467177532408,
+        "voy_sd": 0.0,
+        "voy_max": 4.867467177532408,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 0.5817973990243102,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.3516483516483517,
+        "emp_p_str": "p = 0.3516",
+        "q_bh_fdr": 0.7961849471283434
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.02939588220824252,
+        "voy_sd": 0.0,
+        "voy_max": 0.02939588220824252,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 0.6853967628253788,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.21978021978021978,
+        "emp_p_str": "p = 0.2198",
+        "q_bh_fdr": 0.7100591715976331
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.00250738783916898,
+        "voy_sd": 0.0,
+        "voy_max": 0.00250738783916898,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": -0.9706400261213248,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8681318681318682,
+        "emp_p_str": "p = 0.8681",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H3_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 10923,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.4786295568393655,
+      "len_ratio_mean": 1.1405178153394215,
+      "n_distinct_letters_mean": 19.0,
+      "n_decoded_ge4_mean": 1818.0,
+      "uniq_valid_ge4_mean": 7.0,
+      "self_Z_dKey_mean": 7.1153788498967385,
+      "self_Z_dShf_mean": 5.615468865192265,
+      "self_Z_hit4_mean": 23.02423272230133,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.560482791878263,
+        "voy_sd": 0.0,
+        "voy_max": 4.560482791878263,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": -0.7283435367552126,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7252747252747253,
+        "emp_p_str": "p = 0.7253",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.0651784593680631,
+        "voy_sd": 0.0,
+        "voy_max": 0.0651784593680631,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 1.7160214093573258,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.06593406593406594,
+        "emp_p_str": "p = 0.0659",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.005488182703372577,
+        "voy_sd": 0.0,
+        "voy_max": 0.005488182703372577,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.9317501895261359,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8901098901098901,
+        "emp_p_str": "p = 0.8901",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H3_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 10923,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.830033324739603,
+      "len_ratio_mean": 1.1848642668657303,
+      "n_distinct_letters_mean": 17.0,
+      "n_decoded_ge4_mean": 1818.0,
+      "uniq_valid_ge4_mean": 5.0,
+      "self_Z_dKey_mean": 6.320496424374702,
+      "self_Z_dShf_mean": 7.632693067902776,
+      "self_Z_hit4_mean": 10.66738737328649,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.129725821147041,
+        "voy_sd": 0.0,
+        "voy_max": 5.129725821147041,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": 0.3127343022346943,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.4945054945054945,
+        "emp_p_str": "p = 0.4945",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.08588746189656327,
+        "voy_sd": 0.0,
+        "voy_max": 0.08588746189656327,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 2.7029517363536155,
+        "beats_neg_max": true,
+        "emp_p_greater": 0.01098901098901099,
+        "emp_p_str": "p < 1/91",
+        "q_bh_fdr": 0.3296703296703297
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.008320793130919713,
+        "voy_sd": 0.0,
+        "voy_max": 0.008320793130919713,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.5319382350875603,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5714285714285714,
+        "emp_p_str": "p = 0.5714",
+        "q_bh_fdr": 0.9022556390977443
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H3_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 10923,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 3.604514541112321,
+      "len_ratio_mean": 0.7312863010476414,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 230.0,
+      "uniq_valid_ge4_mean": 20.0,
+      "self_Z_dKey_mean": 3.9442871243887265,
+      "self_Z_dShf_mean": 2.8280272972913907,
+      "self_Z_hit4_mean": 25.114887755793422,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.344053421863503,
+        "voy_sd": 0.0,
+        "voy_max": 4.344053421863503,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -1.4186320370014034,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8791208791208791,
+        "emp_p_str": "p = 0.8791",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.05174277184793219,
+        "voy_sd": 0.0,
+        "voy_max": 0.05174277184793219,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": 1.7930444922978992,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.04395604395604396,
+        "emp_p_str": "p = 0.0440",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.027331189710610933,
+        "voy_sd": 0.0,
+        "voy_max": 0.027331189710610933,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": -0.5476533508915868,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6813186813186813,
+        "emp_p_str": "p = 0.6813",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "selected_inventory_seed42": "unigram_v86",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_ZL3b_H3_B",
+      "alphabet": "ZL3b",
+      "n_tokens": 10923,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.539200650191598,
+      "len_ratio_mean": 0.9446658722345376,
+      "n_distinct_letters_mean": 18.0,
+      "n_decoded_ge4_mean": 1818.0,
+      "uniq_valid_ge4_mean": 5.0,
+      "self_Z_dKey_mean": 8.28840381292798,
+      "self_Z_dShf_mean": 5.694770477064479,
+      "self_Z_hit4_mean": 67.42027537809746,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.1960491208511925,
+        "voy_sd": 0.0,
+        "voy_max": 5.1960491208511925,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 1.4008392509756946,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.07692307692307693,
+        "emp_p_str": "p = 0.0769",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.06777132235658279,
+        "voy_sd": 0.0,
+        "voy_max": 0.06777132235658279,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 1.8630660946450155,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.06593406593406594,
+        "emp_p_str": "p = 0.0659",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.02531645569620253,
+        "voy_sd": 0.0,
+        "voy_max": 0.02531645569620253,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": 0.5152443467320931,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.34065934065934067,
+        "emp_p_str": "p = 0.3407",
+        "q_bh_fdr": 0.7961849471283434
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierA_full",
+      "alphabet": "v101",
+      "n_tokens": 11540,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.795312708836098,
+      "len_ratio_mean": 0.8379244744829895,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1659.0,
+      "uniq_valid_ge4_mean": 21.0,
+      "self_Z_dKey_mean": 5.715222023339208,
+      "self_Z_dShf_mean": 3.1202733408633265,
+      "self_Z_hit4_mean": 38.60122829153514,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.1513132959602554,
+        "voy_sd": 0.0,
+        "voy_max": 5.1513132959602554,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.514317757365399,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.3516483516483517,
+        "emp_p_str": "p = 0.3516",
+        "q_bh_fdr": 0.7961849471283434
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.03977948999844205,
+        "voy_sd": 0.0,
+        "voy_max": 0.03977948999844205,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 0.8461654138863203,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.24175824175824176,
+        "emp_p_str": "p = 0.2418",
+        "q_bh_fdr": 0.7221350078492936
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.029615517838586767,
+        "voy_sd": 0.0,
+        "voy_max": 0.029615517838586767,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.3179891420039846,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.4835164835164835,
+        "emp_p_str": "p = 0.4835",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierA_full",
+      "alphabet": "v101",
+      "n_tokens": 11540,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.161012389482209,
+      "len_ratio_mean": 0.8705052694434866,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1659.0,
+      "uniq_valid_ge4_mean": 4.0,
+      "self_Z_dKey_mean": 5.819154960597663,
+      "self_Z_dShf_mean": 2.876893876842068,
+      "self_Z_hit4_mean": 6.718769119258182,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.9620643499827795,
+        "voy_sd": 0.0,
+        "voy_max": 4.9620643499827795,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": -0.07418353683950185,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6923076923076923,
+        "emp_p_str": "p = 0.6923",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.037521744089323406,
+        "voy_sd": 0.0,
+        "voy_max": 0.037521744089323406,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 0.9628749882271018,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.17582417582417584,
+        "emp_p_str": "p = 0.1758",
+        "q_bh_fdr": 0.6593406593406594
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.005888465535157603,
+        "voy_sd": 0.0,
+        "voy_max": 0.005888465535157603,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.6820603864820591,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6373626373626373,
+        "emp_p_str": "p = 0.6374",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierA_full",
+      "alphabet": "v101",
+      "n_tokens": 11540,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.19853408868198,
+      "len_ratio_mean": 1.2197560958956575,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1659.0,
+      "uniq_valid_ge4_mean": 38.0,
+      "self_Z_dKey_mean": 3.6320625990965243,
+      "self_Z_dShf_mean": -0.8765291945421673,
+      "self_Z_hit4_mean": 47.4690730214607,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.6400637524889286,
+        "voy_sd": 0.0,
+        "voy_max": 4.6400637524889286,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -0.41688921401131007,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6813186813186813,
+        "emp_p_str": "p = 0.6813",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": -0.0069783767453088785,
+        "voy_sd": 0.0,
+        "voy_max": -0.0069783767453088785,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": -0.6683017944429247,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7802197802197802,
+        "emp_p_str": "p = 0.7802",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.05091790786283339,
+        "voy_sd": 0.0,
+        "voy_max": 0.05091790786283339,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": 0.3775384642949712,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.3076923076923077,
+        "emp_p_str": "p = 0.3077",
+        "q_bh_fdr": 0.7804440457501681
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierA_full",
+      "alphabet": "v101",
+      "n_tokens": 11540,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.866225240382849,
+      "len_ratio_mean": 0.6940344498858788,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1659.0,
+      "uniq_valid_ge4_mean": 7.0,
+      "self_Z_dKey_mean": 5.3322295598359695,
+      "self_Z_dShf_mean": 2.230102766448889,
+      "self_Z_hit4_mean": 3.9273990467703466,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.8039895025552495,
+        "voy_sd": 0.0,
+        "voy_max": 4.8039895025552495,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 0.4235693724147676,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.3956043956043956,
+        "emp_p_str": "p = 0.3956",
+        "q_bh_fdr": 0.8328513591671487
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.030454206138394113,
+        "voy_sd": 0.0,
+        "voy_max": 0.030454206138394113,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 0.7178747130678405,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.21978021978021978,
+        "emp_p_str": "p = 0.2198",
+        "q_bh_fdr": 0.7100591715976331
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.004243158988569449,
+        "voy_sd": 0.0,
+        "voy_max": 0.004243158988569449,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": -0.8575641546341589,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7912087912087912,
+        "emp_p_str": "p = 0.7912",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierB_full",
+      "alphabet": "v101",
+      "n_tokens": 24727,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.68273444272464,
+      "len_ratio_mean": 0.868178571264609,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 3201.0,
+      "uniq_valid_ge4_mean": 30.0,
+      "self_Z_dKey_mean": 5.991802828453773,
+      "self_Z_dShf_mean": 12.845561313856322,
+      "self_Z_hit4_mean": 39.472275470162906,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.261630386190428,
+        "voy_sd": 0.0,
+        "voy_max": 5.261630386190428,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.7463416240444671,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.27472527472527475,
+        "emp_p_str": "p = 0.2747",
+        "q_bh_fdr": 0.7666751852798365
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.12704380204026577,
+        "voy_sd": 0.0,
+        "voy_max": 0.12704380204026577,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 3.834766404563666,
+        "beats_neg_max": true,
+        "emp_p_greater": 0.01098901098901099,
+        "emp_p_str": "p < 1/91",
+        "q_bh_fdr": 0.3296703296703297
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.028656458503336053,
+        "voy_sd": 0.0,
+        "voy_max": 0.028656458503336053,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.3423860867531897,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.4945054945054945,
+        "emp_p_str": "p = 0.4945",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierB_full",
+      "alphabet": "v101",
+      "n_tokens": 24727,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.05721366279489,
+      "len_ratio_mean": 0.9019357282409849,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 3201.0,
+      "uniq_valid_ge4_mean": 5.0,
+      "self_Z_dKey_mean": 6.103971545304058,
+      "self_Z_dShf_mean": 7.535552108216333,
+      "self_Z_hit4_mean": 27.33612824383549,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.084859414890314,
+        "voy_sd": 0.0,
+        "voy_max": 5.084859414890314,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": 0.20919463486012993,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5604395604395604,
+        "emp_p_str": "p = 0.5604",
+        "q_bh_fdr": 0.8967032967032967
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.06723137005090862,
+        "voy_sd": 0.0,
+        "voy_max": 0.06723137005090862,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 2.0317525253563398,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.054945054945054944,
+        "emp_p_str": "p = 0.0549",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.006528104449671195,
+        "voy_sd": 0.0,
+        "voy_max": 0.006528104449671195,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.6425821640050676,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6263736263736264,
+        "emp_p_str": "p = 0.6264",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierB_full",
+      "alphabet": "v101",
+      "n_tokens": 24727,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.186329869410168,
+      "len_ratio_mean": 1.2637966032432522,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 3201.0,
+      "uniq_valid_ge4_mean": 37.0,
+      "self_Z_dKey_mean": 4.229772206773965,
+      "self_Z_dShf_mean": 4.760651445768338,
+      "self_Z_hit4_mean": 57.83682637984442,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.655423355296307,
+        "voy_sd": 0.0,
+        "voy_max": 4.655423355296307,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -0.36491004205551836,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6703296703296703,
+        "emp_p_str": "p = 0.6703",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.028236418093096738,
+        "voy_sd": 0.0,
+        "voy_max": 0.028236418093096738,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": 0.8077559222453039,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.1978021978021978,
+        "emp_p_str": "p = 0.1978",
+        "q_bh_fdr": 0.6781789638932495
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.08678538856621706,
+        "voy_sd": 0.0,
+        "voy_max": 0.08678538856621706,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": 1.784444646154171,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.07692307692307693,
+        "emp_p_str": "p = 0.0769",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_CurrierB_full",
+      "alphabet": "v101",
+      "n_tokens": 24727,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.4964455447205784,
+      "len_ratio_mean": 0.71909325417678,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 3201.0,
+      "uniq_valid_ge4_mean": 13.0,
+      "self_Z_dKey_mean": 6.480584750817479,
+      "self_Z_dShf_mean": 7.478553047577352,
+      "self_Z_hit4_mean": 10.679630018213562,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.153013012875852,
+        "voy_sd": 0.0,
+        "voy_max": 5.153013012875852,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 1.2935650251893274,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.12087912087912088,
+        "emp_p_str": "p = 0.1209",
+        "q_bh_fdr": 0.5180533751962323
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.06310131670829833,
+        "voy_sd": 0.0,
+        "voy_max": 0.06310131670829833,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 1.7197524958914923,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.07692307692307693,
+        "emp_p_str": "p = 0.0769",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.007344117505880094,
+        "voy_sd": 0.0,
+        "voy_max": 0.007344117505880094,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": -0.6555538914081788,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6263736263736264,
+        "emp_p_str": "p = 0.6264",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H1_A|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H1_A",
+      "alphabet": "v101",
+      "n_tokens": 10759,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.6809051930425305,
+      "len_ratio_mean": 0.8328601926197475,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1568.0,
+      "uniq_valid_ge4_mean": 18.0,
+      "self_Z_dKey_mean": 5.470320093214683,
+      "self_Z_dShf_mean": 4.3594111782557246,
+      "self_Z_hit4_mean": 81.20678887565084,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.212473773322241,
+        "voy_sd": 0.0,
+        "voy_max": 5.212473773322241,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.6429532245976938,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.3076923076923077,
+        "emp_p_str": "p = 0.3077",
+        "q_bh_fdr": 0.7804440457501681
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.0509062185546485,
+        "voy_sd": 0.0,
+        "voy_max": 0.0509062185546485,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 1.2272301493779487,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.16483516483516483,
+        "emp_p_str": "p = 0.1648",
+        "q_bh_fdr": 0.6380716058135413
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.03525232282747313,
+        "voy_sd": 0.0,
+        "voy_max": 0.03525232282747313,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.17459778463822354,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.42857142857142855,
+        "emp_p_str": "p = 0.4286",
+        "q_bh_fdr": 0.8571428571428571
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H1_A|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H1_A",
+      "alphabet": "v101",
+      "n_tokens": 10759,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.9141999853128855,
+      "len_ratio_mean": 0.8652440744525904,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1568.0,
+      "uniq_valid_ge4_mean": 7.0,
+      "self_Z_dKey_mean": 6.01216684281509,
+      "self_Z_dShf_mean": 0.7761398510002118,
+      "self_Z_hit4_mean": 17.391794807401563,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.204134284541357,
+        "voy_sd": 0.0,
+        "voy_max": 5.204134284541357,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": 0.48444913728558303,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.38461538461538464,
+        "emp_p_str": "p = 0.3846",
+        "q_bh_fdr": 0.8328513591671487
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.00945501420491901,
+        "voy_sd": 0.0,
+        "voy_max": 0.00945501420491901,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": -0.04689528464351083,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.4725274725274725,
+        "emp_p_str": "p = 0.4725",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.00719621060302423,
+        "voy_sd": 0.0,
+        "voy_max": 0.00719621060302423,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.6013469565124541,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6043956043956044,
+        "emp_p_str": "p = 0.6044",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H1_A|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H1_A",
+      "alphabet": "v101",
+      "n_tokens": 10759,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.151374541336079,
+      "len_ratio_mean": 1.2123840846200176,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1568.0,
+      "uniq_valid_ge4_mean": 36.0,
+      "self_Z_dKey_mean": 4.016710476746517,
+      "self_Z_dShf_mean": 0.1216401115846152,
+      "self_Z_hit4_mean": 39.951769538201525,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.679632456935723,
+        "voy_sd": 0.0,
+        "voy_max": 4.679632456935723,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": -0.28298285469322854,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6703296703296703,
+        "emp_p_str": "p = 0.6703",
+        "q_bh_fdr": 0.9065934065934065
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.000982924858858425,
+        "voy_sd": 0.0,
+        "voy_max": 0.000982924858858425,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": -0.33459714781248673,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6043956043956044,
+        "emp_p_str": "p = 0.6044",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.054290398979777735,
+        "voy_sd": 0.0,
+        "voy_max": 0.054290398979777735,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": 0.5098248280887522,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.23076923076923078,
+        "emp_p_str": "p = 0.2308",
+        "q_bh_fdr": 0.7100591715976331
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H1_A|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H1_A",
+      "alphabet": "v101",
+      "n_tokens": 10759,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.626724922676406,
+      "len_ratio_mean": 0.6898398163788545,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1568.0,
+      "uniq_valid_ge4_mean": 11.0,
+      "self_Z_dKey_mean": 5.819052118689673,
+      "self_Z_dShf_mean": 9.836670310170868,
+      "self_Z_hit4_mean": 21.59396024140808,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.94647195098047,
+        "voy_sd": 0.0,
+        "voy_max": 4.94647195098047,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 0.778729145499258,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.25274725274725274,
+        "emp_p_str": "p = 0.2527",
+        "q_bh_fdr": 0.7221350078492936
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.11777439283484181,
+        "voy_sd": 0.0,
+        "voy_max": 0.11777439283484181,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 3.3975653048542926,
+        "beats_neg_max": true,
+        "emp_p_greater": 0.01098901098901099,
+        "emp_p_str": "p < 1/91",
+        "q_bh_fdr": 0.3296703296703297
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.009928948806704318,
+        "voy_sd": 0.0,
+        "voy_max": 0.009928948806704318,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": -0.48716645618150306,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5604395604395604,
+        "emp_p_str": "p = 0.5604",
+        "q_bh_fdr": 0.8967032967032967
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H2_B|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H2_B",
+      "alphabet": "v101",
+      "n_tokens": 11460,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.936605482952219,
+      "len_ratio_mean": 0.8754503361489708,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1458.0,
+      "uniq_valid_ge4_mean": 14.0,
+      "self_Z_dKey_mean": 5.4700945223131185,
+      "self_Z_dShf_mean": 4.869365955461455,
+      "self_Z_hit4_mean": 37.31349421868858,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.003763392764316,
+        "voy_sd": 0.0,
+        "voy_max": 5.003763392764316,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.20398416357486648,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.46153846153846156,
+        "emp_p_str": "p = 0.4615",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.06293992420973638,
+        "voy_sd": 0.0,
+        "voy_max": 0.06293992420973638,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 1.6393567541815086,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.07692307692307693,
+        "emp_p_str": "p = 0.0769",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.030139354002376578,
+        "voy_sd": 0.0,
+        "voy_max": 0.030139354002376578,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.3046635828066752,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.4835164835164835,
+        "emp_p_str": "p = 0.4835",
+        "q_bh_fdr": 0.8726567550096962
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H2_B|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H2_B",
+      "alphabet": "v101",
+      "n_tokens": 11460,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.0668803456209,
+      "len_ratio_mean": 0.9094902392294565,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1458.0,
+      "uniq_valid_ge4_mean": 9.0,
+      "self_Z_dKey_mean": 5.284715816249276,
+      "self_Z_dShf_mean": 3.6438318713078104,
+      "self_Z_hit4_mean": 59.68314300415315,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.016697914182448,
+        "voy_sd": 0.0,
+        "voy_max": 5.016697914182448,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": 0.051896119114053535,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.6263736263736264,
+        "emp_p_str": "p = 0.6264",
+        "q_bh_fdr": 0.9056004236727129
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.04393315495529215,
+        "voy_sd": 0.0,
+        "voy_max": 0.04393315495529215,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 1.1935414080871605,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.12087912087912088,
+        "emp_p_str": "p = 0.1209",
+        "q_bh_fdr": 0.5180533751962323
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.021929350761585826,
+        "voy_sd": 0.0,
+        "voy_max": 0.021929350761585826,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": 0.30797574379056614,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.34065934065934067,
+        "emp_p_str": "p = 0.3407",
+        "q_bh_fdr": 0.7961849471283434
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H2_B|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H2_B",
+      "alphabet": "v101",
+      "n_tokens": 11460,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 3.9258261776883936,
+      "len_ratio_mean": 1.2743820197285423,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1458.0,
+      "uniq_valid_ge4_mean": 31.0,
+      "self_Z_dKey_mean": 3.8868762842917435,
+      "self_Z_dShf_mean": 8.829883660448173,
+      "self_Z_hit4_mean": 30.54640582449119,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.98554005822666,
+        "voy_sd": 0.0,
+        "voy_max": 4.98554005822666,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": 0.7522537988514234,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.2857142857142857,
+        "emp_p_str": "p = 0.2857",
+        "q_bh_fdr": 0.7792207792207793
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.07243603232948681,
+        "voy_sd": 0.0,
+        "voy_max": 0.07243603232948681,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": 2.660419893955108,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.04395604395604396,
+        "emp_p_str": "p = 0.0440",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.06881279032083829,
+        "voy_sd": 0.0,
+        "voy_max": 0.06881279032083829,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": 1.0794673497389866,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.13186813186813187,
+        "emp_p_str": "p = 0.1319",
+        "q_bh_fdr": 0.5456612353164078
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H2_B|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H2_B",
+      "alphabet": "v101",
+      "n_tokens": 11460,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.640021153905412,
+      "len_ratio_mean": 0.7251162974162456,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1458.0,
+      "uniq_valid_ge4_mean": 16.0,
+      "self_Z_dKey_mean": 7.014872860885466,
+      "self_Z_dShf_mean": 4.597378113325746,
+      "self_Z_hit4_mean": 45.92107866261835,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.053764627672166,
+        "voy_sd": 0.0,
+        "voy_max": 5.053764627672166,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 1.0461729122832735,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.1978021978021978,
+        "emp_p_str": "p = 0.1978",
+        "q_bh_fdr": 0.6781789638932495
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.058249072847693206,
+        "voy_sd": 0.0,
+        "voy_max": 0.058249072847693206,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 1.5708463527161698,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.08791208791208792,
+        "emp_p_str": "p = 0.0879",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.06135897158906773,
+        "voy_sd": 0.0,
+        "voy_max": 0.06135897158906773,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": 2.8632145250493446,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.02197802197802198,
+        "emp_p_str": "p = 0.0220",
+        "q_bh_fdr": 0.43956043956043955
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H3_B|de_enhg_1490": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H3_B",
+      "alphabet": "v101",
+      "n_tokens": 11888,
+      "lm_name": "de_enhg_1490",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.852264111275763,
+      "len_ratio_mean": 0.874543831691944,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1411.0,
+      "uniq_valid_ge4_mean": 4.0,
+      "self_Z_dKey_mean": 5.764171449013178,
+      "self_Z_dShf_mean": 2.296129223570537,
+      "self_Z_hit4_mean": 8.862280782493885,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.06865384507761,
+        "voy_sd": 0.0,
+        "voy_max": 5.06865384507761,
+        "neg_mean": 4.906777941652338,
+        "neg_sd": 0.4754557874115673,
+        "neg_max": 5.72465286497694,
+        "z_vs_neg": 0.34046468191404633,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.43956043956043955,
+        "emp_p_str": "p = 0.4396",
+        "q_bh_fdr": 0.864709061430373
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.03207845147618826,
+        "voy_sd": 0.0,
+        "voy_max": 0.03207845147618826,
+        "neg_mean": 0.01507226312315435,
+        "neg_sd": 0.029199050764567226,
+        "neg_max": 0.0716059061176546,
+        "z_vs_neg": 0.582422644152212,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.31868131868131866,
+        "emp_p_str": "p = 0.3187",
+        "q_bh_fdr": 0.7804440457501681
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.006129597197898424,
+        "voy_sd": 0.0,
+        "voy_max": 0.006129597197898424,
+        "neg_mean": 0.04211587221829747,
+        "neg_sd": 0.039310632749699564,
+        "neg_max": 0.13796637966379663,
+        "z_vs_neg": -0.915433624524247,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.8901098901098901,
+        "emp_p_str": "p = 0.8901",
+        "q_bh_fdr": 0.9369577790630422
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H3_B|it14_tail": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H3_B",
+      "alphabet": "v101",
+      "n_tokens": 11888,
+      "lm_name": "it14_tail",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 5.051612868097289,
+      "len_ratio_mean": 0.9085484874002089,
+      "n_distinct_letters_mean": 21.0,
+      "n_decoded_ge4_mean": 1411.0,
+      "uniq_valid_ge4_mean": 4.0,
+      "self_Z_dKey_mean": 5.864016277631393,
+      "self_Z_dShf_mean": 5.796594277517613,
+      "self_Z_hit4_mean": 12.433457009691791,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.094465254730276,
+        "voy_sd": 0.0,
+        "voy_max": 5.094465254730276,
+        "neg_mean": 4.994209988324086,
+        "neg_sd": 0.4333257716042142,
+        "neg_max": 5.687893123020432,
+        "z_vs_neg": 0.23136234439746003,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.5494505494505495,
+        "emp_p_str": "p = 0.5495",
+        "q_bh_fdr": 0.8967032967032967
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.08353729646105901,
+        "voy_sd": 0.0,
+        "voy_max": 0.08353729646105901,
+        "neg_mean": 0.010758476311403826,
+        "neg_sd": 0.027795163552017874,
+        "neg_max": 0.08576823168071002,
+        "z_vs_neg": 2.6183987013946384,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.02197802197802198,
+        "emp_p_str": "p = 0.0220",
+        "q_bh_fdr": 0.43956043956043955
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.003064798598949212,
+        "voy_sd": 0.0,
+        "voy_max": 0.003064798598949212,
+        "neg_mean": 0.016939428265213944,
+        "neg_sd": 0.016202323062705862,
+        "neg_max": 0.056722276741903825,
+        "z_vs_neg": -0.8563358237314153,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.7582417582417582,
+        "emp_p_str": "p = 0.7582",
+        "q_bh_fdr": 0.9256128486897718
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H3_B|latin_abbrev_cons": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H3_B",
+      "alphabet": "v101",
+      "n_tokens": 11888,
+      "lm_name": "latin_abbrev_cons",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.016729316992787,
+      "len_ratio_mean": 1.2730624326164734,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1411.0,
+      "uniq_valid_ge4_mean": 34.0,
+      "self_Z_dKey_mean": 4.271499336005524,
+      "self_Z_dShf_mean": 5.756807951249737,
+      "self_Z_hit4_mean": 34.64725742871393,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 4.882446562910333,
+        "voy_sd": 0.0,
+        "voy_max": 4.882446562910333,
+        "neg_mean": 4.763252570258858,
+        "neg_sd": 0.29549533456288407,
+        "neg_max": 5.302155951546057,
+        "z_vs_neg": 0.4033701338391498,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.4175824175824176,
+        "emp_p_str": "p = 0.4176",
+        "q_bh_fdr": 0.8571428571428571
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.051710668329226994,
+        "voy_sd": 0.0,
+        "voy_max": 0.051710668329226994,
+        "neg_mean": 0.00896551915752103,
+        "neg_sd": 0.023857329181826058,
+        "neg_max": 0.08073212921762174,
+        "z_vs_neg": 1.7916988463347439,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.04395604395604396,
+        "emp_p_str": "p = 0.0440",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.07355516637478109,
+        "voy_sd": 0.0,
+        "voy_max": 0.07355516637478109,
+        "neg_mean": 0.04129299203156571,
+        "neg_sd": 0.025493868152591012,
+        "neg_max": 0.11883182275931521,
+        "z_vs_neg": 1.2654876125550403,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.0989010989010989,
+        "emp_p_str": "p = 0.0989",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    },
+    "ModeA_mdl_v4|Voy_v101_H3_B|latin_celsus_v": {
+      "mode": "ModeA_mdl_v4",
+      "unit_id": "Voy_v101_H3_B",
+      "alphabet": "v101",
+      "n_tokens": 11888,
+      "lm_name": "latin_celsus_v",
+      "n_seeds": 1,
+      "replicated_5seeds": false,
+      "heldout_4g_bpc_mean": 4.411437766956212,
+      "len_ratio_mean": 0.72436545967214,
+      "n_distinct_letters_mean": 22.0,
+      "n_decoded_ge4_mean": 1411.0,
+      "uniq_valid_ge4_mean": 12.0,
+      "self_Z_dKey_mean": 6.708113464064069,
+      "self_Z_dShf_mean": 9.608840383414416,
+      "self_Z_hit4_mean": 79.24331413120983,
+      "n_seeds_pass_word_mode_hardened": 0,
+      "n_seeds_pass_guard_c_3metric": 0,
+      "dKey_vs_neg": {
+        "voy_mean": 5.269699531008435,
+        "voy_sd": 0.0,
+        "voy_max": 5.269699531008435,
+        "neg_mean": 4.634062596882762,
+        "neg_sd": 0.40117845325721907,
+        "neg_max": 5.392168071879959,
+        "z_vs_neg": 1.5844244100470881,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.03296703296703297,
+        "emp_p_str": "p = 0.0330",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "dShf_vs_neg": {
+        "voy_mean": 0.132725858616058,
+        "voy_sd": 0.0,
+        "voy_max": 0.132725858616058,
+        "neg_mean": 0.0070615972447110285,
+        "neg_sd": 0.03258592128661933,
+        "neg_max": 0.09286706202838513,
+        "z_vs_neg": 3.8563973768312074,
+        "beats_neg_max": true,
+        "emp_p_greater": 0.01098901098901099,
+        "emp_p_str": "p < 1/91",
+        "q_bh_fdr": 0.3296703296703297
+      },
+      "char_cov_ge4_vs_neg": {
+        "voy_mean": 0.03896672504378284,
+        "voy_sd": 0.0,
+        "voy_max": 0.03896672504378284,
+        "neg_mean": 0.017407197423974514,
+        "neg_sd": 0.015350499859711264,
+        "neg_max": 0.06744379683597003,
+        "z_vs_neg": 1.4044837508121282,
+        "beats_neg_max": false,
+        "emp_p_greater": 0.08791208791208792,
+        "emp_p_str": "p = 0.0879",
+        "q_bh_fdr": 0.4747252747252747
+      },
+      "selected_inventory_seed42": "single_char",
+      "train_test_disjoint_verified": true,
+      "ok_dKey_beats_all_neg": false,
+      "ok_cov4_beats_all_neg": false,
+      "clears_modea_large_gate": false,
+      "status": "NOT_SUPPORTED_BELOW_NEGATIVE_CEILING"
+    }
+  },
+  "voynich_first5_samples": {
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dar chear chol dol qoekeor cheom",
+        "decoded_raw": "alt ueilt uerb arb gricirt ueirm",
+        "decoded_segmented": "alt ueilt uerb arb gricirt ueirm"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "teodal lkeo cheor roshckhy sorshy aiin cheokal saldaiin",
+        "decoded_raw": "uiralb bcir ueirt trdeucen drtden lsse ueirclb dlbalsse",
+        "decoded_segmented": "uiralb bcir ueirt trdeucen drtden lsse ueirclb dlbalsse"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dshor shor qokeody qokeo lchey chkeor qokeey daiin qokeom",
+        "decoded_raw": "adert dert grciran grcir buein uecirt grciin alsse grcirm",
+        "decoded_segmented": "adert dert grciran grcir buein uecirt grciin alsse grcirm"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam",
+        "decoded_raw": "grlsse ueirn rbueiran gricirb uer ueucen griin cin ueirclm",
+        "decoded_segmented": "grlsse ueirn rbueiran gricirb uer ueucen griin cin ueirclm"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "choeey keeod y s aiin chody okearcheol archeey sairal",
+        "decoded_raw": "ueriin ciira n d lsse ueran rciltueirb ltueiin dlstlb",
+        "decoded_segmented": "ueriin ciira n d lsse ueran rciltueirb ltueiin dlstlb"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dar chear chol dol qoekeor cheom",
+        "decoded_raw": "pol citol cian pan fatstal citam",
+        "decoded_segmented": "pol citol cian pan fatstal citam"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "teodal lkeo cheor roshckhy sorshy aiin cheokal saldaiin",
+        "decoded_raw": "rtapon nsta cital ladicsie daldie olle citason donpolle",
+        "decoded_segmented": "rtapon nsta cital ladicsie daldie olle citason donpolle"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dshor shor qokeody qokeo lchey chkeor qokeey daiin qokeom",
+        "decoded_raw": "pdial dial fastape fasta ncite cistal fastte polle fastam",
+        "decoded_segmented": "pdial dial fastape fasta ncite cistal fastte polle fastam"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam",
+        "decoded_raw": "faolle citae ancitape fatstan cia cicsie fatte ste citasom",
+        "decoded_segmented": "faolle citae ancitape fatstan cia cicsie fatte ste citasom"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "choeey keeod y s aiin chody okearcheol archeey sairal",
+        "decoded_raw": "ciatte sttap e d olle ciape astolcitan olcitte dollon",
+        "decoded_segmented": "ciatte sttap e d olle ciape astolcitan olcitte dollon"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dar chear chol dol qoekeor cheom",
+        "decoded_raw": "sm mm q sr inlrln mnt",
+        "decoded_segmented": "sm mm q sr inlrln mnt"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "teodal lkeo cheor roshckhy sorshy aiin cheokal saldaiin",
+        "decoded_raw": "rlnst srln mn bncdt snct t mct stst",
+        "decoded_segmented": "rlnst srln mn bncdt snct t mct stst"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dshor shor qokeody qokeo lchey chkeor qokeey daiin qokeom",
+        "decoded_raw": "scn cn elt eln sb crln et st elnt",
+        "decoded_segmented": "scn cn elt eln sb crln et st elnt"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam",
+        "decoded_raw": "int mnt rmt inlrlr p cdt int rlt mcnt",
+        "decoded_segmented": "int mnt rmt inlrlr p cdt int rlt mcnt"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "choeey keeod y s aiin chody okearcheol archeey sairal",
+        "decoded_raw": "pt rllns t s t ct clmmr mct sntbt",
+        "decoded_segmented": "pt rllns t s t ct clmmr mct sntbt"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierA_full|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dar chear chol dol qoekeor cheom",
+        "decoded_raw": "cam eruam eris cis viunuim eruid",
+        "decoded_segmented": "cam eruam eris cis viunuim eruid"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "teodal lkeo cheor roshckhy sorshy aiin cheokal saldaiin",
+        "decoded_raw": "tuicas snui eruim miprenra pimpra allo eruinas pascallo",
+        "decoded_segmented": "tuicas snui eruim miprenra pimpra allo eruinas pascallo"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dshor shor qokeody qokeo lchey chkeor qokeey daiin qokeom",
+        "decoded_raw": "cprim prim vinuica vinui serua ernuim vinuua callo vinuid",
+        "decoded_segmented": "cprim prim vinuica vinui serua ernuim vinuua callo vinuid"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam",
+        "decoded_raw": "viallo eruia iseruica viunuis eri erenra viuua nua eruinad",
+        "decoded_segmented": "viallo eruia iseruica viunuis eri erenra viuua nua eruinad"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "choeey keeod y s aiin chody okearcheol archeey sairal",
+        "decoded_raw": "eriuua nuuic a p allo erica inuameruis ameruua palmas",
+        "decoded_segmented": "eriuua nuuic a p allo erica inuameruis ameruua palmas"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod",
+        "decoded_raw": "ctrseein rseein alasln esn alen eseee ale tr te deseein desein debeein dei",
+        "decoded_segmented": "ctrseein rseein alasln esn alen eseee ale tr te deseein desein debeein dei"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qockhedy qokeechy qotchey chtar ar chkeey lkar aiin chedy qokeey qoirain",
+        "decoded_raw": "deaslein deseealn debalen albte te alseen rste tuuo alein deseen deuetuo",
+        "decoded_segmented": "deaslein deseealn debalen albte te alseen rste tuuo alein deseen deuetuo"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "sheotchedy shedain shkeyqokeaiin shkeody qokeey qokeedy chkal checthy",
+        "decoded_raw": "cleebalein cleituo clsendesetuuo clseein deseen deseein alstr aleabln",
+        "decoded_segmented": "cleebalein cleituo clsendesetuuo clseein deseen deseein alstr aleabln"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dsheeoteey qokeeo l keey tear qoteey qotain cho lkeeedy lchechdy qokechy",
+        "decoded_raw": "icleeebeen deseee r seen bete debeen debtuo ale rseeein ralealin desealn",
+        "decoded_segmented": "icleeebeen deseee r seen bete debeen debtuo ale rseeein ralealin desealn"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qoeeeo s ain ar ol keey lkair cheda chkal keeodal eees chody qokeedy dl",
+        "decoded_raw": "deeeee c tuo te er seen rstue aleit alstr seeeitr eeec alein deseein ir",
+        "decoded_segmented": "deeeee c tuo te er seen rstue aleit alstr seeeitr eeec alein deseein ir"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod",
+        "decoded_raw": "donsttre nsttre cicsie lse cite astta cil on ol pasttre pastre pauttre par",
+        "decoded_segmented": "donsttre nsttre cicsie lse cite astta cil on ol pasttre pastre pauttre par"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qockhedy qokeechy qotchey chtar ar chkeey lkar aiin chedy qokeey qoirain",
+        "decoded_raw": "pacsitre pasttcie paucite ciuol ol cistte nsol olli citre pastte palloli",
+        "decoded_segmented": "pacsitre pasttcie paucite ciuol ol cistte nsol olli citre pastte palloli"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "sheotchedy shedain shkeyqokeaiin shkeody qokeey qokeedy chkal checthy",
+        "decoded_raw": "ditaucitre ditroli distepastolli distare pastte pasttre cison citcuie",
+        "decoded_segmented": "ditaucitre ditroli distepastolli distare pastte pasttre cison citcuie"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dsheeoteey qokeeo l keey tear qoteey qotain cho lkeeedy lchechdy qokechy",
+        "decoded_raw": "rdittautte pastta n stte utol pautte pauoli cia nstttre ncitcire pastcie",
+        "decoded_segmented": "rdittautte pastta n stte utol pautte pauoli cia nstttre ncitcire pastcie"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qoeeeo s ain ar ol keey lkair cheda chkal keeodal eees chody qokeedy dl",
+        "decoded_raw": "pattta d oli ol an stte nsoll citro cison sttaron tttd ciare pasttre rn",
+        "decoded_segmented": "pattta d oli ol an stte nsoll citro cison sttaron tttd ciare pasttre rn"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod",
+        "decoded_raw": "mrrt fr sb snt s hm ss r l et at vr is",
+        "decoded_segmented": "mrrt fr sb snt s hm ss r l et at vr is"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qockhedy qokeechy qotchey chtar ar chkeey lkar aiin chedy qokeey qoirain",
+        "decoded_raw": "ipngt arst vs spl l sm cr d st at ilsl",
+        "decoded_segmented": "ipngt arst vs spl l sm cr d st at ilsl"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "sheotchedy shedain shkeyqokeaiin shkeody qokeey qokeedy chkal checthy",
+        "decoded_raw": "cest sl crted cnt at et snr cm",
+        "decoded_segmented": "cest sl crted cnt at et snr cm"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dsheeoteey qokeeo l keey tear qoteey qotain cho lkeeedy lchechdy qokechy",
+        "decoded_raw": "scret arm c m prl vt vl sm frt ccd est",
+        "decoded_segmented": "scret arm c m prl vt vl sm frt ccd est"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qoeeeo s ain ar ol keey lkair cheda chkal keeodal eees chody qokeedy dl",
+        "decoded_raw": "irrm m l l n m fn st snr nrrr rrm st et sc",
+        "decoded_segmented": "irrm m l l n m fn st snr nrrr rrm st et sc"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_CurrierB_full|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod",
+        "decoded_raw": "pustiini stiini eretri mti erii atiia erm us um catiini catini cadiini can",
+        "decoded_segmented": "pustiini stiini eretri mti erii atiia erm us um catiini catini cadiini can"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qockhedy qokeechy qotchey chtar ar chkeey lkar aiin chedy qokeey qoirain",
+        "decoded_raw": "caetrini catiieri caderii erdum um ertiii stum ullo erini catiii calmulo",
+        "decoded_segmented": "caetrini catiieri caderii erdum um ertiii stum ullo erini catiii calmulo"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "sheotchedy shedain shkeyqokeaiin shkeody qokeey qokeedy chkal checthy",
+        "decoded_raw": "priaderini prinulo prtiicatiullo prtiani catiii catiini ertus eriedri",
+        "decoded_segmented": "priaderini prinulo prtiicatiullo prtiani catiii catiini ertus eriedri"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dsheeoteey qokeeo l keey tear qoteey qotain cho lkeeedy lchechdy qokechy",
+        "decoded_raw": "npriiadiii catiia s tiii dium cadiii cadulo era stiiini serierni catieri",
+        "decoded_segmented": "npriiadiii catiia s tiii dium cadiii cadulo era stiiini serierni catieri"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qoeeeo s ain ar ol keey lkair cheda chkal keeodal eees chody qokeedy dl",
+        "decoded_raw": "caiiia p ulo um as tiii stulm erinu ertus tiianus iiip erani catiini ns",
+        "decoded_segmented": "caiiia p ulo um as tiii stulm erinu ertus tiianus iiip erani catiini ns"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "ykeey sheor tos checkhy dain cheos cheockhy saldy",
+        "decoded_raw": "trcct hucen leh aucarut seii auceh aucearut henst",
+        "decoded_segmented": "trcct hucen leh aucarut seii auceh aucearut henst"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "saiin choky cheor shy",
+        "decoded_raw": "heiii auert aucen hut",
+        "decoded_segmented": "heiii auert aucen hut"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "qoar shar qopcholy qokod chepy dar sheey okor sheeos oldain",
+        "decoded_raw": "deen huen debauent deres aucbt sen hucct eren hucceh enseii",
+        "decoded_segmented": "deen huen debauent deres aucbt sen hucct eren hucceh enseii"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dshody qocthy chockhy dal chedy qokeody daldaiin chodaiin dal",
+        "decoded_raw": "shuest dealut auearut sen aucst dercest senseiii aueseiii sen",
+        "decoded_segmented": "shuest dealut auearut sen aucst dercest senseiii aueseiii sen"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+        "decoded_raw": "dercen auen deseiii auen aucest dercaut seiii alucest sem",
+        "decoded_segmented": "dercen auen deseiii auen aucest dercaut seiii alucest sem"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "ykeey sheor tos checkhy dain cheos cheockhy saldy",
+        "decoded_raw": "eltte ortin pio artalre suca artio artialre ounse",
+        "decoded_segmented": "eltte ortin pio artalre suca artio artialre ounse"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "saiin choky cheor shy",
+        "decoded_raw": "oucca arile artin ore",
+        "decoded_segmented": "oucca arile artin ore"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "qoar shar qopcholy qokod chepy dar sheey okor sheeos oldain",
+        "decoded_raw": "diun orun difarine dilis artfe sun ortte ilin orttio insuca",
+        "decoded_segmented": "diun orun difarine dilis artfe sun ortte ilin orttio insuca"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dshody qocthy chockhy dal chedy qokeody daldaiin chodaiin dal",
+        "decoded_raw": "sorise diapre arialre sun artse diltise sunsucca arisucca sun",
+        "decoded_segmented": "sorise diapre arialre sun artse diltise sunsucca arisucca sun"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+        "decoded_raw": "diltin arin disucca arin artise diltare succa aprtise sum",
+        "decoded_segmented": "diltin arin disucca arin artise diltare succa aprtise sum"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "ykeey sheor tos checkhy dain cheos cheockhy saldy",
+        "decoded_raw": "rct pn cnm ld p dm dd mtb",
+        "decoded_segmented": "rct pn cnm ld p dm dd mtb"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "saiin choky cheor shy",
+        "decoded_raw": "mt hr ln s",
+        "decoded_segmented": "mt hr ln s"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "qoar shar qopcholy qokod chepy dar sheey okor sheeos oldain",
+        "decoded_raw": "it st icqr ans lcr s st cn plnm rp",
+        "decoded_segmented": "it st icqr ans lcr s st cn plnm rp"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dshody qocthy chockhy dal chedy qokeody daldaiin chodaiin dal",
+        "decoded_raw": "sst id nd d lb alt dst pt d",
+        "decoded_segmented": "sst id nd d lb alt dst pt d"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+        "decoded_raw": "alr q ist q lt ald st vlt snt",
+        "decoded_segmented": "alr q ist q lt ald st vlt snt"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H1_A|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "ykeey sheor tos checkhy dain cheos cheockhy saldy",
+        "decoded_raw": "aniia triim dit erienra culo eriit eriienra tusca",
+        "decoded_segmented": "aniia triim dit erienra culo eriit eriienra tusca"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "saiin choky cheor shy",
+        "decoded_raw": "tullo erina eriim tra",
+        "decoded_segmented": "tullo erina eriim tra"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "qoar shar qopcholy qokod chepy dar sheey okor sheeos oldain",
+        "decoded_raw": "vium trum viperisa vinic eripa cum triia inim triiit isculo",
+        "decoded_segmented": "vium trum viperisa vinic eripa cum triia inim triiit isculo"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dshody qocthy chockhy dal chedy qokeody daldaiin chodaiin dal",
+        "decoded_raw": "ctrica viedra erienra cus erica viniica cuscullo ericullo cus",
+        "decoded_segmented": "ctrica viedra erienra cus erica viniica cuscullo ericullo cus"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+        "decoded_raw": "viniis eris vicullo eris eriica viniera cullo edriica cus",
+        "decoded_segmented": "viniis eris vicullo eris eriica viniera cullo edriica cus"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dshedy sheedy qokedy chedy teedy qokeedy",
+        "decoded_raw": "iuuein uueein gesein uuein teein geseein",
+        "decoded_segmented": "iuuein uueein gesein uuein teein geseein"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qokeedy dkedy olshedy qokal shckhy olkeedy",
+        "decoded_raw": "geseein isein eruuein gesar uuusun erseein",
+        "decoded_segmented": "geseein isein eruuein gesar uuusun erseein"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dsheedy oteedy qotar chekar orshedy saiin",
+        "decoded_raw": "iuueein eteein getal uuesal eluuein uacch",
+        "decoded_segmented": "iuueein eteein getal uuesal eluuein uacch"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "okaiin otchdy qokain shedy qokeey qotedy",
+        "decoded_raw": "esacch etuuin gesach uuein geseen getein",
+        "decoded_segmented": "esacch etuuin gesach uuein geseen getein"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokain otchedy skeey rcheky dal okeedy",
+        "decoded_raw": "gesach etuuein useen luuesn iar eseein",
+        "decoded_segmented": "gesach etuuein useen luuesn iar eseein"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dshedy sheedy qokedy chedy teedy qokeedy",
+        "decoded_raw": "tposti possti blasti costi ussti blassti",
+        "decoded_segmented": "tposti possti blasti costi ussti blassti"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qokeedy dkedy olshedy qokal shckhy olkeedy",
+        "decoded_raw": "blassti tasti laposti blara pocaoi laassti",
+        "decoded_segmented": "blassti tasti laposti blara pocaoi laassti"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dsheedy oteedy qotar chekar orshedy saiin",
+        "decoded_raw": "tpossti lussti blure cosare leposti prnne",
+        "decoded_segmented": "tpossti lussti blure cosare leposti prnne"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "okaiin otchdy qokain shedy qokeey qotedy",
+        "decoded_raw": "larnne lucoti blarne posti blassi blusti",
+        "decoded_segmented": "larnne lucoti blarne posti blassi blusti"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokain otchedy skeey rcheky dal okeedy",
+        "decoded_raw": "blarne lucosti passi ecosai tra lassti",
+        "decoded_segmented": "blarne lucosti passi ecosai tra lassti"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dshedy sheedy qokedy chedy teedy qokeedy",
+        "decoded_raw": "cst ct at st rn et",
+        "decoded_segmented": "cst ct at st rn et"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qokeedy dkedy olshedy qokal shckhy olkeedy",
+        "decoded_raw": "et cn nst ad sb gn",
+        "decoded_segmented": "et cn nst ad sb gn"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dsheedy oteedy qotar chekar orshedy saiin",
+        "decoded_raw": "cct vn er snr mst mr",
+        "decoded_segmented": "cct vn er snr mst mr"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "okaiin otchdy qokain shedy qokeey qotedy",
+        "decoded_raw": "pr vd al st at et",
+        "decoded_segmented": "pr vd al st at et"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokain otchedy skeey rcheky dal okeedy",
+        "decoded_raw": "al vst mm psnt q et",
+        "decoded_segmented": "al vst mm psnt q et"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H2_B|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "dshedy sheedy qokedy chedy teedy qokeedy",
+        "decoded_raw": "mpruma pruuma cituma eruma duuma cituuma",
+        "decoded_segmented": "mpruma pruuma cituma eruma duuma cituuma"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qokeedy dkedy olshedy qokal shckhy olkeedy",
+        "decoded_raw": "cituuma mtuma ispruma cites pretra istuuma",
+        "decoded_segmented": "cituuma mtuma ispruma cites pretra istuuma"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "dsheedy oteedy qotar chekar orshedy saiin",
+        "decoded_raw": "mpruuma iduuma ciden eruten inpruma pello",
+        "decoded_segmented": "mpruuma iduuma ciden eruten inpruma pello"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "okaiin otchdy qokain shedy qokeey qotedy",
+        "decoded_raw": "itello iderma citelo pruma cituua ciduma",
+        "decoded_segmented": "itello iderma citelo pruma cituua ciduma"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokain otchedy skeey rcheky dal okeedy",
+        "decoded_raw": "citelo ideruma ptuua neruta mes ituuma",
+        "decoded_segmented": "citelo ideruma ptuua neruta mes ituuma"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "orsheor oteeo cheey olkeey otal chotair otar qotar okar oko lkedal ram",
+        "decoded_raw": "etgluet emuue aluun ersuun emir alemict emit demit esit ese rsueir tio",
+        "decoded_segmented": "etgluet emuue aluun ersuun emir alemict emit demit esit ese rsueir tio"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "solchedy otsheody arl olchey oror",
+        "decoded_raw": "geraluen emglueen itr eralun etet",
+        "decoded_segmented": "geraluen emglueen itr eralun etet"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "poraiin otar ar okol shedy qokchedy otchdy qotor qoteedar roral fchee llor",
+        "decoded_raw": "beticch emit it eser gluen desaluen emalen demet demuueit tetir faluu rret",
+        "decoded_segmented": "beticch emit it eser gluen desaluen emalen demet demuueit tetir faluu rret"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dar al sheey qotaiin chor cthol okeshos olchedy qokaiin okal o kaiin olo",
+        "decoded_raw": "eit ir gluun demicch alet amler esugleg eraluen desicch esir e sicch ere",
+        "decoded_segmented": "eit ir gluun demicch alet amler esugleg eraluen desicch esir e sicch ere"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "ar ar okeey oeky otcheedaiin ol tchdy pcheol kcheor aiin cheey qokaram",
+        "decoded_raw": "it it esuun eusn emaluueicch er malen baluer saluet icch aluun desitio",
+        "decoded_segmented": "it it esuun eusn emaluueicch er malen baluer saluet icch aluun desitio"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "orsheor oteeo cheey olkeey otal chotair otar qotar okar oko lkedal ram",
+        "decoded_raw": "elditel estte citto enstto esan ciesall esal pesal esal ese nstran lam",
+        "decoded_segmented": "elditel estte citto enstto esan ciesall esal pesal esal ese nstran lam"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "solchedy otsheody arl olchey oror",
+        "decoded_raw": "dencitro esditero aln encito elel",
+        "decoded_segmented": "dencitro esditero aln encito elel"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "poraiin otar ar okol shedy qokchedy otchdy qotor qoteedar roral fchee llor",
+        "decoded_raw": "uelallo esal al esen ditro pescitro esciro pesel pesttral lelan gcitt nnel",
+        "decoded_segmented": "uelallo esal al esen ditro pescitro esciro pesel pesttral lelan gcitt nnel"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dar al sheey qotaiin chor cthol okeshos olchedy qokaiin okal o kaiin olo",
+        "decoded_raw": "ral an ditto pesallo ciel csien estdied encitro pesallo esan e sallo ene",
+        "decoded_segmented": "ral an ditto pesallo ciel csien estdied encitro pesallo esan e sallo ene"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "ar ar okeey oeky otcheedaiin ol tchdy pcheol kcheor aiin cheey qokaram",
+        "decoded_raw": "al al estto etso escittrallo en sciro uciten scitel allo citto pesalam",
+        "decoded_segmented": "al al estto etso escittrallo en sciro uciten scitel allo citto pesalam"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "orsheor oteeo cheey olkeey otal chotair otar qotar okar oko lkedal ram",
+        "decoded_raw": "nnn pr st ct q spm q vl pl pc ax dr",
+        "decoded_segmented": "nnn pr st ct q spm q vl pl pc ax dr"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "solchedy otsheody arl olchey oror",
+        "decoded_raw": "dnst pct ls ns nn",
+        "decoded_segmented": "dnst pct ls ns nn"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "poraiin otar ar okol shedy qokchedy otchdy qotor qoteedar roral fchee llor",
+        "decoded_raw": "cnr q l pn ct est ps vn vtl dnm gs ssn",
+        "decoded_segmented": "cnr q l pn ct est ps vn vtl dnm gs ssn"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dar al sheey qotaiin chor cthol okeshos olchedy qokaiin okal o kaiin olo",
+        "decoded_raw": "b m ct vr sn ncrn cccd nst er q c tr nc",
+        "decoded_segmented": "b m ct vr sn ncrn cccd nst er q c tr nc"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "ar ar okeey oeky otcheedaiin ol tchdy pcheol kcheor aiin cheey qokaram",
+        "decoded_raw": "l l pt cntr pstr n cs nn tsn r st elr",
+        "decoded_segmented": "l l pt cntr pstr n cs nn tsn r st elr"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_ZL3b_H3_B|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "orsheor oteeo cheey olkeey otal chotair otar qotar okar oko lkedal ram",
+        "decoded_raw": "empriem ediie oriii estiii edus oredulm edum cedum etum ete stinus mub",
+        "decoded_segmented": "empriem ediie oriii estiii edus oredulm edum cedum etum ete stinus mub"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "solchedy otsheody arl olchey oror",
+        "decoded_raw": "pesorini edprieni ums esorii emem",
+        "decoded_segmented": "pesorini edprieni ums esorii emem"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "poraiin otar ar okol shedy qokchedy otchdy qotor qoteedar roral fchee llor",
+        "decoded_raw": "pemulla edum um etes prini cetorini edorni cedem cediinum memus vorii ssem",
+        "decoded_segmented": "pemulla edum um etes prini cetorini edorni cedem cediinum memus vorii ssem"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dar al sheey qotaiin chor cthol okeshos olchedy qokaiin okal o kaiin olo",
+        "decoded_raw": "num us priii cedulla orem odres etiprep esorini cetulla etus e tulla ese",
+        "decoded_segmented": "num us priii cedulla orem odres etiprep esorini cetulla etus e tulla ese"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "ar ar okeey oeky otcheedaiin ol tchdy pcheol kcheor aiin cheey qokaram",
+        "decoded_raw": "um um etiii eiti edoriinulla es dorni pories toriem ulla oriii cetumub",
+        "decoded_segmented": "um um etiii eiti edoriinulla es dorni pories toriem ulla oriii cetumub"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "8ay 1cay 1oe 8oe 4ochcoy 1cop",
+        "decoded_raw": "sen uien uer ser geilien uiem",
+        "decoded_segmented": "sen uien uer ser geilien uiem"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "kco8ae ehco 1coy so2H9 soy 59 am 1cohae sae7am",
+        "decoded_raw": "rieser rlie uien cedbt cen bt en uieler cerden",
+        "decoded_segmented": "rieser rlie uien cedbt cen bt en uieler cerden"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "82oy 2oy 4ohco89 4ohco e1c9 1hcoy 4ohcc9 7am 4ohcop",
+        "decoded_raw": "sden den geliest gelie ruit ulien geliit den geliem",
+        "decoded_segmented": "sden den geliest gelie ruit ulien geliit den geliem"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "4oam 1co9 oe 1co89 4ochcoe 1o 1H9 4oC9 hc9 1cohap",
+        "decoded_raw": "geen uiet er uiest geilier ue ubt geat lit uielem",
+        "decoded_segmented": "geen uiet er uiest geilier ue ubt geat lit uielem"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "1oC9 hcco7 9 s am 1o89 ohcay 1coe ay 1C9 yazae",
+        "decoded_raw": "ueat liied t c en uest elien uier en uat neyer",
+        "decoded_segmented": "ueat liied t c en uest elien uier en uat neyer"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "8ay 1cay 1oe 8oe 4ochcoy 1cop",
+        "decoded_raw": "col tiol tal cal faisial tian",
+        "decoded_segmented": "col tiol tal cal faisial tian"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "kco8ae ehco 1coy so2H9 soy 59 am 1cohae sae7am",
+        "decoded_raw": "riacol lsia tial uapve ual be on tiasol uolmon",
+        "decoded_segmented": "riacol lsia tial uapve ual be on tiasol uolmon"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "82oy 2oy 4ohco89 4ohco e1c9 1hcoy 4ohcc9 7am 4ohcop",
+        "decoded_raw": "cpal pal fasiace fasia ltie tsial fasiie mon fasian",
+        "decoded_segmented": "cpal pal fasiace fasia ltie tsial fasiie mon fasian"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "4oam 1co9 oe 1co89 4ochcoe 1o 1H9 4oC9 hc9 1cohap",
+        "decoded_raw": "faon tiae al tiace faisial ta tve faie sie tiason",
+        "decoded_segmented": "faon tiae al tiace faisial ta tve faie sie tiason"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "1oC9 hcco7 9 s am 1o89 ohcay 1coe ay 1C9 yazae",
+        "decoded_raw": "taie siiam e u on tace asiol tial ol tie lonol",
+        "decoded_segmented": "taie siiam e u on tace asiol tial ol tie lonol"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "8ay 1cay 1oe 8oe 4ochcoy 1cop",
+        "decoded_raw": "snd plnd prt srt arlclrd plrt",
+        "decoded_segmented": "snd plnd prt srt arlclrd plrt"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "kco8ae ehco 1coy so2H9 soy 59 am 1cohae sae7am",
+        "decoded_raw": "mlrsnt tclr plrd srcgt srd et nt plrcnt sntint",
+        "decoded_segmented": "mlrsnt tclr plrd srcgt srd et nt plrcnt sntint"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "82oy 2oy 4ohco89 4ohco e1c9 1hcoy 4ohcc9 7am 4ohcop",
+        "decoded_raw": "scrd crd arclrst arclr tplt pclrd arcllt int arclrt",
+        "decoded_segmented": "scrd crd arclrst arclr tplt pclrd arcllt int arclrt"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "4oam 1co9 oe 1co89 4ochcoe 1o 1H9 4oC9 hc9 1cohap",
+        "decoded_raw": "arnt plrt rt plrst arlclrt pr pgt arbt clt plrcnt",
+        "decoded_segmented": "arnt plrt rt plrst arlclrt pr pgt arbt clt plrcnt"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "1oC9 hcco7 9 s am 1o89 ohcay 1coe ay 1C9 yazae",
+        "decoded_raw": "prbt cllri t s nt prst rclnd plrt nd pbt dntnt",
+        "decoded_segmented": "prbt cllri t s nt prst rclnd plrt nd pbt dntnt"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierA_full|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "8ay 1cay 1oe 8oe 4ochcoy 1cop",
+        "decoded_raw": "cus itus ies ces petntes item",
+        "decoded_segmented": "cus itus ies ces petntes item"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "kco8ae ehco 1coy so2H9 soy 59 am 1cohae sae7am",
+        "decoded_raw": "rtecus snte ites iedra ies ga um itenus iusqum",
+        "decoded_segmented": "rtecus snte ites iedra ies ga um itenus iusqum"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "82oy 2oy 4ohco89 4ohco e1c9 1hcoy 4ohcc9 7am 4ohcop",
+        "decoded_raw": "cdes des penteca pente sita intes pentta qum pentem",
+        "decoded_segmented": "cdes des penteca pente sita intes pentta qum pentem"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "4oam 1co9 oe 1co89 4ochcoe 1o 1H9 4oC9 hc9 1cohap",
+        "decoded_raw": "peum itea es iteca petntes ie ira peta nta itenum",
+        "decoded_segmented": "peum itea es iteca petntes ie ira peta nta itenum"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "1oC9 hcco7 9 s am 1o89 ohcay 1coe ay 1C9 yazae",
+        "decoded_raw": "ieta ntteq a i um ieca entus ites us ita sumus",
+        "decoded_segmented": "ieta ntteq a i um ieca entus ites us ita sumus"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc79 4okC79 4o8",
+        "decoded_raw": "gestein stuuin uan r tn uun etee ur es er detuuon detuon deueon dei",
+        "decoded_segmented": "gestein stuuin uan r tn uun etee ur es er detuuon detuon deueon dei"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9 4oz an",
+        "decoded_raw": "deauon deteun deuuun uuer er utuun ster er uuin detuun der em",
+        "decoded_segmented": "deauon deteun deuuun uuer er utuun ster er uuin detuun der em"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1cK9",
+        "decoded_raw": "hueuuuil hui em htun detuur huueon deten detuuon utes uuan",
+        "decoded_segmented": "hueuuuil hui em htun detuur huueon deten detuuon utes uuan"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4ohc19",
+        "decoded_raw": "ihuueuen detuue s tel uuer deuen deuem uesteon suuuon detuun",
+        "decoded_segmented": "ihuueuen detuue s tel uuer deuen deuem uesteon suuuon detuun"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohcc79 7e",
+        "decoded_raw": "deee y em er estuun stem uuie utes teeies eg uueon detuuon os",
+        "decoded_segmented": "deee y em er estuun stem uuie utes teeies eg uueon detuuon os"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc79 4okC79 4o8",
+        "decoded_raw": "lolcura lciira tva n ca tia ecue tn ol on peciita pecita pesuta per",
+        "decoded_segmented": "lolcura lciira tva n ca tia ecue tn ol on peciita pecita pesuta per"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9 4oz an",
+        "decoded_raw": "pevita pecuta pestia tson on tciia lcon on tira peciia pen on",
+        "decoded_segmented": "pevita pecuta pestia tson on tciia lcon on tira peciia pen on"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1cK9",
+        "decoded_raw": "diestire dir on dcia peciin dsieta pecua peciita tcol tifa",
+        "decoded_segmented": "diestire dir on dcia peciin dsieta pecua peciita tcol tifa"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4ohc19",
+        "decoded_raw": "rdiiesua peciie l cue sion pesua peson telcita ltitta pecita",
+        "decoded_segmented": "rdiiesua peciie l cue sion pesua peson telcita ltitta pecita"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohcc79 7e",
+        "decoded_raw": "peie m on on elciia lcon tiro tcol cuerol il iieta peciita tl",
+        "decoded_segmented": "peie m on on elciia lcon tiro tcol cuerol il iieta peciita tl"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc79 4okC79 4o8",
+        "decoded_raw": "vnmrdst mrssst pst t rt pst crdc pt nm nt acrsslt acrslt acrdlt acs",
+        "decoded_segmented": "vnmrdst mrssst pst t rt pst crdc pt nm nt acrsslt acrslt acrdlt acs"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9 4oz an",
+        "decoded_raw": "acsslt acrdpt acrpst prnd nt prsst mrnt nt psst acrsst act nq",
+        "decoded_segmented": "acsslt acrdpt acrpst prnd nt prsst mrnt nt psst acrsst act nq"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1cK9",
+        "decoded_raw": "escrpssx ess nq erst acrssb ersclt acrdt acrsslt prnm psst",
+        "decoded_segmented": "escrpssx ess nq erst acrssb ersclt acrdt acrsslt prnm psst"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4ohc19",
+        "decoded_raw": "sesscrdt acrssc m rdx rsnt acrdt acrnq pcmrblt mpsplt acrspt",
+        "decoded_segmented": "sesscrdt acrssc m rdx rsnt acrdt acrnq pcmrblt mpsplt acrspt"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohcc79 7e",
+        "decoded_raw": "acbc d nq nt cmrsst mrnq pssn prnm rdcsnm bv ssclt acrsslt lm",
+        "decoded_segmented": "acbc d nq nt cmrsst mrnq pssn prnm rdcsnm bv ssclt acrsslt lm"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_CurrierB_full|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "saehC89 ehcc89 1H9 y h9 1c9 ohCo 1y ae ay 4ohcc79 4ohc79 4okC79 4o8",
+        "decoded_raw": "susrita sriita cla m ra cia erie cm us um periila perila penila pet",
+        "decoded_segmented": "susrita sriita cla m ra cia erie cm us um periila perila penila pet"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4oHc79 4ohC19 4ok1c9 1kaY ay 1hcc9 ehay am 1c89 4ohcc9 4oz an",
+        "decoded_raw": "pelila perica pencia cnus um criia srum um cita periia pem um",
+        "decoded_segmented": "pelila perica pencia cnus um criia srum um cita periia pem um"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "2cok1c8( 2c8 an 2hc9 4ohccM 2kco79 4ohC9 4ohcc79 1hae 1cK9",
+        "decoded_raw": "diencito dit um dria periit dniela peria periila crus cina",
+        "decoded_segmented": "diencito dit um dria periit dniela peria periila crus cina"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82ccokC9 4ohcco e hC( kcay 4okC9 4okan 1oehd79 e1c179 4ohc19",
+        "decoded_raw": "tdiienia periie s rio nium penia penum cesrila scicla perica",
+        "decoded_segmented": "tdiienia periie s rio nium penia penum cesrila scicla perica"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4odo T an ay oehcc9 ehan 1c8a 1hae hCo8ae ds cco79 4ohcc79 7e",
+        "decoded_raw": "peie q um um esriia srum citu crus rietus is iiela periila ls",
+        "decoded_segmented": "peie q um um esriia srum citu crus rietus is iiela periila ls"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H1_A|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "9hcc9 2coy kos 1cH9 8an 1cos 1coH9 sae89",
+        "decoded_raw": "triit dier len uibt sen uien uiebt nerst",
+        "decoded_segmented": "triit dier len uibt sen uien uiebt nerst"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "sam 1oh9 1coy 39",
+        "decoded_raw": "nen uert uier ct",
+        "decoded_segmented": "nen uert uier ct"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "4oay +ay 4oj1oe9 4oho8 1cj9 8ay 2C9 ohoy 3ccos oe8an",
+        "decoded_raw": "geer cer geuuert geres uiut ser dot erer ciien ersen",
+        "decoded_segmented": "geer cer geuuert geres uiut ser dot erer ciien ersen"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82o89 4oK9 1oH9 8ae 1c89 4ohco89 8ae8am 1o8am 7ae",
+        "decoded_raw": "sdest geht uebt ser uist geriest sersen uesen cer",
+        "decoded_segmented": "sdest geht uebt ser uist geriest sersen uesen cer"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohcoe 1oe 4o8am 1oe 1co89 4ohc19 7am Kco89 8ap",
+        "decoded_raw": "gerier uer gesen uer uiest geriut cen hiest sen",
+        "decoded_segmented": "gerier uer gesen uer uiest geriut cen hiest sen"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H1_A|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "9hcc9 2coy kos 1cH9 8an 1cos 1coH9 sae89",
+        "decoded_raw": "eriie dial sai tive con tiai tiave iolce",
+        "decoded_segmented": "eriie dial sai tive con tiai tiave iolce"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "sam 1oh9 1coy 39",
+        "decoded_raw": "ion tare tial me",
+        "decoded_segmented": "ion tare tial me"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "4oay +ay 4oj1oe9 4oho8 1cj9 8ay 2C9 ohoy 3ccos oe8an",
+        "decoded_raw": "faol zol fastale farac tise col due aral miiai alcon",
+        "decoded_segmented": "faol zol fastale farac tise col due aral miiai alcon"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82o89 4oK9 1oH9 8ae 1c89 4ohco89 8ae8am 1o8am 7ae",
+        "decoded_raw": "cdace fape tave col tice fariace colcon tacon mol",
+        "decoded_segmented": "cdace fape tave col tice fariace colcon tacon mol"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohcoe 1oe 4o8am 1oe 1co89 4ohc19 7am Kco89 8ap",
+        "decoded_raw": "farial tal facon tal tiace farite mon piace con",
+        "decoded_segmented": "farial tal facon tal tiace farite mon piace con"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H1_A|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "9hcc9 2coy kos 1cH9 8an 1cos 1coH9 sae89",
+        "decoded_raw": "tcllt plrm crq plst sng plrq plrst qntst",
+        "decoded_segmented": "tcllt plrm crq plst sng plrq plrst qntst"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "sam 1oh9 1coy 39",
+        "decoded_raw": "qnd prct plrm vt",
+        "decoded_segmented": "qnd prct plrm vt"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "4oay +ay 4oj1oe9 4oho8 1cj9 8ay 2C9 ohoy 3ccos oe8an",
+        "decoded_raw": "arnm hnm arsprtt arcrs plst snm pnt rcrm vllrq rtsng",
+        "decoded_segmented": "arnm hnm arsprtt arcrs plst snm pnt rcrm vllrq rtsng"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82o89 4oK9 1oH9 8ae 1c89 4ohco89 8ae8am 1o8am 7ae",
+        "decoded_raw": "sprst aret prst snt plst arclrst sntsnd prsnd int",
+        "decoded_segmented": "sprst aret prst snt plst arclrst sntsnd prsnd int"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohcoe 1oe 4o8am 1oe 1co89 4ohc19 7am Kco89 8ap",
+        "decoded_raw": "arclrt prt arsnd prt plrst arclpt ind elrst snt",
+        "decoded_segmented": "arclrt prt arsnd prt plrst arclpt ind elrst snt"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H1_A|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "9hcc9 2coy kos 1cH9 8an 1cos 1coH9 sae89",
+        "decoded_raw": "atrra eris dis erba cum eris eriba sunca",
+        "decoded_segmented": "atrra eris dis erba cum eris eriba sunca"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "sam 1oh9 1coy 39",
+        "decoded_raw": "sum eita eris fa",
+        "decoded_segmented": "sum eita eris fa"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "4oay +ay 4oj1oe9 4oho8 1cj9 8ay 2C9 ohoy 3ccos oe8an",
+        "decoded_raw": "vius eus vileina vitic erla cus era itis frris incum",
+        "decoded_segmented": "vius eus vileina vitic erla cus era itis frris incum"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "82o89 4oK9 1oH9 8ae 1c89 4ohco89 8ae8am 1o8am 7ae",
+        "decoded_raw": "ceica vipa eiba cun erca vitrica cuncum eicum qun",
+        "decoded_segmented": "ceica vipa eiba cun erca vitrica cuncum eicum qun"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohcoe 1oe 4o8am 1oe 1co89 4ohc19 7am Kco89 8ap",
+        "decoded_raw": "vitrin ein vicum ein erica vitrea qum prica cus",
+        "decoded_segmented": "vitrin ein vicum ein erica vitrea qum prica cus"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H2_B|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "82c89 5cc89 4ohc79 1c79 kcc89 4ohcc89",
+        "decoded_raw": "igein ceein derein uein leein dereein",
+        "decoded_segmented": "igein ceein derein uein leein dereein"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4ohC89 8hc79 oe5c79 4ohae 3H9 oehC89",
+        "decoded_raw": "derein irein etcein derst zen etrein",
+        "decoded_segmented": "derein irein etcein derst zen etrein"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "8+c89 okcc89 4okoy 1chay oy 5c8( sam",
+        "decoded_raw": "ibein eleein delet uerst et cein hst",
+        "decoded_segmented": "ibein eleein delet uerst et cein hst"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "oham okcc89 4ohan 5c89 4ohC9 4okc89",
+        "decoded_raw": "erst eleein derso cein deren delein",
+        "decoded_segmented": "erst eleein derso cein deren delein"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohan ok1c89 shC9 y1ch9 8oe ohC79",
+        "decoded_raw": "derso eluein hren tuern iet erein",
+        "decoded_segmented": "derso eluein hren tuern iet erein"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H2_B|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "82c89 5cc89 4ohc79 1c79 kcc89 4ohcc89",
+        "decoded_raw": "tunto annto pernco anco snnto pernnto",
+        "decoded_segmented": "tunto annto pernco anco snnto pernnto"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4ohC89 8hc79 oe5c79 4ohae 3H9 oehC89",
+        "decoded_raw": "persto trnco elanco peril ado elrsto",
+        "decoded_segmented": "persto trnco elanco peril ado elrsto"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "8+c89 okcc89 4okoy 1chay oy 5c8( sam",
+        "decoded_raw": "tqnto esnnto pesel anril el anto mil",
+        "decoded_segmented": "tqnto esnnto pesel anril el anto mil"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "oham okcc89 4ohan 5c89 4ohC9 4okc89",
+        "decoded_raw": "eril esnnto peria anto perso pesnto",
+        "decoded_segmented": "eril esnnto peria anto perso pesnto"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohan ok1c89 shC9 y1ch9 8oe ohC79",
+        "decoded_raw": "peria esanto mrso lanro tel ersco",
+        "decoded_segmented": "peria esanto mrso lanro tel ersco"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H2_B|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "82c89 5cc89 4ohc79 1c79 kcc89 4ohcc89",
+        "decoded_raw": "tintr anntr dscntr mntr pnntr dscnntr",
+        "decoded_segmented": "tintr anntr dscntr mntr pnntr dscnntr"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4ohC89 8hc79 oe5c79 4ohae 3H9 oehC89",
+        "decoded_raw": "dscltr tcntr stantr dscnt hgr stcltr",
+        "decoded_segmented": "dscltr tcntr stantr dscnt hgr stcltr"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "8+c89 okcc89 4okoy 1chay oy 5c8( sam",
+        "decoded_raw": "tfntr spnntr dspst mncnt st antb vnt",
+        "decoded_segmented": "tfntr spnntr dspst mncnt st antb vnt"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "oham okcc89 4ohan 5c89 4ohC9 4okc89",
+        "decoded_raw": "scnt spnntr dscnq antr dsclr dspntr",
+        "decoded_segmented": "scnt spnntr dscnq antr dsclr dspntr"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohan ok1c89 shC9 y1ch9 8oe ohC79",
+        "decoded_raw": "dscnq spmntr vclr tmncr tst scltr",
+        "decoded_segmented": "dscnq spmntr vclr tmncr tst scltr"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H2_B|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "82c89 5cc89 4ohc79 1c79 kcc89 4ohcc89",
+        "decoded_raw": "ncint viint parint sint liint pariint",
+        "decoded_segmented": "ncint viint parint sint liint pariint"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "4ohC89 8hc79 oe5c79 4ohae 3H9 oehC89",
+        "decoded_raw": "parent nrint aevint parue hot aerent",
+        "decoded_segmented": "parent nrint aevint parue hot aerent"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "8+c89 okcc89 4okoy 1chay oy 5c8( sam",
+        "decoded_raw": "nfint aliint palam sirum am vino dum",
+        "decoded_segmented": "nfint aliint palam sirum am vino dum"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "oham okcc89 4ohan 5c89 4ohC9 4okc89",
+        "decoded_raw": "arum aliint parum vint paret palint",
+        "decoded_segmented": "arum aliint parum vint paret palint"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "4ohan ok1c89 shC9 y1ch9 8oe ohC79",
+        "decoded_raw": "parum alsint dret msirt nae arent",
+        "decoded_segmented": "parum alsint dret msirt nae arent"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H3_B|de_enhg_1490": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "oy2coy okCo 1cc9 oe hcc9 okAe 1okaz okay 4okay ohay oho ehc8ae yap",
+        "decoded_raw": "enuien erae uiit er siit eror ueren eren deren esen ese rsiler nem",
+        "decoded_segmented": "enuien erae uiit er siit eror ueren eren deren esen ese rsiler nem"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "soe1c7( ok2co89 aye oe1c9 oyoy",
+        "decoded_raw": "geruicb eruielt enr eruit enen",
+        "decoded_segmented": "geruicb eruielt enr eruit enen"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "goyam okay ay ohoe 3c89 4oh1c89 ok189 4okoy 4okcc7ay xoxae u1C eeoy",
+        "decoded_raw": "henen eren en eser filt desuilt erult deren deriicen yeyer bua rren",
+        "decoded_segmented": "henen eren en eser filt desuilt erult deren deriicen yeyer bua rren"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "8ay ae 2C9 4okam 1oy Koe ohc2os oe1c79 4oham ohae Aham oeo",
+        "decoded_raw": "len er uat deren uen ner esiueg eruict desen eser osen ere",
+        "decoded_segmented": "len er uat deren uen ner esiueg eruict desen eser osen ere"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "@178; ay ay ohC9 och9 Ak1C8am oe k179 j1coe h1coy bam 1cc9 4ohay ap",
+        "decoded_raw": "e en en esat eist orualen er ruct uuier suien den uiit desen em",
+        "decoded_segmented": "e en en esat eist orualen er ruct uuier suien den uiit desen em"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H3_B|it14_tail": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "oy2coy okCo 1cc9 oe hcc9 okAe 1okaz okay 4okay ohay oho ehc8ae yap",
+        "decoded_raw": "endien erue siia el ciia erol seron eron peron econ ece lcitol non",
+        "decoded_segmented": "endien erue siia el ciia erol seron eron peron econ ece lcitol non"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "soe1c7( ok2co89 aye oe1c9 oyoy",
+        "decoded_raw": "lelsima erdieta onl elsia enen",
+        "decoded_segmented": "lelsima erdieta onl elsia enen"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "goyam okay ay ohoe 3c89 4oh1c89 ok189 4okoy 4okcc7ay xoxae u1C eeoy",
+        "decoded_raw": "senon eron on ecel fita pecsita ersta peren periimon lelol ssu llen",
+        "decoded_segmented": "senon eron on ecel fita pecsita ersta peren periimon lelol ssu llen"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "8ay ae 2C9 4okam 1oy Koe ohc2os oe1c79 4oham ohae Aham oeo",
+        "decoded_raw": "ton ol dua peron sen zel ecidel elsima pecon ecol ocon ele",
+        "decoded_segmented": "ton ol dua peron sen zel ecidel elsima pecon ecol ocon ele"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "@178; ay ay ohC9 och9 Ak1C8am oe k179 j1coe h1coy bam 1cc9 4ohay ap",
+        "decoded_raw": "e on on ecua eica orsuton el rsma rsiel csien lon siia pecon on",
+        "decoded_segmented": "e on on ecua eica orsuton el rsma rsiel csien lon siia pecon on"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H3_B|latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "oy2coy okCo 1cc9 oe hcc9 okAe 1okaz okay 4okay ohay oho ehc8ae yap",
+        "decoded_raw": "ndplnd ncrn mllt ns tllt nces mncrx ncrd incrd ntrd ntn stlnrs drt",
+        "decoded_segmented": "ndplnd ncrn mllt ns tllt nces mncrx ncrd incrd ntrd ntn stlnrs drt"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "soe1c7( ok2co89 aye oe1c9 oyoy",
+        "decoded_raw": "vnsmlbt ncplnnt rds nsmlt ndnd",
+        "decoded_segmented": "vnsmlbt ncplnnt rds nsmlt ndnd"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "goyam okay ay ohoe 3c89 4oh1c89 ok189 4okoy 4okcc7ay xoxae u1C eeoy",
+        "decoded_raw": "qndrs ncrd rd ntns alnt intmlnt ncmnt incnd incllbrd qnqrs cmr ssnd",
+        "decoded_segmented": "qndrs ncrd rd ntns alnt intmlnt ncmnt incnd incllbrd qnqrs cmr ssnd"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "8ay ae 2C9 4okam 1oy Koe ohc2os oe1c79 4oham ohae Aham oeo",
+        "decoded_raw": "nrd rs prt incrs mnd vns ntlpnv nsmlbt intrs ntrs etrs nsn",
+        "decoded_segmented": "nrd rs prt incrs mnd vns ntlpnv nsmlbt intrs ntrs etrs nsn"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "@178; ay ay ohC9 och9 Ak1C8am oe k179 j1coe h1coy bam 1cc9 4ohay ap",
+        "decoded_raw": "t rd rd ntrt nltt ecmrnrs ns cmbt fmlns tmlnd prs mllt intrd rt",
+        "decoded_segmented": "t rd rd ntrt nltt ecmrnrs ns cmbt fmlns tmlnd prs mllt intrd rt"
+      }
+    ],
+    "ModeA_mdl_v4|Voy_v101_H3_B|latin_celsus_v": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "oy2coy okCo 1cc9 oe hcc9 okAe 1okaz okay 4okay ohay oho ehc8ae yap",
+        "decoded_raw": "espies enie ciia es riia enos cenum enus venus erus ere sritus sum",
+        "decoded_segmented": "espies enie ciia es riia enos cenum enus venus erus ere sritus sum"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "soe1c7( ok2co89 aye oe1c9 oyoy",
+        "decoded_raw": "descito enpieta uss escia eses",
+        "decoded_segmented": "descito enpieta uss escia eses"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "goyam okay ay ohoe 3c89 4oh1c89 ok189 4okoy 4okcc7ay xoxae u1C eeoy",
+        "decoded_raw": "sesum enus us eres hita vercita encta venes veniitus memus qci sses",
+        "decoded_segmented": "sesum enus us eres hita vercita encta venes veniitus memus qci sses"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "8ay ae 2C9 4okam 1oy Koe ohc2os oe1c79 4oham ohae Aham oeo",
+        "decoded_raw": "tus us pia venum ces ges eriped escita verum erus orum ese",
+        "decoded_segmented": "tus us pia venum ces ges eriped escita verum erus orum ese"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "@178; ay ay ohC9 och9 Ak1C8am oe k179 j1coe h1coy bam 1cc9 4ohay ap",
+        "decoded_raw": "i us us eria eira oncitum es ncta lcies rcies sum ciia verus um",
+        "decoded_segmented": "i us us eria eira oncitum es ncta lcies rcies sum ciia verus um"
+      }
+    ]
+  },
+  "sprint2_modea_reference_samples": {
+    "ModeA_mdl_v4|N6000|latin_celsus_v|S1_monoalphabetic": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "feefu pgvyf cvmhzuhy zb czrv sgihl gfbzufy lvggzu lsyzbs ryseezcs",
+        "decoded_raw": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+        "decoded_segmented": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+        "gt_plaintext": "esset flore coquitur in cibo alvum leniter mollit marina brassica"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "ifoflfbuzeezlf fa vlbzrhe sgihl czfu cvmhzuhy nyvnufy scyzlvbzsl chl",
+        "decoded_raw": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum",
+        "decoded_segmented": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum",
+        "gt_plaintext": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "nzbthz csybf euvlscov zbzlzczeezls eczggsyhl zb lfqzczbs sgrsf",
+        "decoded_raw": "pingui carne stomacho inimicissima scillarum in medicina albae",
+        "decoded_segmented": "pingui carne stomacho inimicissima scillarum in medicina albae",
+        "gt_plaintext": "pingui carne stomacho inimicissima scillarum in medicina albae"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "fu pflzbsf bztysf mhsf csbqzqzeezls phfyzu huzgzeezls fyzu ohzc",
+        "decoded_raw": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+        "decoded_segmented": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+        "gt_plaintext": "et feminae nigrae quae candidissima fuerit utilissima erit huic"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "syzqze uhbzcze qzyfnuze mhvq yfgzchl f iziv feu",
+        "decoded_raw": "aridis tunicis direptis quod relicum e vivo est",
+        "decoded_segmented": "aridis tunicis direptis quod relicum e vivo est",
+        "gt_plaintext": "aridis tunicis direptis quod relicum e vivo est"
+      }
+    ],
+    "ModeA_mdl_v4|N6000|latin_celsus_v|S2_verbose_homophonic": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "peedyelykoey iineryqoaryko kedeoryolydyeyshary okero nasotaide etyeryckhchody erypeotsomasashe cheqoeeyerycfhma odyraeedyotqok taieeqokedyedycfhalyqok",
+        "decoded_raw": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+        "decoded_segmented": "esset flore coquitur in cibo alvum leniter mollit marina brassica",
+        "gt_plaintext": "esset flore coquitur in cibo alvum leniter mollit marina brassica"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "ckhsaokysakasacthekycfhedyedyokecheko kool deodyotcfhtaichely qokeryckhfaody nadykoma keqooryfaokemaolyshe tesheainteeypeee qoknashesokaainotsotache keolyody",
+        "decoded_raw": "vehementissime ex omnibus alvum ciet iquitur propter acrimoniam cum",
+        "decoded_segmented": "vehementissime ex omnibus alvum ciet iquitur propter acrimoniam cum",
+        "gt_plaintext": "vehementissime ex omnibus alvum ciet coquitur propter acrimoniam cum"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "teokeotkaichso keqoksheroko edyekyainodytanafeain socthdyodyokenasoedycphcfhkaety edyalysoeryeryraaryolyche soot odypeqotokekesootra raeeyalrape",
+        "decoded_raw": "pingui carne stomacho inimicissima scillarum in medicina albae",
+        "decoded_segmented": "pingui carne stomacho inimicissima scillarum in medicina albae",
+        "gt_plaintext": "pingui carne stomacho inimicissima scillarum in medicina albae"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "peeky iinsaodysocthetysa cthokedaieeralo orychqokpe keetyotqotdyqotokeelyelysokaety iinchloshesoma shmadyeeysoelycphdykaqok saarydyey okyfasoke",
+        "decoded_raw": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+        "decoded_segmented": "et feminae nigrae quae candidissima fuerit utilissima erit huic",
+        "gt_plaintext": "et feminae nigrae quae candidissima fuerit utilissima erit huic"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "taaryokeqotdycph eyolyrookealyokecph qotokeeelolaekyokeely oryolyainda arykoerysoalyfache pe ckhokeckhde loelyey",
+        "decoded_raw": "aridis tunicis direptis quod relicum e vivo est",
+        "decoded_segmented": "aridis tunicis direptis quod relicum e vivo est",
+        "gt_plaintext": "aridis tunicis direptis quod relicum e vivo est"
+      }
+    ],
+    "ModeA_mdl_v4|N6000|latin_abbrev_cons|S2_latin_abbrev_cons": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "koelycphey toeeyshe naoryeky okero alytai raeeyckh erycthmaee odyeryeryma odyarycth alaryelyedyke",
+        "decoded_raw": "esst flr cqt in cb alv lntr mllt mrn brssc",
+        "decoded_segmented": "esst flr cqt in cb alv lntr mllt mrn brssc",
+        "gt_plaintext": "esst flr cqt in cb alv lntr mllt mrn brssc"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "ckhfechectheyedycphche peol dechecthal raeryckh kema keoryeky tearytemaary qokkearychecthka nache",
+        "decoded_raw": "vhmntssm ex prmnb alv ct cqt prptr acrmnm cm",
+        "decoded_segmented": "vhmntssm ex prmnb alv ct cqt prptr acrmnm cm",
+        "gt_plaintext": "vhmntssm ex omnb alv ct cqt prptr acrmnm cm"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "lacthkai nashero elyeykakefe dyrochealyedyelyche edyalyeeyeeyee soot odyqotnaot etyeeyal",
+        "decoded_raw": "png crn stmch inmcssm scllr in mdcn alb",
+        "decoded_segmented": "png crn stmch inmcssm scllr in mdcn alb",
+        "gt_plaintext": "png crn stmch inmcssm scllr in mdcn alb"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "sama tokacth rodaiary pa naotdaqotelyelyody iinaryma famaerycphelyody loeema fealy",
+        "decoded_raw": "et fmn ngr q cnddssm frt sptlssm ert hc",
+        "decoded_segmented": "et fmn ngr q cnddssm frt sptlssm ert hc",
+        "gt_plaintext": "et fmn ngr q cnddssm frt utlssm ert hc"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "qokeeqot eyroke dashelaey paqot aryeryna sa ckhckh peelyey",
+        "decoded_raw": "ard tnc drpt qd rlc e vv est",
+        "decoded_segmented": "ard tnc drpt qd rlc e vv est",
+        "gt_plaintext": "ard tnc drpt qd rlc e vv est"
+      }
+    ],
+    "ModeA_mdl_v4|N6000|latin_celsus_v|S3_naibbe_2025_official": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "shey rs qokain shcthar kr otedain qain otal ykchain lsheeody",
+        "decoded_raw": "stui ms pecalo stintam cm enuralo palo enas icitalo sstuueri",
+        "decoded_segmented": "stui ms pecalo stintam cm enuralo palo enas icitalo sstuueri",
+        "gt_plaintext": "i or u ms ic um me l le ed"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "sheain areeol tchols peody oaiinsain sheeeody qokchedy ytain tshesy",
+        "decoded_raw": "stualo amuues nitess dueri eallosalo stuuueri pecituri inalo nstusi",
+        "decoded_segmented": "stualo amuues nitess dueri eallosalo stuuueri pecituri inalo nstusi",
+        "gt_plaintext": "an tu rq ui dam ad h ae cc"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "am otol pey qopear qoeeedy lkes qokain odor",
+        "decoded_raw": "ab enes dui peduam peuuuri scus pecalo erem",
+        "decoded_segmented": "ab enes dui peduam peuuuri scus pecalo erem",
+        "gt_plaintext": "o q ue re eo sl u to"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "qoteain ockhdy qokaiin air orodychol ypcheey olyam lkeody chey",
+        "decoded_raw": "penualo eictri pecallo alm emeriites idituui esiab scueri itui",
+        "decoded_segmented": "penualo eictri pecallo alm emeriites idituui esiab scueri itui",
+        "gt_plaintext": "in li t o sma lu nt si c"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "chckhyqokeam oledain otedy dain or sole qokain tg",
+        "decoded_raw": "itictipecuab esuralo enuri ralo em sesu pecalo nv",
+        "decoded_segmented": "itictipecuab esuralo enuri ralo em sesu pecalo nv",
+        "gt_plaintext": "etf em i n a sp u rg"
+      }
+    ],
+    "ModeA_mdl_v4|N6000|latin_celsus_v|S4_cardan_slot_table": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "qoedy dchey chtor qoaiin oan sheo dol ytal qoal qoshety",
+        "decoded_raw": "diunt ncaut calis dierro ieo paui nim tlem diem dipault",
+        "decoded_segmented": "diunt ncaut calis dierro ieo paui nim tlem diem dipault"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "qoteey deey sheky tkal cheedy sheey oshol qool shed",
+        "decoded_raw": "diluut nuut paunt lnem cauunt pauut ipaim diim paun",
+        "decoded_segmented": "diluut nuut paunt lnem cauunt pauut ipaim diim paun"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "okchety qoedy qoal shol qoor chedy qoeey yan",
+        "decoded_raw": "incault diunt diem paim diis caunt diuut teo",
+        "decoded_segmented": "incault diunt diem paim diis caunt diuut teo"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "qoaiin qoain daiin qoed am qoshor dkol shchey shted",
+        "decoded_raw": "dierro diero nerro diun ex dipais nnim pacaut palun",
+        "decoded_segmented": "dierro diero nerro diun ex dipais nnim pacaut palun"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "oed chshoy oteedy choty teedy qooy qoor deedy",
+        "decoded_raw": "iun capait iluunt cailt luunt diit diis nuunt",
+        "decoded_segmented": "iun capait iluunt cailt luunt diit diis nuunt"
+      }
+    ],
+    "ModeA_mdl_v4|N6000|latin_celsus_v|S6_markov_affix_drift": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "alal chaiiin chol qokaiin aiinr aii char chal",
+        "decoded_raw": "asas qualllo ques perallo allom all quam quas",
+        "decoded_segmented": "asas qualllo ques perallo allom all quam quas"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "dar or lty al dey okdy chal ar eol",
+        "decoded_raw": "nam em sdt as nit ernt quas am ies",
+        "decoded_segmented": "nam em sdt as nit ernt quas am ies"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "ol chay shedy chedy oiin or ol pol soin ol",
+        "decoded_raw": "es quat cuint quint ello em es ves celo es",
+        "decoded_segmented": "es quat cuint quint ello em es ves celo es"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "dain cheedy qoshedy oiiin chal key qoddy ol sar ar qoedy",
+        "decoded_raw": "nalo quiint pecuint elllo quas rit pennt es cam am peint",
+        "decoded_segmented": "nalo quiint pecuint elllo quas rit pennt es cam am peint"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "eor ol shkdy qocheey chal chkeedy qochaiin olachetey oiin",
+        "decoded_raw": "iem es curnt pequiit quas quriint pequallo esaquidit ello",
+        "decoded_segmented": "iem es curnt pequiit quas quriint pequallo esaquidit ello"
+      }
+    ],
+    "ModeA_mdl_v4|N4079|latin_celsus_v|Sloane_MS3188": [
+      {
+        "line_idx_holdout": "0",
+        "ciphertext": "vorts vmrod val manqh noh sam naga vrbrast lurvandax",
+        "decoded_raw": "ferus fnrem fal nadzt det san dava frbrasu lorfadmax",
+        "decoded_segmented": "ferus fnrem fal nadzt det san dava frbrasu lorfadmax"
+      },
+      {
+        "line_idx_holdout": "1",
+        "ciphertext": "vpplod dam zurtax loa an avarn nar gemplicabnadah oxa",
+        "decoded_raw": "fcclem man horuax lea ad afard dar vinclypabdamat exa",
+        "decoded_segmented": "fcclem man horuax lea ad afard dar vinclypabdamat exa"
+      },
+      {
+        "line_idx_holdout": "2",
+        "ciphertext": "nooa babna ampha dum nonsap vrs daluah marsaqual orma",
+        "decoded_raw": "deea babda ancta mon dedsac frs maloat narsazoal erna",
+        "decoded_segmented": "deea babda ancta mon dedsac frs maloat narsazoal erna"
+      },
+      {
+        "line_idx_holdout": "3",
+        "ciphertext": "nabath sabaothal netma vol sempra isch laue ondeh noh",
+        "decoded_raw": "dabaut sabaeutal diuna fel sincra yspt laoi edmit det",
+        "decoded_segmented": "dabaut sabaeutal diuna fel sincra yspt laoi edmit det"
+      },
+      {
+        "line_idx_holdout": "4",
+        "ciphertext": "semblax or mansa macapal vngenel vorsepax vrsabada noxanquah",
+        "decoded_raw": "sinblax er nadsa napacal fdvidil fersicax frsabama dexadzoat",
+        "decoded_segmented": "sinblax er nadsa napacal fdvidil fersicax frsabama dexadzoat"
+      }
+    ]
+  }
+}
